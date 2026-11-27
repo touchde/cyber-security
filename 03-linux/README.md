@@ -19,18 +19,20 @@ Working on the Linux command line: files, users, permissions, processes, logs, S
 
 This course has **no storyline** (topic-driven, each lesson stands alone) and is **hands-on**: nearly every lesson runs real commands in your own Ubuntu VM.
 
-## Lessons (draft)
+## Lessons
+
+Each lesson has an English book chapter, slides, and a video script in `sections/<lesson>/en/`.
 
 | # | Lesson | Status |
 |---:|---|---|
-| 1 | Why Security People Use Linux | Planned |
-| 2 | Installing Linux in a Virtual Machine | Planned |
-| 3 | The Shell and the File System | Planned |
-| 4 | Files, Text, and Editors | Planned |
-| 5 | Users, Groups, and Permissions | Planned |
-| 6 | Processes and Services | Planned |
-| 7 | Packages and Updates | Planned |
-| 8 | Pipes, Redirection, and Text Tools | Planned |
+| 1 | [Why Security People Use Linux](sections/01-why-linux/) | ✅ English written |
+| 2 | [Installing Linux in a Virtual Machine](sections/02-installing-linux/) | ✅ English written |
+| 3 | [The Shell and the File System](sections/03-shell-and-filesystem/) | ✅ English written |
+| 4 | [Files, Text, and Editors](sections/04-files-text-editors/) | ✅ English written |
+| 5 | [Users, Groups, and Permissions](sections/05-users-groups-permissions/) | ✅ English written |
+| 6 | [Processes and Services](sections/06-processes-and-services/) | ✅ English written |
+| 7 | [Packages and Updates](sections/07-packages-and-updates/) | ✅ English written |
+| 8 | [Pipes, Redirection, and Text Tools](sections/08-pipes-and-text-tools/) | ✅ English written |
 | 9 | Networking Commands | Planned |
 | 10 | Logs and the systemd Journal | Planned |
 | 11 | SSH and Remote Access | Planned |
