@@ -132,6 +132,25 @@ def pipeline():
             "small commands joined by | (pipe) into one powerful line", "".join(body))
 
 
+# --- Lesson 11: SSH key login --------------------------------------------------
+def ssh_keys():
+    body = []
+    # client (left) and server (right)
+    body.append(kit.node(40, 130, 330, 90, "Your computer (client)", "holds the PRIVATE key", fill=PALE, stroke=GREEN))
+    body.append(kit.node(630, 130, 330, 90, "Linux server", "holds your PUBLIC key", fill=PALE, stroke=GREEN))
+    body.append(kit.node(70, 250, 270, 64, "~/.ssh/id_ed25519", "secret: never share", fill=DARK, color="#FFFFFF", sub_color="#9FE0C8"))
+    body.append(kit.node(660, 250, 270, 64, "~/.ssh/authorized_keys", "public: safe to copy", fill="#FFFFFF", stroke=kit.muted))
+    # handshake arrows in the middle
+    body.append(kit.arrow(380, 160, 620, 160))
+    body.append(kit.text(500, 148, "1. \"Let me in as dara\"", 16, kit.ink, 600))
+    body.append(kit.arrow(620, 200, 380, 200))
+    body.append(kit.text(500, 222, "2. \"Prove it: sign this\"", 16, kit.ink, 600))
+    body.append(kit.text(500, 360, "The private key never leaves your computer, so there is no password to guess or steal.",
+                         17, kit.muted))
+    kit.svg("ssh-keys", 1000, 400, "Logging in with an SSH key",
+            "the server checks a signature made by your private key", "".join(body))
+
+
 # --- Lesson 12: hardening layers -----------------------------------------------
 def hardening_layers():
     body = []
@@ -152,7 +171,7 @@ def hardening_layers():
         body.append(kit.node(x, y, w, h, t, s, fill=shade, stroke=GREEN))
     body.append(kit.text(500, 130 + len(layers) * (h + gap) + 30,
                          "Defense in depth: an attacker must beat every layer.", 18, kit.muted))
-    kit.svg("hardening-layers", 1000, 560, "A hardened server",
+    kit.svg("hardening-layers", 1000, 600, "A hardened server",
             "several layers, so one failure is not a break-in", "".join(body))
 
 
@@ -161,5 +180,6 @@ if __name__ == "__main__":
     filesystem_tree()
     permissions()
     pipeline()
+    ssh_keys()
     hardening_layers()
-    print("wrote 5 Linux diagrams to assets/diagrams/03-linux/")
+    print("wrote 6 Linux diagrams to assets/diagrams/03-linux/")

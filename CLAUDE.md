@@ -12,7 +12,7 @@ Teaching material, not an app: **43 courses** on cyber security, from fundamenta
 
 - **01 Security Fundamentals** — all 12 lessons written (en) + built. Concept-led, no code.
 - **02 How Computers Work** — all 12 lessons written (en) + built. Has C and shell examples.
-- **03 Linux for Security** — in progress (planning done; lessons being written). Has shell commands.
+- **03 Linux for Security** — all 13 lessons written (en) + built (114-page book). Has shell commands; 6 diagrams.
 - Courses 04–43: draft lesson lists only (in each `README.md`).
 - Khmer versions: not started for any course yet.
 
