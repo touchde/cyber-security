@@ -1,6 +1,6 @@
 # OSINT: Open-Source Intelligence — Lesson Plan
 
-How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons.
+How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 72 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -19,42 +19,56 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | Topic                     | Taught in full in                                       |
 | ------------------------- | ------------------------------------------------------- |
 | DNS and certificates      | Networking for Security (04), Applied Cryptography (09) |
-| Phishing from OSINT       | Social Engineering and Physical Security (16)           |
+| Phishing from OSINT       | Social Engineering and Phishing (16)                    |
 | Scanning what OSINT finds | Network Penetration Testing (13)                        |
-| Threat intelligence       | Cyber Threat Intelligence (30)                          |
-| The dark web              | Anonymity, Privacy, and the Dark Web (31)               |
+| Threat intelligence       | Threat Intelligence (27)                                |
+| The dark web              | Dark Web and Cybercrime Investigation (39)              |
 
 ## Lessons
 
-| #   | Lesson                                          | Outline chapters   | Topics |
-| --- | ----------------------------------------------- | ------------------ | ------ |
-| 1   | Rules, Process, Search, and Infrastructure      | 1, 2, 3, 4         | 16     |
-| 2   | People, Images, Metadata, and Breach Data       | 5, 6, 7, 8, 9      | 20     |
-| 3   | Companies, Tools, Your Footprint, and Reporting | 10, 11, 12, 13, 14 | 20     |
+| #   | Lesson                                   | Outline chapters | Topics |
+| --- | ---------------------------------------- | ---------------- | ------ |
+| 1   | Rules, Process, and Search               | 1, 2, 3          | 17     |
+| 2   | Infrastructure and Identities            | 4, 5, 6          | 16     |
+| 3   | Images, Metadata, and Breach Data        | 7, 8, 9          | 15     |
+| 4   | Companies and Tools                      | 10, 11           | 11     |
+| 5   | Your Footprint, Reporting, and a Project | 12, 13, 14       | 13     |
 
-### Lesson 1 — Rules, Process, Search, and Infrastructure (chapters 1, 2, 3, 4)
+### Lesson 1 — Rules, Process, and Search (chapters 1, 2, 3)
 
-Book sections: 1 Open sources and what counts; 2 Legal and ethical limits; 3 Passive and active reconnaissance; 4 Sock-puppet accounts and their risks; 5 Requirements and questions; 6 Collection; 7 Analysis and confidence; 8 Keeping notes and evidence; 9 Search operators; 10 Finding exposed files; 11 Archives and cached pages; 12 Search engines beyond Google; 13 WHOIS and RDAP; 14 DNS records and subdomains; 15 Certificate Transparency logs; 16 IP addresses, ASNs, and hosting.
+Book sections: 1 Open sources and what counts; 2 Who uses OSINT: journalists, defenders, investigators; 3 Legal and ethical limits; 4 Whom this course lets you investigate; 5 Passive and active reconnaissance; 6 Sock-puppet accounts and why this course does not use them; 7 Requirements and questions; 8 Planning collection; 9 Collection; 10 Analysis and confidence; 11 Notes and an evidence log; 12 Archiving pages as evidence; 13 Search operators; 14 Finding exposed files; 15 Archives and cached pages; 16 Search engines beyond Google; 17 Saving and dating results.
 
-Steps (Mac browser and terminal, Kali for tools): what counts as open; a short, dated legal summary and the course's rule on whom to investigate; passive against active; sock puppets and why the book does not create them; questions written for the fictional company; a notes template and evidence log; search operators finding a test PDF on the course site; the Wayback Machine; `whois` and RDAP on `acme.example`-style course domains and a public organisation's own domain; `dig` and subdomain discovery; crt.sh; ASNs and hosting with `whois` on an IP.
+Steps (Mac browser and terminal, Kali for tools): what counts as open; who uses OSINT; a dated legal summary; the course rule on whom to investigate; passive against active; why no sock puppets; questions written for the fictional company; collection planned; notes and evidence log; pages archived; search operators finding a test PDF on the course site; the Wayback Machine; other search engines; results dated.
 
-### Lesson 2 — People, Images, Metadata, and Breach Data (chapters 5, 6, 7, 8, 9)
+### Lesson 2 — Infrastructure and Identities (chapters 4, 5, 6)
 
-Book sections: 1 Username reuse; 2 Email addresses; 3 Linking accounts; 4 False positives; 5 What profiles reveal; 6 Networks of people; 7 Posts, dates, and timelines; 8 Platform rules; 9 Reverse image search; 10 Finding places in photos; 11 Sun, shadows, and time; 12 Maps and street views; 13 EXIF in photos; 14 Document metadata; 15 Removing metadata; 16 Metadata in real leaks; 17 What breach data is; 18 Have I Been Pwned; 19 The law and ethics of breach data; 20 Checking an organisation's exposure.
+Book sections: 1 WHOIS and RDAP; 2 DNS records; 3 Subdomain discovery; 4 Certificate Transparency logs; 5 IP addresses, ASNs, and hosting; 6 Historical DNS; 7 Username reuse; 8 Email address formats; 9 Linking accounts; 10 Profile photos and bios; 11 False positives; 12 What profiles reveal; 13 Networks of people; 14 Posts, dates, and timelines; 15 Platform rules and terms; 16 Preserving posts.
 
-Steps: the author's own username checked across sites with Sherlock and a false positive explained; email address formats guessed for the fictional company; what made-up staff profiles reveal; a timeline from posts; reverse image search on a course photo; a photo of a Phnom Penh street geolocated from signs, shadows, and maps; `exiftool` reading GPS and author fields, then removing them; document metadata in the fictional company's PDFs; Have I Been Pwned for the reader's own address and a domain search; the law and ethics of breach data.
+Steps: `whois` and RDAP on course domains and a public organisation's own domain; `dig` for each record type; subdomains found; crt.sh; ASNs and hosting; historical DNS; the author's own username checked with Sherlock and a false positive explained; email formats; made-up staff profiles read; a timeline from posts; platform rules; posts preserved.
 
-### Lesson 3 — Companies, Tools, Your Footprint, and Reporting (chapters 10, 11, 12, 13, 14)
+### Lesson 3 — Images, Metadata, and Breach Data (chapters 7, 8, 9)
 
-Book sections: 1 Staff and roles; 2 Technology fingerprints; 3 Exposed services with Shodan and Censys; 4 Supply chain and partners; 5 theHarvester; 6 SpiderFoot; 7 Maltego graphs; 8 Choosing and checking tools; 9 Auditing yourself; 10 Removing and limiting data; 11 Privacy settings and habits; 12 Helping an organisation shrink its footprint; 13 Structure of a report; 14 Evidence and sources; 15 Confidence language; 16 Handling sensitive findings; 17 The brief and scope; 18 Collecting; 19 Analysing; 20 Reporting.
+Book sections: 1 Reverse image search; 2 Clues in photos: signs, plates, buildings; 3 Sun, shadows, and time; 4 Maps and street views; 5 Verifying an image's origin; 6 EXIF in photos; 7 GPS data; 8 Document metadata; 9 Removing metadata; 10 Metadata in real leaks; 11 What breach data is; 12 Have I Been Pwned; 13 Domain searches for an organisation; 14 The law and ethics of breach data; 15 Advising people after exposure.
 
-Steps: staff roles and email patterns of the fictional company; Wappalyzer and headers fingerprinting its site; Shodan and Censys searches explained on public examples; theHarvester and SpiderFoot run against the fictional company; a Maltego graph; tools compared and checked; the reader's own footprint audited and reduced; a checklist for an organisation; report structure, sources, and confidence words; the project: brief, collection, analysis, and a sourced report.
+Steps: reverse image search on a course photo; a Phnom Penh street photo geolocated from signs, shadows, and maps; an image's origin verified; `exiftool` reading GPS and author fields, then removing them; document metadata in the fictional company's PDFs; Have I Been Pwned for the reader's own address and a domain search; law and ethics; advice after exposure.
+
+### Lesson 4 — Companies and Tools (chapters 10, 11)
+
+Book sections: 1 Staff and roles; 2 Email patterns; 3 Technology fingerprints; 4 Exposed services with Shodan and Censys; 5 Code and secrets in public repositories; 6 Supply chain and partners; 7 theHarvester; 8 SpiderFoot; 9 Maltego graphs; 10 Sherlock and username tools; 11 Choosing and checking tools.
+
+Steps: staff roles and email patterns of the fictional company; Wappalyzer and headers; Shodan and Censys searches on public examples; a planted test secret found in the fictional company's public repository; partners; theHarvester, SpiderFoot, Maltego, and Sherlock compared and checked.
+
+### Lesson 5 — Your Footprint, Reporting, and a Project (chapters 12, 13, 14)
+
+Book sections: 1 Auditing yourself; 2 Removing and limiting data; 3 Privacy settings and habits; 4 Helping staff shrink their footprint; 5 An organisation's footprint checklist; 6 Structure of a report; 7 Evidence and sources; 8 Confidence language; 9 Handling sensitive findings; 10 The brief and scope; 11 Collecting; 12 Analysing; 13 Reporting.
+
+Steps: the reader's own footprint audited and reduced; privacy settings; a staff and organisation checklist; report structure, sources, confidence words, and sensitive findings; the project: brief, collection, analysis, and a sourced report.
 
 ## Promises Between Lessons
 
-| Made in | Promise                     | Kept in                                       |
-| ------- | --------------------------- | --------------------------------------------- |
-| 04      | DNS records                 | 1                                             |
-| 3       | Email patterns for phishing | Social Engineering and Physical Security (16) |
-| 3       | Exposed services            | Network Penetration Testing (13)              |
-| 3       | Intelligence reports        | Cyber Threat Intelligence (30)                |
+| Made in | Promise              | Kept in                                       |
+| ------- | -------------------- | --------------------------------------------- |
+| 04      | DNS records          | 2                                             |
+| 4       | Email patterns       | Social Engineering and Physical Security (16) |
+| 4       | Exposed services     | Network Penetration Testing (13)              |
+| 5       | Intelligence reports | Cyber Threat Intelligence (30)                |

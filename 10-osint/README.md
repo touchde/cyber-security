@@ -5,7 +5,7 @@ Finding information from public sources about domains, companies, and online ide
 **Path:** Offensive
 **Before this course:** All Foundations courses.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons; investigations only of the reader, made-up organisations, and a fictional company built for the course, ending in a sourced report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 72 topics, merged into 5 lessons; investigations only of the reader, made-up organisations, and a fictional company built for the course, ending in a sourced report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,8 +19,10 @@ Finding information from public sources about domains, companies, and online ide
 
 ## Lessons
 
-| #   | Lesson                                          | Outline chapters   | Topics | Status  |
-| --- | ----------------------------------------------- | ------------------ | ------ | ------- |
-| 1   | Rules, Process, Search, and Infrastructure      | 1, 2, 3, 4         | 16     | Planned |
-| 2   | People, Images, Metadata, and Breach Data       | 5, 6, 7, 8, 9      | 20     | Planned |
-| 3   | Companies, Tools, Your Footprint, and Reporting | 10, 11, 12, 13, 14 | 20     | Planned |
+| #   | Lesson                                   | Outline chapters | Topics | Status  |
+| --- | ---------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Rules, Process, and Search               | 1, 2, 3          | 17     | Planned |
+| 2   | Infrastructure and Identities            | 4, 5, 6          | 16     | Planned |
+| 3   | Images, Metadata, and Breach Data        | 7, 8, 9          | 15     | Planned |
+| 4   | Companies and Tools                      | 10, 11           | 11     | Planned |
+| 5   | Your Footprint, Reporting, and a Project | 12, 13, 14       | 13     | Planned |
