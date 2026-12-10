@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                        |
 | --------- | ------- | -------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 25 (configs) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                  |
 | 3         | —       | The author's review                                                                          |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 13 lessons became 13 chapters with 52 topics (2026-12-10, for the author's review) |
-| Lessons  | 3 lessons (16, 16, 20 topics); book only                                                       |
-| Lab      | Wazuh, Suricata, Zeek, Sysmon, TheHive, Shuffle                                                |
-| Look     | New: theme `security-operations`, Roboto and Cousine, a Wat Phnom cover                        |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 13 chapters with 65 topics (2026-12-10, for the author's review) |
+| Lessons  | 5 lessons (12, 11, 15, 14, 13 topics); book only                                              |
+| Lab      | Wazuh, Suricata, Zeek, Sysmon, TheHive, Shuffle                                               |
+| Look     | New: theme `security-operations`, Roboto and Cousine, a Wat Phnom cover                       |
 
 ## Risks
 

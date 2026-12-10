@@ -1,6 +1,6 @@
 # Security Operations (SOC) — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 65 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,34 +25,48 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                            | Outline chapters  | Topics |
-| --- | ------------------------------------------------- | ----------------- | ------ |
-| 1   | The SOC, Logs, the SIEM, and Searching            | 1, 2, 3, 4        | 16     |
-| 2   | Network, Endpoint, EDR, and ATT&CK                | 5, 6, 7, 8        | 16     |
-| 3   | Triage, Cases, Automation, Metrics, and a Project | 9, 10, 11, 12, 13 | 20     |
+| #   | Lesson                             | Outline chapters | Topics |
+| --- | ---------------------------------- | ---------------- | ------ |
+| 1   | The SOC and Logs                   | 1, 2             | 12     |
+| 2   | The SIEM and Searching             | 3, 4             | 11     |
+| 3   | Network, Endpoint, and EDR         | 5, 6, 7          | 15     |
+| 4   | ATT&CK, Triage, and Cases          | 8, 9, 10         | 14     |
+| 5   | Automation, Metrics, and a Project | 11, 12, 13       | 13     |
 
-### Lesson 1 — The SOC, Logs, the SIEM, and Searching (chapters 1, 2, 3, 4)
+### Lesson 1 — The SOC and Logs (chapters 1, 2)
 
-Book sections: 1 SOC roles and tiers; 2 Shifts and services; 3 In-house, outsourced, and hybrid SOCs; 4 A day in a SOC; 5 What to log; 6 Syslog, Windows events, and cloud logs; 7 Collecting with agents and forwarders; 8 Time, parsing, and retention; 9 What a SIEM does; 10 Wazuh and the Elastic Stack; 11 Normalisation and enrichment; 12 Rules and alerts; 13 Query languages: KQL, Lucene, and SPL in short; 14 Searching by time and field; 15 Pivoting between events; 16 Saved searches and dashboards.
+Book sections: 1 SOC services; 2 Roles and tiers; 3 Shifts and on-call; 4 In-house, outsourced, and hybrid SOCs; 5 A day in a SOC; 6 What to log and why; 7 Syslog and journald; 8 Windows events; 9 Cloud and SaaS logs; 10 Application and web server logs; 11 Agents and forwarders; 12 Time sync, parsing, and retention.
 
-Steps: SOC tiers drawn; log sources listed for Acme Co.; agents on Ubuntu and `win-1`; time sync and parsing; Wazuh rules and alerts; searching by time and field, pivoting, and a dashboard.
+Steps: SOC services and tiers drawn; shifts; sourcing models; log sources listed for Acme Co.; syslog and journald on Ubuntu; Windows events from `win-1`; cloud and web server logs; agents and forwarders; time sync, parsing, and retention.
 
-### Lesson 2 — Network, Endpoint, EDR, and ATT&CK (chapters 5, 6, 7, 8)
+### Lesson 2 — The SIEM and Searching (chapters 3, 4)
 
-Book sections: 1 Where sensors go; 2 Suricata alerts; 3 Zeek logs; 4 Reading a suspicious connection; 5 What endpoints can tell; 6 Sysmon events; 7 Linux telemetry with auditd and osquery; 8 Shipping endpoint data; 9 What EDR adds; 10 Detections and responses; 11 Isolating a host; 12 Working with EDR alerts; 13 Tactics and techniques; 14 Mapping alerts to ATT&CK; 15 ATT&CK Navigator; 16 Using ATT&CK to find gaps.
+Book sections: 1 What a SIEM does; 2 Wazuh; 3 The Elastic Stack; 4 Normalisation and enrichment; 5 Rules and alerts; 6 Dashboards; 7 Query languages: KQL and Lucene; 8 SPL in short; 9 Searching by time and field; 10 Pivoting between events; 11 Saved searches.
 
-Steps: a sensor placed, Suricata alerts and Zeek `conn.log` and `dns.log` read for a sample capture; Sysmon events and osquery; EDR concepts with Defender and Wazuh active response; an alert mapped in ATT&CK Navigator.
+Steps: Wazuh and Elastic compared; normalisation and enrichment; a rule and its alert; a dashboard; KQL and Lucene searches by time and field; SPL in short; pivoting from an IP to a user; saved searches.
 
-### Lesson 3 — Triage, Cases, Automation, Metrics, and a Project (chapters 9, 10, 11, 12, 13)
+### Lesson 3 — Network, Endpoint, and EDR (chapters 5, 6, 7)
 
-Book sections: 1 Triage questions; 2 True and false positives; 3 Escalation; 4 Writing up an alert; 5 Case management with TheHive or DFIR-IRIS; 6 Evidence and timelines; 7 Shift handover notes; 8 Working with other teams; 9 What to automate; 10 Enrichment automation; 11 Playbooks with Shuffle; 12 Safety in automated response; 13 Useful and harmful metrics; 14 MTTD and MTTR; 15 Reports for leaders; 16 Improving the SOC; 17 Building the SOC; 18 Generating activity; 19 Handling the alerts; 20 The report.
+Book sections: 1 Where sensors go; 2 Suricata alerts; 3 Zeek's logs: conn, dns, http, ssl; 4 Reading a suspicious connection; 5 Full packet capture and when it is worth it; 6 What endpoints can tell; 7 Sysmon events; 8 Sysmon configurations; 9 Linux telemetry with auditd; 10 osquery; 11 Shipping endpoint data; 12 What EDR adds; 13 Detections and responses; 14 Isolating a host; 15 Working with EDR alerts.
 
-Steps: triage of five alerts from public datasets; true and false positives; escalation; a TheHive case with a timeline; a handover note; Shuffle enriching an IP address; safety limits for automated response; MTTD and MTTR; the project: the lab SOC watching generated test activity, alerts handled, and a report.
+Steps: sensor placement; Suricata alerts and Zeek logs read for a public sample capture; full capture trade-offs; Sysmon events and configurations; auditd and osquery; shipping data; EDR concepts with Defender and Wazuh active response; isolating a host.
+
+### Lesson 4 — ATT&CK, Triage, and Cases (chapters 8, 9, 10)
+
+Book sections: 1 Tactics and techniques; 2 Sub-techniques and procedures; 3 Mapping alerts to ATT&CK; 4 ATT&CK Navigator; 5 Finding gaps with ATT&CK; 6 Triage questions; 7 Enriching an alert; 8 True and false positives; 9 Escalation; 10 Writing up an alert; 11 Case management with TheHive or DFIR-IRIS; 12 Evidence and timelines; 13 Handover notes; 14 Working with other teams.
+
+Steps: tactics, techniques, and procedures; an alert mapped in Navigator; gaps; triage of five alerts from public datasets with enrichment, verdicts, and escalation; a TheHive case with a timeline; a handover note.
+
+### Lesson 5 — Automation, Metrics, and a Project (chapters 11, 12, 13)
+
+Book sections: 1 What to automate; 2 Enrichment automation; 3 Playbooks with Shuffle; 4 Safety in automated response; 5 Useful and harmful metrics; 6 MTTD and MTTR; 7 Alert quality; 8 Reports for leaders; 9 Improving the SOC; 10 Building the SOC; 11 Generating activity; 12 Handling the alerts; 13 The report.
+
+Steps: what to automate; Shuffle enriching an IP; safety limits; MTTD, MTTR, and alert quality; a leadership report; the project: the lab SOC watching safe test activity, alerts handled, and a report.
 
 ## Promises Between Lessons
 
 | Made in | Promise             | Kept in                                       |
 | ------- | ------------------- | --------------------------------------------- |
-| 08      | Wazuh in the lab    | 1                                             |
-| 2       | Detection rules     | Detection Engineering and Threat Hunting (26) |
-| 3       | Escalated incidents | Incident Response (27)                        |
+| 08      | Wazuh in the lab    | 2                                             |
+| 4       | Detection rules     | Detection Engineering and Threat Hunting (26) |
+| 4       | Escalated incidents | Incident Response (27)                        |
