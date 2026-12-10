@@ -49,7 +49,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [07. Python for Security](07-python-for-security/)                                | Foundations            |               3 | 📝 expanded |      ⬜       |
 | [08. Building a Home Lab](08-home-lab/)                                           | Foundations            |               2 | 📝 expanded |      ⬜       |
 | [09. Applied Cryptography](09-cryptography/)                                      | Foundations            |               3 | 📝 expanded |      ⬜       |
-| [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |              14 |     ⬜      |      ⬜       |
+| [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |               3 | 📝 expanded |      ⬜       |
 | [11. Web Application Security](11-web-application-security/)                      | Offensive              |              22 |     ⬜      |      ⬜       |
 | [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |              14 |     ⬜      |      ⬜       |
 | [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |              13 |     ⬜      |      ⬜       |
