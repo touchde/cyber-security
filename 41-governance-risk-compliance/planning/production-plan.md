@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                         |
 | -------- | ---------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 11 chapters with 60 topics (2026-12-10, for the author's review)  |
-| Lessons  | 4 lessons (19, 11, 16, 14 topics); book only                                                   |
+| Lessons  | 4 lessons (19, 16, 16, 9 topics); book only                                                    |
 | Tools    | Spreadsheets, CISO Assistant or Eramba                                                         |
 | Look     | New: theme `governance-risk-compliance`, Lato and Ubuntu Sans Mono, a Leper King Terrace cover |
 

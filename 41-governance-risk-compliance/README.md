@@ -19,9 +19,9 @@ The management side of security: policies, risk management, frameworks such as N
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics | Status  |
-| --- | -------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | GRC, Policies, and Risk                      | 1, 2, 3          | 19     | Planned |
-| 2   | Frameworks and Compliance                    | 4, 5             | 11     | Planned |
-| 3   | Audits, Vendors, and Continuity              | 6, 7, 8          | 16     | Planned |
-| 4   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 14     | Planned |
+| #   | Lesson                             | Outline chapters | Topics | Status  |
+| --- | ---------------------------------- | ---------------- | ------ | ------- |
+| 1   | GRC, Policies, and Risk            | 1, 2, 3          | 19     | Planned |
+| 2   | Frameworks, Compliance, and Audits | 4, 5, 6          | 16     | Planned |
+| 3   | Vendors, Continuity, and Awareness | 7, 8, 9          | 16     | Planned |
+| 4   | Metrics and a Security Programme   | 10, 11           | 9      | Planned |

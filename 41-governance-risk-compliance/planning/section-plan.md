@@ -25,12 +25,12 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics |
-| --- | -------------------------------------------- | ---------------- | ------ |
-| 1   | GRC, Policies, and Risk                      | 1, 2, 3          | 19     |
-| 2   | Frameworks and Compliance                    | 4, 5             | 11     |
-| 3   | Audits, Vendors, and Continuity              | 6, 7, 8          | 16     |
-| 4   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 14     |
+| #   | Lesson                             | Outline chapters | Topics |
+| --- | ---------------------------------- | ---------------- | ------ |
+| 1   | GRC, Policies, and Risk            | 1, 2, 3          | 19     |
+| 2   | Frameworks, Compliance, and Audits | 4, 5, 6          | 16     |
+| 3   | Vendors, Continuity, and Awareness | 7, 8, 9          | 16     |
+| 4   | Metrics and a Security Programme   | 10, 11           | 9      |
 
 ### Lesson 1 — GRC, Policies, and Risk (chapters 1, 2, 3)
 
@@ -38,23 +38,23 @@ Book sections: 1 Governance; 2 Risk; 3 Compliance; 4 Roles: board, CISO, risk ow
 
 Steps: GRC roles for a clinic; tools; a policy hierarchy; acceptable use, access control, and classification policies written; approvals and exceptions; a risk assessment for the clinic with appetite, qualitative scoring, FAIR in short, a register, treatments, and a risk report.
 
-### Lesson 2 — Frameworks and Compliance (chapters 4, 5)
+### Lesson 2 — Frameworks, Compliance, and Audits (chapters 4, 5, 6)
 
-Book sections: 1 NIST CSF 2.0 functions and profiles; 2 ISO/IEC 27001:2022 clauses; 3 ISO 27001 Annex A controls; 4 CIS Controls v8.1 and implementation groups; 5 Choosing a framework; 6 Mapping frameworks to each other; 7 PCI DSS 4.0; 8 Data protection laws and GDPR as a reference; 9 Cambodian laws and regulations; 10 National Bank of Cambodia rules for banks; 11 Contracts and customer requirements.
+Book sections: 1 NIST CSF 2.0 functions and profiles; 2 ISO/IEC 27001:2022 clauses; 3 ISO 27001 Annex A controls; 4 CIS Controls v8.1 and implementation groups; 5 Choosing a framework; 6 Mapping frameworks to each other; 7 PCI DSS 4.0; 8 Data protection laws and GDPR as a reference; 9 Cambodian laws and regulations; 10 National Bank of Cambodia rules for banks; 11 Contracts and customer requirements; 12 Internal and external audits; 13 Certification audits; 14 Collecting evidence; 15 Findings and corrective actions; 16 Continuous compliance.
 
-Steps: a CSF 2.0 profile; ISO 27001 clauses and Annex A; CIS implementation groups; choosing and mapping frameworks in a GRC tool; PCI DSS scope for Mekong Microfinance; data protection duties; Cambodian laws and NBC rules; contract requirements.
+Steps: a CSF 2.0 profile; ISO 27001 clauses and Annex A; CIS implementation groups; choosing and mapping frameworks in a GRC tool; PCI DSS scope for Mekong Microfinance; data protection duties; Cambodian laws and NBC rules; contract requirements. Audit types and a certification audit; evidence collected; corrective actions; continuous compliance.
 
-### Lesson 3 — Audits, Vendors, and Continuity (chapters 6, 7, 8)
+### Lesson 3 — Vendors, Continuity, and Awareness (chapters 7, 8, 9)
 
-Book sections: 1 Internal and external audits; 2 Certification audits; 3 Collecting evidence; 4 Findings and corrective actions; 5 Continuous compliance; 6 Vendor inventories; 7 Tiering vendors; 8 Questionnaires and assessments; 9 Contracts and SLAs; 10 Monitoring suppliers; 11 Cloud and SaaS providers; 12 Business impact analysis; 13 RPO and RTO; 14 Continuity plans; 15 DR strategies; 16 Exercises.
+Book sections: 1 Vendor inventories; 2 Tiering vendors; 3 Questionnaires and assessments; 4 Contracts and SLAs; 5 Monitoring suppliers; 6 Cloud and SaaS providers; 7 Business impact analysis; 8 RPO and RTO; 9 Continuity plans; 10 DR strategies; 11 Exercises; 12 What changes behaviour; 13 Programme design; 14 Role-based training; 15 Phishing simulations with consent and care; 16 Measuring awareness.
 
-Steps: audit types and a certification audit; evidence collected; corrective actions; continuous compliance; a vendor inventory, tiers, a questionnaire, contract clauses, monitoring, and SaaS providers; a business impact analysis with RPO and RTO, a continuity plan, DR strategies, and an exercise.
+Steps: a vendor inventory, tiers, a questionnaire, contract clauses, monitoring, and SaaS providers; a business impact analysis with RPO and RTO, a continuity plan, DR strategies, and an exercise; an awareness programme with role-based training and careful phishing simulations.
 
-### Lesson 4 — Awareness, Metrics, and a Security Programme (chapters 9, 10, 11)
+### Lesson 4 — Metrics and a Security Programme (chapters 10, 11)
 
-Book sections: 1 What changes behaviour; 2 Programme design; 3 Role-based training; 4 Phishing simulations with consent and care; 5 Measuring awareness; 6 Good and bad metrics; 7 KPIs and KRIs; 8 Dashboards for leaders; 9 Telling a story with data; 10 Assessment; 11 Policies; 12 Risk register; 13 Roadmap; 14 Board report.
+Book sections: 1 Good and bad metrics; 2 KPIs and KRIs; 3 Dashboards for leaders; 4 Telling a story with data; 5 Assessment; 6 Policies; 7 Risk register; 8 Roadmap; 9 Board report.
 
-Steps: an awareness programme with role-based training and careful phishing simulations; KPIs and KRIs; a leadership dashboard; the project: a security programme for the clinic with policies, a register, a roadmap, and a board report.
+Steps: KPIs and KRIs; a leadership dashboard; the project: a security programme for the clinic with an assessment, policies, a register, a roadmap, and a board report.
 
 ## Promises Between Lessons
 
