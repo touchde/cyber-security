@@ -1,63 +1,73 @@
 # Active Directory Attack and Defense — Lesson Plan
 
-The 15 outline chapters contain 83 distinct topics, grouped into 4 book lessons. Planned on 2026-12-10 for author review.
+How the 15 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 15 chapters with 88 topics, merged into 5 lessons.
 
-**Book only:** English `en/book.md` and course lab materials. No slides, scripts, or Khmer at this stage.
+**Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
-**Scope:** Every hands-on exercise is limited to the isolated course lab, synthetic data, and authorized systems. Each lesson pairs observations with detection, mitigation, cleanup, and reporting.
+**Who it is for:** someone who finished Windows and Active Directory (05). The learner leaves able to explain AD's structure and trust; enumerate a lab domain with minimum privilege; read BloodHound attack paths and remove stale exposures; explain Kerberos, NTLM, delegation, AD CS, and replication risks and the configuration that closes each; detect domain abuse; and design tiered administration and recovery.
+
+**Decisions (2026-12-10):**
+
+- **Isolated lab domain only:** `ad.acme.example` on Samba `dc-1` and, where Windows Server features are needed, an x86 Windows Server VM (an author prerequisite); `cs-ad-*` dashboards on 59140–59149.
+- **Defence-led:** each risk is shown as a condition in the lab, the event it creates, and the fix; demonstrations use synthetic accounts and stay at the outline level.
+- **Tools:** BloodHound Community Edition, PingCastle, Locksmith, PSPKIAudit, and the course 25 SIEM.
+- **Real guidance:** Microsoft's tiering and AD CS hardening guidance, dated.
+- **No storyline and no characters:** each lesson stands alone; examples use the made-up organisations in `EXAMPLE-DATA.md`.
+
+**Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
+
+| Topic                 | Taught in full in                             |
+| --------------------- | --------------------------------------------- |
+| Windows and AD basics | Windows and Active Directory (05)             |
+| Network testing       | Network Penetration Testing (13)              |
+| Adversary emulation   | Red Teaming and Adversary Emulation (21)      |
+| Identity platforms    | Identity and Access Management (36)           |
+| Detection             | Detection Engineering and Threat Hunting (26) |
 
 ## Lessons
 
-| # | Lesson | Outline chapters | Topics |
-|---:|---|---|---:|
-| 1 | Domain Structure and Attack-Path Mapping | 1–3 | 15 |
-| 2 | Credential and Authentication Risks | 4–6 | 17 |
-| 3 | Trust Abuse and Domain-Wide Impact | 7–10 | 23 |
-| 4 | Detection, Hardening, and Recovery | 11–15 | 28 |
+| #   | Lesson                                         | Outline chapters | Topics |
+| --- | ---------------------------------------------- | ---------------- | ------ |
+| 1   | Why AD, Its Architecture, and Safe Enumeration | 1, 2, 3          | 16     |
+| 2   | Attack Paths and Kerberos Risks                | 4, 5, 6          | 17     |
+| 3   | NTLM, Credential Reuse, and Delegation         | 7, 8, 9          | 17     |
+| 4   | Certificates, Replication, and Hybrid Identity | 10, 11, 12       | 18     |
+| 5   | Detection, Tiering, Recovery, and a Project    | 13, 14, 15       | 20     |
 
-### Lesson 1 — Domain Structure and Attack-Path Mapping
+### Lesson 1 — Why AD, Its Architecture, and Safe Enumeration (chapters 1, 2, 3)
 
-This lesson covers:
-- **Chapter 1: Why Attackers Target Active Directory** (4 topics): identity as control plane — domain assets and trust, common failure patterns — business impact, attack-path versus isolated flaw, defensive objectives.
-- **Chapter 2: Domain Architecture and Trust Boundaries** (5 topics): forests, domains, and OUs, users, groups, and computers, domain controllers and replication, authentication flow, trusts and administrative tiers — lab topology.
-- **Chapter 3: Safe Domain Enumeration** (6 topics): LDAP object types, users, groups, and computers, SPNs and service accounts, ACL relationships, minimum-privilege collection, audit logging and scope.
+Book sections: 1 Identity as the control plane; 2 Common failure patterns and business impact; 3 Attack paths against isolated flaws; 4 Defensive objectives; 5 Forests, domains, and OUs; 6 Users, groups, and computers; 7 Group Policy; 8 Domain controllers and replication; 9 Kerberos and NTLM authentication flow; 10 Trusts and administrative tiers; 11 The lab domain; 12 LDAP object types; 13 SPNs and service accounts; 14 ACL relationships; 15 Minimum-privilege collection; 16 Audit logging and scope.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: identity as the control plane; failure patterns; attack paths; forests, OUs, Group Policy, DCs, authentication, trusts, and tiers in the lab domain; LDAP objects, SPNs, and ACLs enumerated with a low-privilege account; collection logged in the SIEM.
 
-### Lesson 2 — Credential and Authentication Risks
+### Lesson 2 — Attack Paths and Kerberos Risks (chapters 4, 5, 6)
 
-This lesson covers:
-- **Chapter 4: Attack-Path Graphs and BloodHound** (6 topics): graph nodes and edges, shortest path versus realistic path, privilege edge meaning, data collection scope, validate graph findings, remove stale exposures.
-- **Chapter 5: Credential Exposure and Kerberos Risks** (6 topics): Kerberos tickets and service principals, password storage risks, service account lifecycle, offline cracking cost factors, gMSA and managed identities, detection opportunities.
-- **Chapter 6: AS-REP and Service Ticket Risk Models** (5 topics): pre-authentication purpose, service-ticket exposure conditions, synthetic lab-only demonstrations, password strength and rotation, event signals — configuration fixes.
+Book sections: 1 Graph nodes and edges; 2 Shortest path against realistic path; 3 Privilege edge meaning; 4 Data collection scope; 5 Validating graph findings; 6 Removing stale exposures; 7 Kerberos tickets and service principals; 8 Password storage risks; 9 Service account lifecycle; 10 Offline cracking cost factors; 11 gMSA and managed identities; 12 Detection opportunities; 13 Pre-authentication purpose; 14 Service-ticket exposure conditions; 15 Synthetic lab-only demonstrations; 16 Password strength and rotation; 17 Event signals and configuration fixes.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: BloodHound CE graphs of the lab domain; realistic paths; validating findings and removing stale edges; Kerberos tickets and service accounts; storage risks and cracking cost; gMSA; pre-authentication and service-ticket exposure shown with synthetic accounts, their events, and the configuration fixes.
 
-### Lesson 3 — Trust Abuse and Domain-Wide Impact
+### Lesson 3 — NTLM, Credential Reuse, and Delegation (chapters 7, 8, 9)
 
-This lesson covers:
-- **Chapter 7: NTLM Relay Conditions and Defenses** (6 topics): challenge-response flow, signing and channel binding, name-resolution poisoning risk, relay prerequisites, SMB and LDAP protections, disablement planning.
-- **Chapter 8: Credential Reuse: Hashes, Tickets, and Detection** (6 topics): hashes versus passwords, ticket types and lifetimes, credential reuse conditions, credential guard and protected users, logon telemetry, reset and containment.
-- **Chapter 9: Delegation and Service Account Boundaries** (5 topics): unconstrained, constrained, and resource-based delegation, delegation trust, service account privileges, exposure review, safer configuration — monitoring.
-- **Chapter 10: Certificate Services Misconfiguration Risks** (6 topics): CA and template roles, enrollment permissions, EKUs and issuance policy, template review, certificate lifecycle, defensive auditing and remediation.
+Book sections: 1 Challenge-response flow; 2 Signing and channel binding; 3 Name-resolution poisoning risk; 4 Relay prerequisites; 5 SMB and LDAP protections; 6 Disablement planning; 7 Hashes against passwords; 8 Ticket types and lifetimes; 9 Credential reuse conditions; 10 Credential Guard and Protected Users; 11 Logon telemetry; 12 Reset and containment; 13 Unconstrained, constrained, and resource-based delegation; 14 Delegation trust; 15 Service account privileges; 16 Safer configuration; 17 Exposure review and monitoring.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: NTLM challenge-response; signing and channel binding; name-resolution poisoning risk and its fixes; NTLM disablement planning; hashes and tickets; Credential Guard and Protected Users; logon telemetry and containment; delegation types reviewed with safer configuration and monitoring.
 
-### Lesson 4 — Detection, Hardening, and Recovery
+### Lesson 4 — Certificates, Replication, and Hybrid Identity (chapters 10, 11, 12)
 
-This lesson covers:
-- **Chapter 11: Replication Rights and Domain-Wide Impact** (5 topics): directory replication model, replication permissions, sensitive privilege assignments, synthetic impact demonstration — event monitoring, recovery and credential rotation.
-- **Chapter 12: Hybrid Identity and Entra ID Boundaries** (5 topics): sync architecture, cloud and on-prem identity paths, privileged role separation, token and device trust — conditional access, hybrid incident containment.
-- **Chapter 13: Detecting Domain Abuse** (6 topics): Windows event sources, authentication patterns, directory changes, identity sensors, baselining and false positives, detection-to-response workflow.
-- **Chapter 14: Tiered Administration and Recovery** (6 topics): administrative tier model, PAW and privileged access, domain controller hardening, backup and recovery, break-glass accounts, continuous review.
-- **Chapter 15: Practical Project: Assess and Defend the Lab Domain** (6 topics): scope and rules, domain inventory, prioritized attack paths, validate detections, apply hardening, retest and report.
+Book sections: 1 CA and template roles; 2 Enrolment permissions; 3 EKUs and issuance policy; 4 Template review; 5 Certificate lifecycle; 6 Auditing with Locksmith and PSPKIAudit; 7 Remediation; 8 Directory replication model; 9 Replication permissions and sensitive privileges; 10 Synthetic impact demonstration; 11 Event monitoring; 12 Recovery and credential rotation; 13 Sync architecture; 14 Cloud and on-prem identity paths; 15 Privileged role separation; 16 Token and device trust; 17 Conditional access; 18 Hybrid incident containment.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: AD CS roles, templates, enrolment rights, and EKUs audited with Locksmith and PSPKIAudit and fixed; replication rights reviewed with event monitoring and recovery; hybrid sync, role separation, token and device trust, conditional access, and containment.
 
-## Cross-Course Boundaries
+### Lesson 5 — Detection, Tiering, Recovery, and a Project (chapters 13, 14, 15)
 
-| Topic | Full treatment |
-|---|---|
-| Foundational networking, operating systems, and scripting | Courses 02–07 |
-| Detection, incident response, and remediation operations | Courses 22–30 |
-| Course-specific deeper material | See the course README prerequisites and related courses |
+Book sections: 1 Windows event sources; 2 Authentication patterns; 3 Directory changes; 4 Identity sensors; 5 Honeytokens and decoy accounts; 6 Baselining and false positives; 7 Detection-to-response workflow; 8 Administrative tier model; 9 PAWs and privileged access; 10 Domain controller hardening; 11 Backup and forest recovery; 12 krbtgt rotation; 13 Break-glass accounts; 14 Continuous review; 15 Scope and rules; 16 Domain inventory; 17 Prioritised attack paths; 18 Validating detections; 19 Applying hardening; 20 Retest and report.
+
+Steps: event sources, authentication patterns, directory changes, sensors, honeytokens, baselines, and response; the tier model, PAWs, DC hardening, forest recovery, krbtgt rotation, and break-glass accounts; the project: the lab domain assessed with PingCastle and BloodHound, detections validated, hardening applied, and retested.
+
+## Promises Between Lessons
+
+| Made in | Promise            | Kept in                                       |
+| ------- | ------------------ | --------------------------------------------- |
+| 05      | AD basics          | 1                                             |
+| 5       | Detection          | Detection Engineering and Threat Hunting (26) |
+| 4       | Identity platforms | Identity and Access Management (36)           |
