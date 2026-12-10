@@ -5,7 +5,7 @@ How online payment and banking fraud works and how banks and apps stop it: digit
 **Path:** Specialized and Career
 **Before this course:** Web Application Security, and Security Operations.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons; synthetic microfinance data, fraud types and regional scams, detection features, rules tested for precision and recall, KYC and AML, and user protection. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 12 chapters with 59 topics, merged into 4 lessons; synthetic microfinance data, fraud types and regional scams, detection features, rules tested for precision and recall, KYC and AML, and user protection. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,6 +21,7 @@ How online payment and banking fraud works and how banks and apps stop it: digit
 
 | #   | Lesson                                              | Outline chapters | Topics | Status  |
 | --- | --------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Payments, Fraud, Takeover, and Scams                | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Cards, QR, Mules, and Detection Systems             | 5, 6, 7, 8       | 16     | Planned |
-| 3   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 16     | Planned |
+| 1   | Payments, the Fraud Landscape, and Account Takeover | 1, 2, 3          | 16     | Planned |
+| 2   | Scams, Cards, and QR Payments                       | 4, 5, 6          | 15     | Planned |
+| 3   | Mules and Detection Systems                         | 7, 8             | 10     | Planned |
+| 4   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 18     | Planned |

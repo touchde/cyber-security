@@ -6,66 +6,76 @@ How online payment and banking fraud works and how banks and apps stop it: digit
 
 ## Chapter 1: How Digital Payments Work
 
-1. Cards, transfers, and wallets
-2. Bakong and KHQR in Cambodia
-3. Payment messages and settlement
-4. Where fraud enters
+1. Cards and card networks
+2. Bank transfers and real-time payments
+3. Bakong and KHQR in Cambodia
+4. Mobile wallets
+5. Payment messages and settlement
+6. Where fraud enters
 
 ## Chapter 2: The Fraud Landscape
 
 1. Kinds of fraud
-2. Fraud in Southeast Asia
-3. First-party and third-party fraud
+2. First-party and third-party fraud
+3. Fraud in Southeast Asia
 4. Measuring fraud losses
 
 ## Chapter 3: Account Takeover
 
 1. How accounts are taken over
-2. SIM swap
-3. Device binding and risk-based authentication
-4. Detecting takeover
+2. Credential stuffing
+3. SIM swap
+4. Device binding
+5. Risk-based authentication
+6. Detecting takeover
 
 ## Chapter 4: Social Engineering and Scam Calls
 
-1. Impersonation scams
-2. Investment and romance scams
-3. Scam centres in the region
-4. Warning users at the right moment
+1. Impersonation of banks and officials
+2. Investment scams
+3. Romance scams
+4. Scam centres in the region
+5. Authorised push payment fraud
+6. Warning users at the right moment
 
 ## Chapter 5: Card Fraud and Skimming
 
-1. Card-present and card-not-present
-2. Skimming and its defences
-3. 3-D Secure
-4. PCI DSS 4.0 in short
+1. Card-present and card-not-present fraud
+2. Skimming and shimming
+3. Tokenised cards and EMV
+4. 3-D Secure
+5. PCI DSS 4.0 in short
 
 ## Chapter 6: QR and Mobile Payment Fraud
 
 1. Fake and swapped QR codes
-2. Mobile banking malware in reports
+2. Mobile banking malware in public reports
 3. App protections
 4. Merchant checks
 
 ## Chapter 7: Money Mules and Laundering
 
 1. Mule recruitment
-2. Laundering stages
+2. The stages of laundering
 3. Detecting mule accounts
 4. Working with law enforcement
 
 ## Chapter 8: Fraud Detection Systems
 
 1. Rules, scores, and models
-2. Features: device, behaviour, velocity
-3. Machine learning in fraud
-4. False positives and customer friction
+2. Device and behavioural features
+3. Velocity features
+4. Machine learning in fraud
+5. False positives and customer friction
+6. Feedback loops
 
 ## Chapter 9: Transaction Monitoring and Rules
 
 1. Writing rules
 2. Thresholds and velocity checks
 3. Testing rules on data
-4. Case handling
+4. Precision and recall
+5. Case handling
 
 ## Chapter 10: Know Your Customer and Anti-Money-Laundering
 
@@ -73,6 +83,7 @@ How online payment and banking fraud works and how banks and apps stop it: digit
 2. Sanctions and PEP screening
 3. Suspicious transaction reports
 4. Cambodia's AML rules in short
+5. FATF and the grey list
 
 ## Chapter 11: Protecting Users From Scams
 

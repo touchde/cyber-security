@@ -1,6 +1,6 @@
 # Fraud and Banking Security — Lesson Plan
 
-How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons.
+How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 12 chapters with 59 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -27,31 +27,38 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                              | Outline chapters | Topics |
 | --- | --------------------------------------------------- | ---------------- | ------ |
-| 1   | Payments, Fraud, Takeover, and Scams                | 1, 2, 3, 4       | 16     |
-| 2   | Cards, QR, Mules, and Detection Systems             | 5, 6, 7, 8       | 16     |
-| 3   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 16     |
+| 1   | Payments, the Fraud Landscape, and Account Takeover | 1, 2, 3          | 16     |
+| 2   | Scams, Cards, and QR Payments                       | 4, 5, 6          | 15     |
+| 3   | Mules and Detection Systems                         | 7, 8             | 10     |
+| 4   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 18     |
 
-### Lesson 1 — Payments, Fraud, Takeover, and Scams (chapters 1, 2, 3, 4)
+### Lesson 1 — Payments, the Fraud Landscape, and Account Takeover (chapters 1, 2, 3)
 
-Book sections: 1 Cards, transfers, and wallets; 2 Bakong and KHQR in Cambodia; 3 Payment messages and settlement; 4 Where fraud enters; 5 Kinds of fraud; 6 Fraud in Southeast Asia; 7 First-party and third-party fraud; 8 Measuring fraud losses; 9 How accounts are taken over; 10 SIM swap; 11 Device binding and risk-based authentication; 12 Detecting takeover; 13 Impersonation scams; 14 Investment and romance scams; 15 Scam centres in the region; 16 Warning users at the right moment.
+Book sections: 1 Cards and card networks; 2 Bank transfers and real-time payments; 3 Bakong and KHQR in Cambodia; 4 Mobile wallets; 5 Payment messages and settlement; 6 Where fraud enters; 7 Kinds of fraud; 8 First-party and third-party fraud; 9 Fraud in Southeast Asia; 10 Measuring fraud losses; 11 How accounts are taken over; 12 Credential stuffing; 13 SIM swap; 14 Device binding; 15 Risk-based authentication; 16 Detecting takeover.
 
-Steps: a payment's path drawn, KHQR explained; fraud types in a table; account takeover signals in synthetic logins; device binding and step-up authentication; scam types from public reports and a warning design.
+Steps: a card payment and a transfer drawn; Bakong and KHQR explained; wallets; settlement; fraud entry points; fraud types; regional figures with dates; account takeover signals in synthetic logins: stuffing, SIM swap, device binding, and step-up authentication.
 
-### Lesson 2 — Cards, QR, Mules, and Detection Systems (chapters 5, 6, 7, 8)
+### Lesson 2 — Scams, Cards, and QR Payments (chapters 4, 5, 6)
 
-Book sections: 1 Card-present and card-not-present; 2 Skimming and its defences; 3 3-D Secure; 4 PCI DSS 4.0 in short; 5 Fake and swapped QR codes; 6 Mobile banking malware in reports; 7 App protections; 8 Merchant checks; 9 Mule recruitment; 10 Laundering stages; 11 Detecting mule accounts; 12 Working with law enforcement; 13 Rules, scores, and models; 14 Features: device, behaviour, velocity; 15 Machine learning in fraud; 16 False positives and customer friction.
+Book sections: 1 Impersonation of banks and officials; 2 Investment scams; 3 Romance scams; 4 Scam centres in the region; 5 Authorised push payment fraud; 6 Warning users at the right moment; 7 Card-present and card-not-present fraud; 8 Skimming and shimming; 9 Tokenised cards and EMV; 10 3-D Secure; 11 PCI DSS 4.0 in short; 12 Fake and swapped QR codes; 13 Mobile banking malware in public reports; 14 App protections; 15 Merchant checks.
 
-Steps: card fraud and 3-D Secure; PCI DSS 4.0 summary; swapped QR codes and merchant checks; mule patterns in synthetic data; features and a model compared with rules.
+Steps: scam types from public reports; scam centres; APP fraud; a warning design; card fraud, skimming, EMV, tokenised cards, and 3-D Secure; PCI DSS 4.0 summary; swapped QR codes; mobile banking malware reports; app protections; merchant checks.
 
-### Lesson 3 — Rules, KYC and AML, Protecting Users, and a Project (chapters 9, 10, 11, 12)
+### Lesson 3 — Mules and Detection Systems (chapters 7, 8)
 
-Book sections: 1 Writing rules; 2 Thresholds and velocity checks; 3 Testing rules on data; 4 Case handling; 5 KYC and eKYC; 6 Sanctions and PEP screening; 7 Suspicious transaction reports; 8 Cambodia's AML rules in short; 9 In-app warnings and delays; 10 Confirmation of payee; 11 User education; 12 Reimbursement and recovery; 13 The data; 14 Rules; 15 Testing; 16 Report.
+Book sections: 1 Mule recruitment; 2 The stages of laundering; 3 Detecting mule accounts; 4 Working with law enforcement; 5 Rules, scores, and models; 6 Device and behavioural features; 7 Velocity features; 8 Machine learning in fraud; 9 False positives and customer friction; 10 Feedback loops.
 
-Steps: velocity and threshold rules in DuckDB tested for precision and recall; KYC, sanctions screening, and STRs; confirmation of payee and in-app delays; the project: a ruleset built and tested on synthetic data with a report.
+Steps: mule recruitment and laundering stages; mule patterns in synthetic data; law enforcement; device, behavioural, and velocity features; a scikit-learn model compared with rules; friction and feedback.
+
+### Lesson 4 — Rules, KYC and AML, Protecting Users, and a Project (chapters 9, 10, 11, 12)
+
+Book sections: 1 Writing rules; 2 Thresholds and velocity checks; 3 Testing rules on data; 4 Precision and recall; 5 Case handling; 6 KYC and eKYC; 7 Sanctions and PEP screening; 8 Suspicious transaction reports; 9 Cambodia's AML rules in short; 10 FATF and the grey list; 11 In-app warnings and delays; 12 Confirmation of payee; 13 User education; 14 Reimbursement and recovery; 15 The data; 16 Rules; 17 Testing; 18 Report.
+
+Steps: velocity and threshold rules in DuckDB tested for precision and recall; case handling; KYC, sanctions screening, STRs, Cambodia's AML rules, and FATF; confirmation of payee, delays, education, and reimbursement; the project: a ruleset built and tested on synthetic data with a report.
 
 ## Promises Between Lessons
 
 | Made in | Promise      | Kept in                               |
 | ------- | ------------ | ------------------------------------- |
 | 11      | API security | 1                                     |
-| 3       | Compliance   | Governance, Risk, and Compliance (41) |
+| 4       | Compliance   | Governance, Risk, and Compliance (41) |
