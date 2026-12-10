@@ -24,7 +24,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                     |
 | --------- | ------- | --------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 11 (code pairs and tests) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                |
+| 1         | 1–6     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                               |
 | 3         | —       | The author's review                                                                                       |
 
@@ -32,8 +32,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                         |
 | -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 22 lessons became 22 chapters with 88 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (24, 24, 24, 16 topics); book only                                                   |
+| Outline  | The draft's 0 lessons became 22 chapters with 111 topics (2026-12-10, for the author's review) |
+| Lessons  | 6 lessons (20, 16, 17, 22, 17, 19 topics); book only                                           |
 | Targets  | Juice Shop, DVWA, WebGoat, crAPI, a GraphQL app                                                |
 | Look     | New: theme `web-application-security`, Figtree and Geist Mono, an Angkor Thom South Gate cover |
 

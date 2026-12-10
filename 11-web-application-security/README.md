@@ -5,7 +5,7 @@ Finding and fixing web vulnerabilities on deliberately vulnerable lab apps, foll
 **Path:** Offensive
 **Before this course:** OSINT.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 22 lessons became 22 chapters with 88 topics, merged into 4 lessons; lab web apps only, each flaw recognised, shown, and fixed in code, ending with a report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 22 chapters with 111 topics, merged into 6 lessons; lab web apps only, each flaw recognised, shown, and fixed in code, ending with a report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,9 +19,11 @@ Finding and fixing web vulnerabilities on deliberately vulnerable lab apps, foll
 
 ## Lessons
 
-| #   | Lesson                                           | Outline chapters       | Topics | Status  |
-| --- | ------------------------------------------------ | ---------------------- | ------ | ------- |
-| 1   | Web Apps, Proxies, Discovery, and Authentication | 1, 2, 3, 4, 5, 6       | 24     | Planned |
-| 2   | Access Control and Injection Flaws               | 7, 8, 9, 10, 11, 12    | 24     | Planned |
-| 3   | Uploads, Parsers, Templates, APIs, and Tokens    | 13, 14, 15, 16, 17, 18 | 24     | Planned |
-| 4   | Logic, Headers, Reporting, and a Project         | 19, 20, 21, 22         | 16     | Planned |
+| #   | Lesson                                       | Outline chapters   | Topics | Status  |
+| --- | -------------------------------------------- | ------------------ | ------ | ------- |
+| 1   | Web Apps, Proxies, and the Top 10            | 1, 2, 3, 4         | 20     | Planned |
+| 2   | Authentication, Sessions, and Access Control | 5, 6, 7            | 16     | Planned |
+| 3   | Injection and Browser-Side Flaws             | 8, 9, 10           | 17     | Planned |
+| 4   | Server-Side Flaws                            | 11, 12, 13, 14, 15 | 22     | Planned |
+| 5   | APIs, GraphQL, and Tokens                    | 16, 17, 18         | 17     | Planned |
+| 6   | Logic, Headers, Reporting, and a Project     | 19, 20, 21, 22     | 19     | Planned |

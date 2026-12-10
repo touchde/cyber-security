@@ -50,7 +50,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [08. Building a Home Lab](08-home-lab/)                                           | Foundations            |       3 | 📝 expanded |      ⬜       |
 | [09. Applied Cryptography](09-cryptography/)                                      | Foundations            |       5 | 📝 expanded |      ⬜       |
 | [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |       5 | 📝 expanded |      ⬜       |
-| [11. Web Application Security](11-web-application-security/)                      | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [11. Web Application Security](11-web-application-security/)                      | Offensive              |       6 | 📝 expanded |      ⬜       |
 | [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |       3 | 📝 expanded |      ⬜       |
 | [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |       4 | 📝 expanded |      ⬜       |

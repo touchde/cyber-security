@@ -1,6 +1,6 @@
 # Web Application Security — Lesson Plan
 
-How the 22 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 22 lessons became 22 chapters with 88 topics, merged into 4 lessons.
+How the 22 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 22 chapters with 111 topics, merged into 6 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -16,51 +16,65 @@ How the 22 outline chapters become lessons, so every topic has a place. Planned 
 
 **Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
 
-| Topic                        | Taught in full in                                      |
-| ---------------------------- | ------------------------------------------------------ |
-| HTTP and TLS                 | Networking for Security (04)                           |
-| Mobile back ends             | Mobile App Penetration Testing (12)                    |
-| Network testing              | Network Penetration Testing (13)                       |
-| Secure coding, SAST and DAST | Secure Development and DevSecOps (32)                  |
-| Bug bounty work              | Security Careers and Certifications (42), bug bounties |
+| Topic                        | Taught in full in                     |
+| ---------------------------- | ------------------------------------- |
+| HTTP and TLS                 | Networking for Security (04)          |
+| Mobile back ends             | Mobile App Penetration Testing (12)   |
+| Network testing              | Network Penetration Testing (13)      |
+| Secure coding, SAST and DAST | Secure Development and DevSecOps (32) |
+| Bug bounty work              | Bug Bounty Hunting (34)               |
 
 ## Lessons
 
-| #   | Lesson                                           | Outline chapters       | Topics |
-| --- | ------------------------------------------------ | ---------------------- | ------ |
-| 1   | Web Apps, Proxies, Discovery, and Authentication | 1, 2, 3, 4, 5, 6       | 24     |
-| 2   | Access Control and Injection Flaws               | 7, 8, 9, 10, 11, 12    | 24     |
-| 3   | Uploads, Parsers, Templates, APIs, and Tokens    | 13, 14, 15, 16, 17, 18 | 24     |
-| 4   | Logic, Headers, Reporting, and a Project         | 19, 20, 21, 22         | 16     |
+| #   | Lesson                                       | Outline chapters   | Topics |
+| --- | -------------------------------------------- | ------------------ | ------ |
+| 1   | Web Apps, Proxies, and the Top 10            | 1, 2, 3, 4         | 20     |
+| 2   | Authentication, Sessions, and Access Control | 5, 6, 7            | 16     |
+| 3   | Injection and Browser-Side Flaws             | 8, 9, 10           | 17     |
+| 4   | Server-Side Flaws                            | 11, 12, 13, 14, 15 | 22     |
+| 5   | APIs, GraphQL, and Tokens                    | 16, 17, 18         | 17     |
+| 6   | Logic, Headers, Reporting, and a Project     | 19, 20, 21, 22     | 19     |
 
-### Lesson 1 — Web Apps, Proxies, Discovery, and Authentication (chapters 1, 2, 3, 4, 5, 6)
+### Lesson 1 — Web Apps, Proxies, and the Top 10 (chapters 1, 2, 3, 4)
 
-Book sections: 1 Browsers, servers, and HTTP; 2 Front ends, back ends, and APIs; 3 The same-origin policy; 4 Where web flaws come from; 5 What an intercepting proxy does; 6 Burp Suite Community basics; 7 Scope and the site map; 8 OWASP ZAP as a free alternative; 9 What the Top 10 is; 10 The 2025 list in short; 11 ASVS and the Web Security Testing Guide; 12 Using the list without being limited by it; 13 Mapping an application; 14 Finding forgotten files and paths; 15 Endpoints in JavaScript; 16 Fingerprinting technology; 17 Weak login and registration; 18 Rate limits and lockouts; 19 Password reset flaws; 20 Multi-factor authentication done well; 21 Cookies and session IDs; 22 Cookie flags; 23 Session fixation and logout; 24 Defending sessions.
+Book sections: 1 Browsers, servers, and HTTP; 2 Front ends, back ends, and APIs; 3 Cookies and state; 4 The same-origin policy; 5 Where web flaws come from; 6 What an intercepting proxy does; 7 Setting up Burp with a browser; 8 Proxy, Repeater, and Comparer; 9 Scope and the site map; 10 OWASP ZAP as a free alternative; 11 What the Top 10 is; 12 The 2025 list in short; 13 ASVS; 14 The Web Security Testing Guide; 15 Using the list without being limited by it; 16 Mapping an application; 17 Forgotten files and paths; 18 Endpoints in JavaScript; 19 Fingerprinting technology; 20 robots.txt, sitemaps, and source maps.
 
-Steps (Kali VM with a browser through Burp; targets in Docker): an HTTP request read by hand; the same-origin policy; Burp's proxy, scope, and site map; ZAP compared; the Top 10 in a table; Juice Shop mapped; authentication and session weaknesses recognised in the lab apps and their fixes (rate limits, cookie flags, session rotation, MFA).
+Steps (Kali VM with a browser through Burp; targets in Docker): an HTTP request read by hand; cookies; the same-origin policy; Burp's proxy, Repeater, scope, and site map; ZAP compared; the Top 10, ASVS, and WSTG in a table; Juice Shop mapped; forgotten paths, JavaScript endpoints, and technology fingerprints.
 
-### Lesson 2 — Access Control and Injection Flaws (chapters 7, 8, 9, 10, 11, 12)
+### Lesson 2 — Authentication, Sessions, and Access Control (chapters 5, 6, 7)
 
-Book sections: 1 Horizontal and vertical access; 2 Insecure direct object references; 3 Missing function-level checks; 4 Testing access with two accounts; 5 How queries are built from input; 6 Recognising injection; 7 Parameterised queries and ORMs; 8 Detecting injection attempts in logs; 9 Reflected, stored, and DOM XSS; 10 Contexts and output encoding; 11 Why XSS is serious; 12 Content Security Policy; 13 How CSRF works; 14 SameSite cookies; 15 Anti-CSRF tokens; 16 Testing that defences hold; 17 How SSRF works; 18 Why internal services and cloud metadata are at risk; 19 Allow lists; 20 Network-level defences; 21 Command injection explained; 22 Path traversal explained; 23 Safe APIs instead of shells; 24 Validation and canonical paths.
+Book sections: 1 Weak login and registration; 2 Username enumeration; 3 Rate limits and lockouts; 4 Password reset flaws; 5 Remember-me tokens; 6 Multi-factor authentication done well; 7 Cookies and session IDs; 8 Cookie flags: Secure, HttpOnly, SameSite; 9 Session fixation; 10 Logout and timeouts; 11 Defending sessions; 12 Horizontal and vertical access; 13 Insecure direct object references; 14 Missing function-level checks; 15 Testing access with two accounts; 16 Central authorisation checks.
 
-Steps: access control checked with two accounts; each injection class introduced with the vulnerable code, its effect shown in a lab app, the fixed code, and the log entries that reveal attempts; CSP, SameSite, allow lists, and safe APIs as the defences.
+Steps: authentication weaknesses recognised in the lab apps and fixed (rate limits, lockouts, reset tokens, MFA); cookie flags, session fixation, logout, and timeouts; access control checked with two accounts and fixed with a central check.
 
-### Lesson 3 — Uploads, Parsers, Templates, APIs, and Tokens (chapters 13, 14, 15, 16, 17, 18)
+### Lesson 3 — Injection and Browser-Side Flaws (chapters 8, 9, 10)
 
-Book sections: 1 Why uploads are risky; 2 Type checks that fail; 3 Storing uploads safely; 4 Scanning and serving files; 5 XML external entities; 6 Deserialization risks; 7 Recognising them in code reviews; 8 Safe parsers and data formats; 9 Templates and how they render; 10 Recognising SSTI; 11 Why it can be critical; 12 Safe templating; 13 The OWASP API Security Top 10; 14 Object-level authorisation; 15 Mass assignment; 16 Rate limits and data exposure; 17 How GraphQL works; 18 Introspection in production; 19 Query depth and cost limits; 20 Authorisation in resolvers; 21 JWT structure; 22 JWT validation mistakes; 23 OAuth and OpenID Connect flows; 24 Redirect URI and state checks.
+Book sections: 1 How queries are built from input; 2 Recognising injection; 3 Why it is serious; 4 Parameterised queries; 5 ORMs and their raw-query traps; 6 Detecting attempts in logs; 7 Reflected XSS; 8 Stored XSS; 9 DOM XSS; 10 Contexts and output encoding; 11 Why XSS is serious; 12 Content Security Policy; 13 Framework protections; 14 How CSRF works; 15 SameSite cookies; 16 Anti-CSRF tokens; 17 Testing that defences hold.
 
-Steps: upload, parser, and template flaws each shown as vulnerable code and fixed code; crAPI used for API authorisation and mass-assignment checks; GraphQL limits configured; JWT validation done correctly with a library; OAuth redirect and state checks.
+Steps: each flaw shown as vulnerable code, its effect in a lab app, the fixed code, and the log entries that reveal attempts; parameterised queries and ORM traps; output encoding, CSP, and framework protections; SameSite and tokens.
 
-### Lesson 4 — Logic, Headers, Reporting, and a Project (chapters 19, 20, 21, 22)
+### Lesson 4 — Server-Side Flaws (chapters 11, 12, 13, 14, 15)
 
-Book sections: 1 What logic flaws are; 2 Price and quantity checks; 3 Race conditions; 4 Designing against them; 5 The security headers that matter; 6 CSP in depth; 7 CORS and its misconfigurations; 8 Clickjacking and frame protection; 9 Report structure; 10 Rating severity with CVSS 4.0; 11 Findings developers can fix; 12 Retesting; 13 Scope and plan; 14 Testing; 15 Findings and fixes; 16 The report.
+Book sections: 1 How SSRF works; 2 Why internal services are at risk; 3 Cloud metadata endpoints and IMDSv2; 4 Allow lists; 5 Network-level defences; 6 Command injection explained; 7 Path traversal explained; 8 Safe APIs instead of shells; 9 Canonical paths and validation; 10 Least privilege for the app; 11 Why uploads are risky; 12 Type checks that fail; 13 Storing uploads outside the web root; 14 Scanning and serving files safely; 15 XML external entities; 16 Deserialization risks; 17 Recognising them in code reviews; 18 Safe parsers and data formats; 19 Templates and how they render; 20 Recognising SSTI; 21 Why it can be critical; 22 Safe templating.
 
-Steps: a logic flaw and a race condition in a lab shop and their fixes; headers and CORS reviewed with a checklist; a report written with CVSS 4.0; the project: a scoped test of Juice Shop with findings, fixes, and a report.
+Steps: SSRF, command injection, path traversal, uploads, XXE, deserialization, and SSTI each shown as vulnerable and fixed code; IMDSv2, allow lists, safe APIs, canonical paths, safe parsers, and safe templating as the defences.
+
+### Lesson 5 — APIs, GraphQL, and Tokens (chapters 16, 17, 18)
+
+Book sections: 1 The OWASP API Security Top 10; 2 Object-level authorisation; 3 Property-level authorisation and mass assignment; 4 Rate limits and resource use; 5 Excessive data exposure; 6 API inventories; 7 How GraphQL works; 8 Introspection in production; 9 Query depth and cost limits; 10 Batching; 11 Authorisation in resolvers; 12 JWT structure; 13 JWT validation mistakes; 14 Key handling for JWTs; 15 OAuth and OpenID Connect flows; 16 Redirect URI and state checks; 17 PKCE.
+
+Steps: crAPI used for object-level and property-level authorisation checks; rate limits; an API inventory; GraphQL introspection, depth limits, and resolver checks; JWT validation done correctly with a library; OAuth redirect, state, and PKCE checks.
+
+### Lesson 6 — Logic, Headers, Reporting, and a Project (chapters 19, 20, 21, 22)
+
+Book sections: 1 What logic flaws are; 2 Price and quantity checks; 3 Workflow and step skipping; 4 Race conditions; 5 Designing against them; 6 The security headers that matter; 7 CSP in depth; 8 CORS and its misconfigurations; 9 Clickjacking and frame protection; 10 HSTS; 11 Report structure; 12 Rating severity with CVSS 4.0; 13 Evidence; 14 Findings developers can fix; 15 Retesting; 16 Scope and plan; 17 Testing; 18 Findings and fixes; 19 The report.
+
+Steps: a logic flaw and a race condition in a lab shop and their fixes; headers, CSP, CORS, frame protection, and HSTS reviewed; a report with CVSS 4.0 and evidence; the project: a scoped test of Juice Shop with findings, fixes, and a report.
 
 ## Promises Between Lessons
 
 | Made in | Promise             | Kept in                                                |
 | ------- | ------------------- | ------------------------------------------------------ |
 | 04      | HTTP and TLS        | 1                                                      |
-| 2       | Secure coding fixes | Secure Development and DevSecOps (32)                  |
-| 4       | Reports             | Security Careers and Certifications (42), bug bounties |
+| 4       | Secure coding fixes | Secure Development and DevSecOps (32)                  |
+| 6       | Reports             | Security Careers and Certifications (42), bug bounties |
