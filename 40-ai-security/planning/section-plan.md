@@ -1,6 +1,6 @@
 # AI Security — Lesson Plan
 
-How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons.
+How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 54 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -26,31 +26,38 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                                | Outline chapters | Topics |
 | --- | ----------------------------------------------------- | ---------------- | ------ |
-| 1   | AI Systems, the Top 10, Injection, and Leakage        | 1, 2, 3, 4       | 16     |
-| 2   | Agents, Models, and the Supply Chain                  | 5, 6, 7          | 12     |
-| 3   | AI for Defence and Testing, Evaluation, and a Project | 8, 9, 10, 11     | 16     |
+| 1   | AI Systems and the Top 10                             | 1, 2             | 11     |
+| 2   | Prompt Injection and Data Leakage                     | 3, 4             | 12     |
+| 3   | Agents, Models, and the Supply Chain                  | 5, 6, 7          | 14     |
+| 4   | AI for Defence and Testing, Evaluation, and a Project | 8, 9, 10, 11     | 17     |
 
-### Lesson 1 — AI Systems, the Top 10, Injection, and Leakage (chapters 1, 2, 3, 4)
+### Lesson 1 — AI Systems and the Top 10 (chapters 1, 2)
 
-Book sections: 1 Models, tokens, and context; 2 Retrieval-augmented generation; 3 Agents and tool use; 4 Where the trust boundaries are; 5 The 2025 list; 6 Mapping risks to architecture; 7 Other frameworks: MITRE ATLAS and NIST AI RMF; 8 Using the list in reviews; 9 Direct and indirect injection; 10 Why it is hard to fix; 11 Layered defences; 12 Testing defences in your own app; 13 System prompt and data exposure; 14 Training data and memorisation; 15 Logging and retention; 16 Access control for RAG.
+Book sections: 1 Models, tokens, and context windows; 2 System prompts and user input; 3 Retrieval-augmented generation; 4 Agents and tool use; 5 Local and hosted models; 6 Where the trust boundaries are; 7 The 2025 list; 8 Mapping risks to an architecture; 9 MITRE ATLAS; 10 NIST AI RMF; 11 Using the list in reviews.
 
-Steps: the assistant built with a local model and a small document store; trust boundaries drawn; the Top 10 mapped onto it; injection in documents shown against the reader's own assistant and layered defences added; leakage of a made-up secret and access control for retrieval.
+Steps: the reader's assistant built with a local model in Ollama and a small document store; tokens, context, and system prompts; RAG; agents; local and hosted models; trust boundaries drawn; the Top 10, ATLAS, and AI RMF mapped onto it.
 
-### Lesson 2 — Agents, Models, and the Supply Chain (chapters 5, 6, 7)
+### Lesson 2 — Prompt Injection and Data Leakage (chapters 3, 4)
 
-Book sections: 1 Tool permissions and least privilege; 2 Human approval for actions; 3 Sandboxing tools; 4 MCP servers and their risks; 5 Data poisoning; 6 Adversarial examples; 7 Model theft and extraction; 8 Defences; 9 Models from hubs; 10 Unsafe model formats and safetensors; 11 Datasets and licences; 12 AI bills of materials.
+Book sections: 1 Direct injection; 2 Indirect injection through documents and web pages; 3 Why it is hard to fix; 4 Input and output filtering; 5 Privilege separation and layered defences; 6 Testing defences in your own app; 7 System prompt exposure; 8 Training data and memorisation; 9 Leaks through retrieval; 10 Access control for RAG; 11 Logging and retention; 12 Personal data and AI.
 
-Steps: a tool-using agent with least privilege and human approval; an MCP server's permissions reviewed; poisoning and evasion explained; a pickle model compared with safetensors; an AI bill of materials.
+Steps: direct and indirect injection shown against the reader's own assistant; why it resists fixes; filtering, privilege separation, and layered defences added and tested; a made-up secret leaking through the system prompt and retrieval; access control for RAG; logging and personal data.
 
-### Lesson 3 — AI for Defence and Testing, Evaluation, and a Project (chapters 8, 9, 10, 11)
+### Lesson 3 — Agents, Models, and the Supply Chain (chapters 5, 6, 7)
 
-Book sections: 1 AI in the SOC; 2 Summarising alerts and logs; 3 Code review with AI; 4 Limits and verification; 5 Where AI helps authorised testers; 6 Rules and scope for AI tools; 7 Risks of over-trusting output; 8 Policies for teams; 9 What AI red teaming is; 10 Evaluation with garak and promptfoo; 11 Measuring and reporting; 12 Fixing and retesting; 13 Threat model; 14 Defences; 15 Evaluation; 16 Report.
+Book sections: 1 Tool permissions and least privilege; 2 Human approval for actions; 3 Sandboxing tools; 4 MCP servers and their risks; 5 Output handling before execution; 6 Data poisoning; 7 Backdoors; 8 Adversarial examples; 9 Model theft and extraction; 10 Defences; 11 Models from hubs; 12 Unsafe model formats and safetensors; 13 Datasets and licences; 14 AI bills of materials.
 
-Steps: alert summaries with verification; AI-assisted code review; team rules for AI in authorised testing; garak and promptfoo evaluating the assistant; the project: the assistant threat modelled, defended, evaluated, and reported.
+Steps: a tool-using agent with least privilege, human approval, a sandbox, and output checks; an MCP server's permissions reviewed; poisoning, backdoors, evasion, and extraction explained; a pickle model compared with safetensors; datasets and licences; an AI bill of materials.
+
+### Lesson 4 — AI for Defence and Testing, Evaluation, and a Project (chapters 8, 9, 10, 11)
+
+Book sections: 1 AI in the SOC; 2 Summarising alerts and logs; 3 AI-assisted code review; 4 Limits, hallucinations, and verification; 5 Where AI helps authorised testers; 6 Rules and scope for AI tools; 7 Risks of over-trusting output; 8 Policies for teams; 9 What AI red teaming is; 10 Evaluation with garak; 11 Evaluation with promptfoo; 12 Measuring and reporting; 13 Fixing and retesting; 14 Threat model; 15 Defences; 16 Evaluation; 17 Report.
+
+Steps: alert summaries and code review with verification; team rules for AI in authorised testing; garak and promptfoo evaluating the assistant; findings fixed and retested; the project: the assistant threat modelled, defended, evaluated, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise            | Kept in                        |
 | ------- | ------------------ | ------------------------------ |
-| 11      | Injection concepts | 1                              |
-| 3       | SOC use            | Security Operations (SOC) (25) |
+| 11      | Injection concepts | 2                              |
+| 4       | SOC use            | Security Operations (SOC) (25) |

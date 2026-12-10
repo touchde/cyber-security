@@ -6,31 +6,38 @@ Securing applications built on AI models and using AI safely in security work: h
 
 ## Chapter 1: How AI Systems Work, for Security
 
-1. Models, tokens, and context
-2. Retrieval-augmented generation
-3. Agents and tool use
-4. Where the trust boundaries are
+1. Models, tokens, and context windows
+2. System prompts and user input
+3. Retrieval-augmented generation
+4. Agents and tool use
+5. Local and hosted models
+6. Where the trust boundaries are
 
 ## Chapter 2: The OWASP Top 10 for LLM Applications
 
 1. The 2025 list
-2. Mapping risks to architecture
-3. Other frameworks: MITRE ATLAS and NIST AI RMF
-4. Using the list in reviews
+2. Mapping risks to an architecture
+3. MITRE ATLAS
+4. NIST AI RMF
+5. Using the list in reviews
 
 ## Chapter 3: Prompt Injection
 
-1. Direct and indirect injection
-2. Why it is hard to fix
-3. Layered defences
-4. Testing defences in your own app
+1. Direct injection
+2. Indirect injection through documents and web pages
+3. Why it is hard to fix
+4. Input and output filtering
+5. Privilege separation and layered defences
+6. Testing defences in your own app
 
 ## Chapter 4: Data Leakage
 
-1. System prompt and data exposure
+1. System prompt exposure
 2. Training data and memorisation
-3. Logging and retention
+3. Leaks through retrieval
 4. Access control for RAG
+5. Logging and retention
+6. Personal data and AI
 
 ## Chapter 5: Securing AI Agents and Tools
 
@@ -38,13 +45,15 @@ Securing applications built on AI models and using AI safely in security work: h
 2. Human approval for actions
 3. Sandboxing tools
 4. MCP servers and their risks
+5. Output handling before execution
 
 ## Chapter 6: Attacks on Models: Poisoning and Evasion
 
 1. Data poisoning
-2. Adversarial examples
-3. Model theft and extraction
-4. Defences
+2. Backdoors
+3. Adversarial examples
+4. Model theft and extraction
+5. Defences
 
 ## Chapter 7: The AI Supply Chain
 
@@ -57,8 +66,8 @@ Securing applications built on AI models and using AI safely in security work: h
 
 1. AI in the SOC
 2. Summarising alerts and logs
-3. Code review with AI
-4. Limits and verification
+3. AI-assisted code review
+4. Limits, hallucinations, and verification
 
 ## Chapter 9: AI in Offensive Security Testing
 
@@ -70,9 +79,10 @@ Securing applications built on AI models and using AI safely in security work: h
 ## Chapter 10: Red Teaming AI Applications
 
 1. What AI red teaming is
-2. Evaluation with garak and promptfoo
-3. Measuring and reporting
-4. Fixing and retesting
+2. Evaluation with garak
+3. Evaluation with promptfoo
+4. Measuring and reporting
+5. Fixing and retesting
 
 ## Chapter 11: Practical Project: Secure an AI Assistant
 
