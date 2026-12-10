@@ -65,3 +65,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 37 OT and ICS          | 59370–59374 simulated plant                    | `cs-ot-*`                                                   |
 | 39 Blockchain          | 59390 anvil                                    | local chain                                                 |
 | 40 AI Security         | 59400–59402 the assistant                      | `cs-ai-*`                                                   |
+| 41 GRC                 | 59410 GRC tool                                 | `cs-grc-*`                                                  |

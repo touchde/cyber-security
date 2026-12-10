@@ -1,28 +1,26 @@
 # Governance, Risk, and Compliance
 
-The management side of security: policies, risk, frameworks, compliance, audits, vendors, continuity, and awareness programs.
+The management side of security: policies, risk management, frameworks such as NIST CSF 2.0, ISO 27001, and CIS Controls, compliance with PCI DSS, data protection, and Cambodian law, audits and evidence, third-party risk, business continuity, awareness programmes, and metrics.
 
 **Path:** Specialized and Career
 **Before this course:** Security Fundamentals.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons; templates for policies, risk registers, framework mappings, audits, vendors, continuity, awareness, and metrics, ending in a programme for a small clinic. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | What GRC Is | Planned |
-| 2 | Security Policies | Planned |
-| 3 | Risk Management | Planned |
-| 4 | Frameworks: NIST CSF 2.0, ISO 27001, and CIS | Planned |
-| 5 | Compliance: PCI DSS, Data Protection, and Cambodian Law | Planned |
-| 6 | Audits and Evidence | Planned |
-| 7 | Third-Party Risk | Planned |
-| 8 | Business Continuity and Disaster Recovery | Planned |
-| 9 | Security Awareness Programs | Planned |
-| 10 | Security Metrics | Planned |
-| 11 | Practical Project: A Security Program for a Small Business | Planned |
+| #   | Lesson                                       | Outline chapters | Topics | Status  |
+| --- | -------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | GRC, Policies, Risk, and Frameworks          | 1, 2, 3, 4       | 16     | Planned |
+| 2   | Compliance, Audits, Vendors, and Continuity  | 5, 6, 7, 8       | 16     | Planned |
+| 3   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 12     | Planned |
