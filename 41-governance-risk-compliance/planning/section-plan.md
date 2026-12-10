@@ -1,6 +1,6 @@
 # Governance, Risk, and Compliance — Lesson Plan
 
-How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons.
+How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 60 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -27,31 +27,38 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                       | Outline chapters | Topics |
 | --- | -------------------------------------------- | ---------------- | ------ |
-| 1   | GRC, Policies, Risk, and Frameworks          | 1, 2, 3, 4       | 16     |
-| 2   | Compliance, Audits, Vendors, and Continuity  | 5, 6, 7, 8       | 16     |
-| 3   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 12     |
+| 1   | GRC, Policies, and Risk                      | 1, 2, 3          | 19     |
+| 2   | Frameworks and Compliance                    | 4, 5             | 11     |
+| 3   | Audits, Vendors, and Continuity              | 6, 7, 8          | 16     |
+| 4   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 14     |
 
-### Lesson 1 — GRC, Policies, Risk, and Frameworks (chapters 1, 2, 3, 4)
+### Lesson 1 — GRC, Policies, and Risk (chapters 1, 2, 3)
 
-Book sections: 1 Governance, risk, and compliance; 2 Roles: board, CISO, owners; 3 GRC in small organisations; 4 GRC tools; 5 Policies, standards, and procedures; 6 Writing a policy people follow; 7 Acceptable use and access policies; 8 Policy reviews; 9 Assets, threats, and vulnerabilities; 10 Qualitative and quantitative risk; 11 Risk registers; 12 Treatment: avoid, reduce, transfer, accept; 13 NIST CSF 2.0; 14 ISO/IEC 27001:2022 and Annex A; 15 CIS Controls v8.1; 16 Choosing and mapping frameworks.
+Book sections: 1 Governance; 2 Risk; 3 Compliance; 4 Roles: board, CISO, risk owners; 5 GRC in small organisations; 6 GRC tools; 7 Policies, standards, procedures, and guidelines; 8 Writing a policy people follow; 9 Acceptable use policy; 10 Access control policy; 11 Information classification policy; 12 Approval, exceptions, and reviews; 13 Assets, threats, vulnerabilities, and impact; 14 Risk appetite and tolerance; 15 Qualitative risk assessment; 16 Quantitative risk and FAIR in short; 17 Risk registers; 18 Treatment: avoid, reduce, transfer, accept; 19 Reporting risk.
 
-Steps: GRC roles for a clinic; a policy hierarchy; an acceptable use policy written; a risk assessment and register for the clinic; CSF 2.0 profile, ISO 27001 Annex A, and CIS Controls mapped in a GRC tool.
+Steps: GRC roles for a clinic; tools; a policy hierarchy; acceptable use, access control, and classification policies written; approvals and exceptions; a risk assessment for the clinic with appetite, qualitative scoring, FAIR in short, a register, treatments, and a risk report.
 
-### Lesson 2 — Compliance, Audits, Vendors, and Continuity (chapters 5, 6, 7, 8)
+### Lesson 2 — Frameworks and Compliance (chapters 4, 5)
 
-Book sections: 1 PCI DSS 4.0; 2 Data protection laws and GDPR; 3 Cambodian laws and regulations; 4 Sector rules for banks; 5 Internal and external audits; 6 Collecting evidence; 7 Findings and corrective actions; 8 Continuous compliance; 9 Vendor inventories; 10 Questionnaires and assessments; 11 Contracts and SLAs; 12 Monitoring suppliers; 13 Business impact analysis; 14 Continuity plans; 15 DR strategies; 16 Exercises.
+Book sections: 1 NIST CSF 2.0 functions and profiles; 2 ISO/IEC 27001:2022 clauses; 3 ISO 27001 Annex A controls; 4 CIS Controls v8.1 and implementation groups; 5 Choosing a framework; 6 Mapping frameworks to each other; 7 PCI DSS 4.0; 8 Data protection laws and GDPR as a reference; 9 Cambodian laws and regulations; 10 National Bank of Cambodia rules for banks; 11 Contracts and customer requirements.
 
-Steps: PCI DSS scope for Mekong Microfinance; data protection duties; evidence collected for an audit; a vendor questionnaire; a business impact analysis and continuity plan.
+Steps: a CSF 2.0 profile; ISO 27001 clauses and Annex A; CIS implementation groups; choosing and mapping frameworks in a GRC tool; PCI DSS scope for Mekong Microfinance; data protection duties; Cambodian laws and NBC rules; contract requirements.
 
-### Lesson 3 — Awareness, Metrics, and a Security Programme (chapters 9, 10, 11)
+### Lesson 3 — Audits, Vendors, and Continuity (chapters 6, 7, 8)
 
-Book sections: 1 What changes behaviour; 2 Programme design; 3 Phishing simulations with consent and care; 4 Measuring awareness; 5 Good and bad metrics; 6 KPIs and KRIs; 7 Dashboards for leaders; 8 Telling a story with data; 9 Assessment; 10 Policies and risk register; 11 Roadmap; 12 Board report.
+Book sections: 1 Internal and external audits; 2 Certification audits; 3 Collecting evidence; 4 Findings and corrective actions; 5 Continuous compliance; 6 Vendor inventories; 7 Tiering vendors; 8 Questionnaires and assessments; 9 Contracts and SLAs; 10 Monitoring suppliers; 11 Cloud and SaaS providers; 12 Business impact analysis; 13 RPO and RTO; 14 Continuity plans; 15 DR strategies; 16 Exercises.
 
-Steps: an awareness programme designed; KPIs and KRIs; a leadership dashboard; the project: a security programme for the clinic with a roadmap and board report.
+Steps: audit types and a certification audit; evidence collected; corrective actions; continuous compliance; a vendor inventory, tiers, a questionnaire, contract clauses, monitoring, and SaaS providers; a business impact analysis with RPO and RTO, a continuity plan, DR strategies, and an exercise.
+
+### Lesson 4 — Awareness, Metrics, and a Security Programme (chapters 9, 10, 11)
+
+Book sections: 1 What changes behaviour; 2 Programme design; 3 Role-based training; 4 Phishing simulations with consent and care; 5 Measuring awareness; 6 Good and bad metrics; 7 KPIs and KRIs; 8 Dashboards for leaders; 9 Telling a story with data; 10 Assessment; 11 Policies; 12 Risk register; 13 Roadmap; 14 Board report.
+
+Steps: an awareness programme with role-based training and careful phishing simulations; KPIs and KRIs; a leadership dashboard; the project: a security programme for the clinic with policies, a register, a roadmap, and a board report.
 
 ## Promises Between Lessons
 
 | Made in | Promise        | Kept in                |
 | ------- | -------------- | ---------------------- |
 | 01      | Core concepts  | 1                      |
-| 2       | Incident plans | Incident Response (27) |
+| 3       | Incident plans | Incident Response (27) |

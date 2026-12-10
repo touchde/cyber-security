@@ -80,7 +80,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [38. Fraud and Banking Security](38-fraud-banking-security/)                      | Specialized and Career |       4 | 📝 expanded |      ⬜       |
 | [39. Blockchain and Smart Contract Security](39-blockchain-security/)             | Specialized and Career |       3 | 📝 expanded |      ⬜       |
 | [40. AI Security](40-ai-security/)                                                | Specialized and Career |       3 | 📝 expanded |      ⬜       |
-| [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |       4 | 📝 expanded |      ⬜       |
 | [42. Security Careers and Certifications](42-career-certifications/)              | Specialized and Career |       2 | 📝 expanded |      ⬜       |
 | [43. Capstone and CTF Practice](43-capstone-ctf/)                                 | Specialized and Career |       2 | 📝 expanded |      ⬜       |
 | **Total: 43 courses**                                                             |                        | **163** |             |               |

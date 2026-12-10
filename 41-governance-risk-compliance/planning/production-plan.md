@@ -23,7 +23,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                               |
 | --------- | ------- | --------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 41 (structure only) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                          |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                          |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                         |
 | 3         | —       | The author's review                                                                                 |
 
@@ -31,8 +31,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                         |
 | -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 11 lessons became 11 chapters with 44 topics (2026-12-10, for the author's review) |
-| Lessons  | 3 lessons (16, 16, 12 topics); book only                                                       |
+| Outline  | The draft's 0 lessons became 11 chapters with 60 topics (2026-12-10, for the author's review)  |
+| Lessons  | 4 lessons (19, 11, 16, 14 topics); book only                                                   |
 | Tools    | Spreadsheets, CISO Assistant or Eramba                                                         |
 | Look     | New: theme `governance-risk-compliance`, Lato and Ubuntu Sans Mono, a Leper King Terrace cover |
 

@@ -5,7 +5,7 @@ The management side of security: policies, risk management, frameworks such as N
 **Path:** Specialized and Career
 **Before this course:** Security Fundamentals.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons; templates for policies, risk registers, framework mappings, audits, vendors, continuity, awareness, and metrics, ending in a programme for a small clinic. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 11 chapters with 60 topics, merged into 4 lessons; templates for policies, risk registers, framework mappings, audits, vendors, continuity, awareness, and metrics, ending in a programme for a small clinic. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,6 +21,7 @@ The management side of security: policies, risk management, frameworks such as N
 
 | #   | Lesson                                       | Outline chapters | Topics | Status  |
 | --- | -------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | GRC, Policies, Risk, and Frameworks          | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Compliance, Audits, Vendors, and Continuity  | 5, 6, 7, 8       | 16     | Planned |
-| 3   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 12     | Planned |
+| 1   | GRC, Policies, and Risk                      | 1, 2, 3          | 19     | Planned |
+| 2   | Frameworks and Compliance                    | 4, 5             | 11     | Planned |
+| 3   | Audits, Vendors, and Continuity              | 6, 7, 8          | 16     | Planned |
+| 4   | Awareness, Metrics, and a Security Programme | 9, 10, 11        | 14     | Planned |
