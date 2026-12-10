@@ -1,28 +1,29 @@
 # Network Penetration Testing — Task Breakdown
 
-Status: ⬜ not started · 🔄 in progress · ✅ done. Stop for author review before lesson writing.
+Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for the author's review before going on.
 
-## Milestone 0 — Planning
+## Milestone 0 — Get Ready
 
-| ID | Status | Task | Done when |
-|---|---|---|---|
-| 0.1 | ✅ | Draft outline (14 chapters, 72 topics) and group into 4 lessons | Every draft lesson is represented |
-| 0.2 | ✅ | Draft production plan, lesson brief, book design, and sources | Lab and safety boundaries are explicit |
-| 0.3 | ✅ | Reserve course ports and `cs-*` lab namespace | Added to shared example data |
-| 0.4 | ⬜ | Author review of all plans | Requested changes resolved; stop |
-| 0.5 | ⬜ | Confirm required hardware/platform and choose course theme/logo | Author decision recorded |
+| ID  | Status | Task                                                                                                                                                                                   |
+| --- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.1 | ✅     | Outline (14 chapters, 77 topics), 4 lessons; planning files (2026-12-10)                                                                                                               |
+| 0.2 | ⬜     | **The author's review of the outline and plans. Stop**                                                                                                                                 |
+| 0.3 | ✅     | Ports 59130–59139 in `EXAMPLE-DATA.md` (already listed)                                                                                                                                |
+| 0.4 | ⬜     | The look: theme `network-penetration-testing` in `tools/course_themes.py`, Sora and Azeret Mono, the Nmap or Kali logo if licences allow or a Material Symbols mark (`lan`), the cover |
+| 0.5 | ⬜     | Checker: add `13-network-penetration-testing` to `COURSE_LANGUAGE` in `tools/check_lesson.py` (templates checked; scan profiles run against the lab)                                   |
 
-## Milestone 1 — English Book
+## Milestone 1 — English
 
-| ID | Status | Task | Done when |
-|---|---|---|---|
-| 1.1 | ⬜ | Write lesson 1: The Pentest Process and Rules of Engagement — Lab Scope, Safety, and Evidence Handling and 1 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.2 | ⬜ | Write lesson 2: Service Enumeration — Vulnerability Assessment and Validation and 1 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.3 | ⬜ | Write lesson 3: Password Testing and Credential Hygiene — Understanding Shell Types and Safe Lab Callbacks and 2 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.4 | ⬜ | Write lesson 4: Pivoting Concepts and Segmentation Tests — Post-Assessment Cleanup and Retesting and 2 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.5 | ⬜ | Build the full book and review rendered pages | Build succeeds; pages readable |
-| 1.6 | ⬜ | Author review | Requested changes resolved; stop |
+| ID  | Status | Task                                                                        | Done when               |
+| --- | ------ | --------------------------------------------------------------------------- | ----------------------- |
+| 1.1 | ⬜     | Lesson 1: Engagement, Evidence, and Discovery (1, 2, 3)                     | 0 errors, overlap clean |
+| 1.2 | ⬜     | Lesson 2: Enumeration, Validation, and Metasploit (4, 5, 6)                 | same                    |
+| 1.3 | ⬜     | Lesson 3: Credentials, Shells, and Privilege Boundaries (7, 8, 9, 10)       | same                    |
+| 1.4 | ⬜     | Lesson 4: Segmentation, Clean-Up, Reporting, and a Project (11, 12, 13, 14) | same                    |
+| 1.5 | ⬜     | The full English book, with `book/` front matter                            | built                   |
+| 1.6 | ⬜     | **The author's review. Stop**                                               | changes made            |
 
-## Milestone 2 — Later Work
+## Notes
 
-Translation and any non-book formats start only after the author approves the English book.
+- Lessons hold 15–23 topics.
+- Snapshots before every validation.
