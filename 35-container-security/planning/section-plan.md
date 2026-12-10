@@ -1,6 +1,6 @@
 # Container and Kubernetes Security — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 62 topics, merged into 4 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 62 topics, merged into 3 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -26,30 +26,23 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                                        | Outline chapters  | Topics |
 | --- | ------------------------------------------------------------- | ----------------- | ------ |
-| 1   | Isolation and Docker                                          | 1, 2              | 11     |
-| 2   | Images, Scanning, and Escapes                                 | 3, 4, 5           | 14     |
-| 3   | Kubernetes, Threats, and RBAC                                 | 6, 7, 8           | 15     |
-| 4   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 22     |
+| 1   | Isolation, Docker, Images, and Escapes                        | 1, 2, 3, 4, 5     | 25     |
+| 2   | Kubernetes, Threats, and RBAC                                 | 6, 7, 8           | 15     |
+| 3   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 22     |
 
-### Lesson 1 — Isolation and Docker (chapters 1, 2)
+### Lesson 1 — Isolation, Docker, Images, and Escapes (chapters 1, 2, 3, 4, 5)
 
-Book sections: 1 Namespaces; 2 cgroups; 3 Capabilities; 4 seccomp; 5 AppArmor and SELinux for containers; 6 Containers against VMs; 7 The Docker daemon and its socket; 8 Rootless Docker; 9 Running as a non-root user; 10 Read-only file systems and resource limits; 11 Docker Bench for Security.
+Book sections: 1 Namespaces; 2 cgroups; 3 Capabilities; 4 seccomp; 5 AppArmor and SELinux for containers; 6 Containers against VMs; 7 The Docker daemon and its socket; 8 Rootless Docker; 9 Running as a non-root user; 10 Read-only file systems and resource limits; 11 Docker Bench for Security; 12 Minimal and distroless bases; 13 Multi-stage builds; 14 No secrets in layers; 15 Pinning base images by digest; 16 Signing images; 17 How scanners find vulnerabilities; 18 Trivy; 19 Grype; 20 SBOMs for images; 21 Scanning in CI and registries; 22 Why escapes happen: privileged containers, mounts, kernel bugs; 23 Escape cases from public advisories; 24 Preventing escapes; 25 Detecting escape attempts.
 
-Steps: namespaces with `lsns`; cgroups; capabilities dropped; a seccomp profile; AppArmor for a container; containers against VMs; the Docker socket risk; rootless Docker; non-root users; read-only file systems and limits; Docker Bench.
+Steps: namespaces with `lsns`; cgroups; capabilities dropped; a seccomp profile; AppArmor for a container; containers against VMs; the Docker socket risk; rootless Docker; non-root users; read-only file systems and limits; Docker Bench. Then: a distroless multi-stage image pinned by digest and signed with cosign; Trivy and Grype scans; an SBOM; scanning in CI; escape causes explained with the settings that prevent them and how attempts are detected.
 
-### Lesson 2 — Images, Scanning, and Escapes (chapters 3, 4, 5)
-
-Book sections: 1 Minimal and distroless bases; 2 Multi-stage builds; 3 No secrets in layers; 4 Pinning base images by digest; 5 Signing images; 6 How scanners find vulnerabilities; 7 Trivy; 8 Grype; 9 SBOMs for images; 10 Scanning in CI and registries; 11 Why escapes happen: privileged containers, mounts, kernel bugs; 12 Escape cases from public advisories; 13 Preventing escapes; 14 Detecting escape attempts.
-
-Steps: a distroless multi-stage image pinned by digest and signed with cosign; Trivy and Grype scans; an SBOM; scanning in CI; escape causes explained with the settings that prevent them and how attempts are detected.
-
-### Lesson 3 — Kubernetes, Threats, and RBAC (chapters 6, 7, 8)
+### Lesson 2 — Kubernetes, Threats, and RBAC (chapters 6, 7, 8)
 
 Book sections: 1 Control plane and nodes; 2 The API server; 3 etcd; 4 The kubelet; 5 Pods, deployments, and services; 6 The Kubernetes threat model; 7 How clusters are breached in public reports; 8 Exposed dashboards and APIs; 9 Over-privileged service accounts; 10 Detecting and blocking each path; 11 Roles and ClusterRoles; 12 Bindings; 13 Least privilege; 14 Service account tokens; 15 Auditing RBAC.
 
 Steps: a kind cluster's control plane, API server, etcd, and kubelet; workloads; the threat model; breach patterns from public reports with detections; roles, ClusterRoles, and bindings written; service account tokens; RBAC audited.
 
-### Lesson 4 — Network Policies, Pod Security, Secrets, Falco, and a Project (chapters 9, 10, 11, 12, 13)
+### Lesson 3 — Network Policies, Pod Security, Secrets, Falco, and a Project (chapters 9, 10, 11, 12, 13)
 
 Book sections: 1 Default allow and default deny; 2 Writing policies; 3 Cilium; 4 Calico; 5 Testing policies; 6 Pod Security Standards; 7 Pod Security Admission; 8 Security contexts; 9 Kyverno; 10 OPA Gatekeeper in short; 11 Kubernetes secrets and their limits; 12 Encryption at rest; 13 External Secrets and Vault; 14 Sealed Secrets; 15 Runtime detection; 16 Falco rules; 17 Kubernetes audit logs; 18 Responding to alerts; 19 Assessment with Kubescape and kube-bench; 20 Fixes; 21 Monitoring; 22 Report.
 
@@ -59,5 +52,5 @@ Steps: Cilium default-deny policies tested; Calico named; Pod Security Admission
 
 | Made in | Promise            | Kept in                                       |
 | ------- | ------------------ | --------------------------------------------- |
-| 34      | Managed Kubernetes | 3                                             |
-| 4       | Runtime detections | Detection Engineering and Threat Hunting (26) |
+| 34      | Managed Kubernetes | 2                                             |
+| 3       | Runtime detections | Detection Engineering and Threat Hunting (26) |

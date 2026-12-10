@@ -5,7 +5,7 @@ Securing Docker images and Kubernetes clusters: how containers isolate, Docker s
 **Path:** Engineering
 **Before this course:** Cloud Security.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 62 topics, merged into 4 lessons; kind clusters on the Mac, secure images, escapes and cluster threats each paired with prevention and detection, RBAC, network policies, Pod Security, and Falco. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 62 topics, merged into 3 lessons; kind clusters on the Mac, secure images, escapes and cluster threats each paired with prevention and detection, RBAC, network policies, Pod Security, and Falco. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,7 +21,6 @@ Securing Docker images and Kubernetes clusters: how containers isolate, Docker s
 
 | #   | Lesson                                                        | Outline chapters  | Topics | Status  |
 | --- | ------------------------------------------------------------- | ----------------- | ------ | ------- |
-| 1   | Isolation and Docker                                          | 1, 2              | 11     | Planned |
-| 2   | Images, Scanning, and Escapes                                 | 3, 4, 5           | 14     | Planned |
-| 3   | Kubernetes, Threats, and RBAC                                 | 6, 7, 8           | 15     | Planned |
-| 4   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 22     | Planned |
+| 1   | Isolation, Docker, Images, and Escapes                        | 1, 2, 3, 4, 5     | 25     | Planned |
+| 2   | Kubernetes, Threats, and RBAC                                 | 6, 7, 8           | 15     | Planned |
+| 3   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 22     | Planned |
