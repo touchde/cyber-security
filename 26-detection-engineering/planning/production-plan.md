@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                        |
 | -------- | --------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 12 chapters with 59 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (15, 17, 10, 17 topics); book only                                                  |
+| Lessons  | 4 lessons (15, 17, 15, 12 topics); book only                                                  |
 | Tools    | Sigma, sigma-cli 4.1, Atomic Red Team, Velociraptor, RITA                                     |
 | Look     | New: theme `detection-engineering`, Instrument Sans and Victor Mono, a Sambor Prei Kuk cover  |
 

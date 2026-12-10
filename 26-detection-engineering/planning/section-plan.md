@@ -25,12 +25,12 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                             | Outline chapters | Topics |
-| --- | -------------------------------------------------- | ---------------- | ------ |
-| 1   | Detection as Code and Data Sources                 | 1, 2, 3          | 15     |
-| 2   | Sigma, Testing, and Tuning                         | 4, 5, 6          | 17     |
-| 3   | Hunting on Endpoints                               | 7, 8             | 10     |
-| 4   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 17     |
+| #   | Lesson                                 | Outline chapters | Topics |
+| --- | -------------------------------------- | ---------------- | ------ |
+| 1   | Detection as Code and Data Sources     | 1, 2, 3          | 15     |
+| 2   | Sigma, Testing, and Tuning             | 4, 5, 6          | 17     |
+| 3   | Hunting on Endpoints and Networks      | 7, 8, 9          | 15     |
+| 4   | Cloud Hunting, Coverage, and a Project | 10, 11, 12       | 12     |
 
 ### Lesson 1 — Detection as Code and Data Sources (chapters 1, 2, 3)
 
@@ -44,17 +44,17 @@ Book sections: 1 Sigma's format; 2 Log sources; 3 Selections and conditions; 4 M
 
 Steps: Sigma rules for process creation and logon events with log sources, selections, and modifiers; conversion with sigma-cli; a correlation rule; SigmaHQ conventions; Atomic Red Team in `win-1`, a safe test after a snapshot, its events found, the rule firing, tests automated; a noisy rule tuned with careful exclusions and thresholds; retiring rules.
 
-### Lesson 3 — Hunting on Endpoints (chapters 7, 8)
+### Lesson 3 — Hunting on Endpoints and Networks (chapters 7, 8, 9)
 
-Book sections: 1 What hunting is; 2 Hypotheses from intelligence and ATT&CK; 3 The PEAK and TaHiTI models; 4 Recording a hunt; 5 From hunt to detection; 6 Process trees; 7 Persistence locations; 8 Living-off-the-land binaries; 9 Stacking and rare values; 10 Velociraptor hunts.
+Book sections: 1 What hunting is; 2 Hypotheses from intelligence and ATT&CK; 3 The PEAK and TaHiTI models; 4 Recording a hunt; 5 From hunt to detection; 6 Process trees; 7 Persistence locations; 8 Living-off-the-land binaries; 9 Stacking and rare values; 10 Velociraptor hunts; 11 Beaconing; 12 Unusual DNS; 13 Long connections and data leaving; 14 Zeek and RITA; 15 JA4 fingerprints.
 
-Steps: hunting defined; a hypothesis from ATT&CK; PEAK and TaHiTI; a hunt recorded; process trees, persistence, LOLBins, and stacking with Velociraptor; a hunt turned into a detection.
+Steps: hunting defined; a hypothesis from ATT&CK; PEAK and TaHiTI; a hunt recorded; process trees, persistence, LOLBins, and stacking with Velociraptor; a hunt turned into a detection. Beaconing and unusual DNS in Zeek logs with RITA; long connections; JA4.
 
-### Lesson 4 — Network and Cloud Hunting, Coverage, and a Project (chapters 9, 10, 11, 12)
+### Lesson 4 — Cloud Hunting, Coverage, and a Project (chapters 10, 11, 12)
 
-Book sections: 1 Beaconing; 2 Unusual DNS; 3 Long connections and data leaving; 4 Zeek and RITA; 5 JA4 fingerprints; 6 Cloud audit logs; 7 Identity anomalies; 8 Unusual API calls; 9 Cloud detection rules; 10 Coverage maps; 11 DeTT&CT and Navigator layers; 12 Coverage is not protection; 13 Planning the next detections; 14 Choosing techniques; 15 Writing rules; 16 Testing and tuning; 17 Coverage report.
+Book sections: 1 Cloud audit logs; 2 Identity anomalies; 3 Unusual API calls; 4 Cloud detection rules; 5 Coverage maps; 6 DeTT&CT and Navigator layers; 7 Coverage is not protection; 8 Planning the next detections; 9 Choosing techniques; 10 Writing rules; 11 Testing and tuning; 12 Coverage report.
 
-Steps: beaconing and unusual DNS in Zeek logs with RITA; long connections; JA4; cloud audit log hunts; coverage layers in Navigator and DeTT&CT; the project: a detection set written, tested, tuned, and reported.
+Steps: cloud audit log hunts for identity anomalies and unusual API calls; a cloud rule; coverage layers in Navigator and DeTT&CT; the project: a detection set written, tested, tuned, and reported.
 
 ## Promises Between Lessons
 

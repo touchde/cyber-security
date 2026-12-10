@@ -19,9 +19,9 @@ Writing, testing, and tuning detections as code, and hunting for attackers that 
 
 ## Lessons
 
-| #   | Lesson                                             | Outline chapters | Topics | Status  |
-| --- | -------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Detection as Code and Data Sources                 | 1, 2, 3          | 15     | Planned |
-| 2   | Sigma, Testing, and Tuning                         | 4, 5, 6          | 17     | Planned |
-| 3   | Hunting on Endpoints                               | 7, 8             | 10     | Planned |
-| 4   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 17     | Planned |
+| #   | Lesson                                 | Outline chapters | Topics | Status  |
+| --- | -------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Detection as Code and Data Sources     | 1, 2, 3          | 15     | Planned |
+| 2   | Sigma, Testing, and Tuning             | 4, 5, 6          | 17     | Planned |
+| 3   | Hunting on Endpoints and Networks      | 7, 8, 9          | 15     | Planned |
+| 4   | Cloud Hunting, Coverage, and a Project | 10, 11, 12       | 12     | Planned |

@@ -14,16 +14,16 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for
 
 ## Milestone 1 — English
 
-| ID  | Status | Task                                                                         | Done when               |
-| --- | ------ | ---------------------------------------------------------------------------- | ----------------------- |
-| 1.1 | ⬜     | Lesson 1: Detection as Code and Data Sources (1, 2, 3)                       | 0 errors, overlap clean |
-| 1.2 | ⬜     | Lesson 2: Sigma, Testing, and Tuning (4, 5, 6)                               | same                    |
-| 1.3 | ⬜     | Lesson 3: Hunting on Endpoints (7, 8)                                        | same                    |
-| 1.4 | ⬜     | Lesson 4: Network and Cloud Hunting, Coverage, and a Project (9, 10, 11, 12) | same                    |
-| 1.5 | ⬜     | The full English book, with `book/` front matter                             | built                   |
-| 1.6 | ⬜     | **The author's review. Stop**                                                | changes made            |
+| ID  | Status | Task                                                          | Done when               |
+| --- | ------ | ------------------------------------------------------------- | ----------------------- |
+| 1.1 | ⬜     | Lesson 1: Detection as Code and Data Sources (1, 2, 3)        | 0 errors, overlap clean |
+| 1.2 | ⬜     | Lesson 2: Sigma, Testing, and Tuning (4, 5, 6)                | same                    |
+| 1.3 | ⬜     | Lesson 3: Hunting on Endpoints and Networks (7, 8, 9)         | same                    |
+| 1.4 | ⬜     | Lesson 4: Cloud Hunting, Coverage, and a Project (10, 11, 12) | same                    |
+| 1.5 | ⬜     | The full English book, with `book/` front matter              | built                   |
+| 1.6 | ⬜     | **The author's review. Stop**                                 | changes made            |
 
 ## Notes
 
-- Lessons hold 10–17 topics.
+- Lessons hold 12–17 topics.
 - Snapshot before every Atomic test.
