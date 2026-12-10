@@ -1,27 +1,25 @@
 # Identity and Access Management
 
-Who gets in and what they may do: MFA, passkeys, SSO with SAML and OpenID Connect, authorization models, PAM, and zero trust.
+Who gets in and what they may do: identity as the perimeter, authentication factors and MFA, passkeys and FIDO2, single sign-on with SAML, OAuth 2.0 and OpenID Connect, authorisation models, privileged access management, zero trust, and how identity attacks are detected and stopped.
 
 **Path:** Engineering
 **Before this course:** Secure Development and DevSecOps.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; Keycloak as the identity provider, passkeys, SAML and OIDC SSO, policy engines, PAM, and identity attacks each paired with detection. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | Identity Is the New Perimeter | Planned |
-| 2 | Authentication Factors and MFA | Planned |
-| 3 | Passkeys and FIDO2 | Planned |
-| 4 | Single Sign-On With SAML | Planned |
-| 5 | OAuth 2.0 and OpenID Connect | Planned |
-| 6 | Authorization Models: RBAC and ABAC | Planned |
-| 7 | Privileged Access Management | Planned |
-| 8 | Zero Trust | Planned |
-| 9 | Identity Attacks | Planned |
-| 10 | Practical Project: SSO and MFA for a Small Company | Planned |
+| #   | Lesson                                                 | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------------------ | ---------------- | ------ | ------- |
+| 1   | Identity, MFA, Passkeys, SAML, and OIDC                | 1, 2, 3, 4, 5    | 20     | Planned |
+| 2   | Authorisation, PAM, Zero Trust, Attacks, and a Project | 6, 7, 8, 9, 10   | 20     | Planned |
