@@ -7,37 +7,45 @@ A safe place to practise: the rules of testing, virtual machines and isolated ne
 ## Chapter 1: Why a Lab, and the Rules of Testing
 
 1. Why practise in a lab
-2. The law and written permission
-3. Scope and rules of engagement
-4. Keeping the lab away from real networks
+2. Computer crime laws and Cambodia's rules in short
+3. Written permission
+4. Scope and rules of engagement
+5. Keeping the lab away from real networks
+6. A rules-of-engagement template
 
 ## Chapter 2: Virtualization: VirtualBox, VMware, and UTM
 
-1. Hypervisors and emulation
-2. UTM on Apple Silicon
-3. VirtualBox and VMware compared
-4. Resources: CPU, memory, and disk
+1. Hypervisors: type 1 and type 2
+2. Virtualisation against emulation
+3. UTM on Apple Silicon
+4. VirtualBox and VMware Fusion compared
+5. Multipass and Lima for Linux VMs
+6. Resources: CPU, memory, and disk
 
 ## Chapter 3: Planning Lab Networks
 
 1. Host-only, NAT, and bridged networks
 2. The lab network plan
-3. DNS and names in the lab
-4. When the lab may reach the internet
+3. Addresses and names
+4. A small DNS for the lab
+5. When the lab may reach the internet
 
 ## Chapter 4: Kali Linux as the Attacker Machine
 
-1. Installing Kali in UTM
-2. First steps and updates
-3. The tools Kali brings
-4. Keeping Kali safe
+1. What Kali is
+2. Installing Kali in UTM
+3. First steps: users, updates, and keyboard
+4. The tools Kali brings, by category
+5. Keeping Kali safe: no shared folders, its own firewall
 
 ## Chapter 5: Vulnerable Targets: DVWA, Juice Shop, and Metasploitable
 
 1. What makes a good target
 2. Web targets in Docker
-3. Vulnerable VMs and ARM limits
-4. Vulhub and other target collections
+3. A Compose file for targets
+4. Vulnerable VMs and ARM limits
+5. Vulhub and other target collections
+6. Never exposing targets
 
 ## Chapter 6: A Windows Domain Lab
 
@@ -45,13 +53,16 @@ A safe place to practise: the rules of testing, virtual machines and isolated ne
 2. Samba and Windows 11 ARM
 3. Windows Server labs on x86 or in the cloud
 4. Lab users with weak and strong settings
+5. Documenting the domain
 
 ## Chapter 7: Logging and a SIEM in the Lab
 
 1. Why log the lab
 2. Wazuh as a SIEM
-3. Agents on Linux and Windows
-4. Seeing an attack in the SIEM
+3. Installing Wazuh in Docker
+4. Agents on Linux and Windows
+5. Seeing an attack in the SIEM
+6. Security Onion for x86 labs
 
 ## Chapter 8: Snapshots, Backups, and Resets
 
@@ -65,7 +76,8 @@ A safe place to practise: the rules of testing, virtual machines and isolated ne
 1. Docker for targets
 2. Compose files for a lab
 3. Isolated container networks
-4. Cleaning up
+4. Resource limits
+5. Cleaning up
 
 ## Chapter 10: Practice Platforms and CTFs
 

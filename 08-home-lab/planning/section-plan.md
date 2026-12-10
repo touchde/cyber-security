@@ -1,6 +1,6 @@
 # Building a Home Lab — Lesson Plan
 
-How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons.
+How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 52 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -20,33 +20,47 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 | ------------------------ | ----------------------------------------------------------------------- |
 | Linux and Windows basics | Linux for Security (03), Windows and Active Directory Fundamentals (05) |
 | Using the attack tools   | Offensive courses 10–21                                                 |
-| SIEM work and alerts     | Security Operations (SOC) (25)                                          |
+| SIEM work and alerts     | Security Operations (25)                                                |
 | Detection rules          | Detection Engineering and Threat Hunting (26)                           |
 | CTF practice in depth    | Capstone and CTF Practice (43)                                          |
 
 ## Lessons
 
-| #   | Lesson                                          | Outline chapters  | Topics |
-| --- | ----------------------------------------------- | ----------------- | ------ |
-| 1   | Rules, Virtual Machines, Networks, and Kali     | 1, 2, 3, 4        | 16     |
-| 2   | Targets, a Domain, a SIEM, Resets, and Practice | 5, 6, 7, 8, 9, 10 | 24     |
+| #   | Lesson                                   | Outline chapters | Topics |
+| --- | ---------------------------------------- | ---------------- | ------ |
+| 1   | Rules and Virtual Machines               | 1, 2             | 12     |
+| 2   | Lab Networks and Kali                    | 3, 4             | 10     |
+| 3   | Targets and a Windows Domain             | 5, 6             | 11     |
+| 4   | A SIEM, Resets, Containers, and Practice | 7, 8, 9, 10      | 19     |
 
-### Lesson 1 — Rules, Virtual Machines, Networks, and Kali (chapters 1, 2, 3, 4)
+### Lesson 1 — Rules and Virtual Machines (chapters 1, 2)
 
-Book sections: 1 Why practise in a lab; 2 The law and written permission; 3 Scope and rules of engagement; 4 Keeping the lab away from real networks; 5 Hypervisors and emulation; 6 UTM on Apple Silicon; 7 VirtualBox and VMware compared; 8 Resources: CPU, memory, and disk; 9 Host-only, NAT, and bridged networks; 10 The lab network plan; 11 DNS and names in the lab; 12 When the lab may reach the internet; 13 Installing Kali in UTM; 14 First steps and updates; 15 The tools Kali brings; 16 Keeping Kali safe.
+Book sections: 1 Why practise in a lab; 2 Computer crime laws and Cambodia's rules in short; 3 Written permission; 4 Scope and rules of engagement; 5 Keeping the lab away from real networks; 6 A rules-of-engagement template; 7 Hypervisors: type 1 and type 2; 8 Virtualisation against emulation; 9 UTM on Apple Silicon; 10 VirtualBox and VMware Fusion compared; 11 Multipass and Lima for Linux VMs; 12 Resources: CPU, memory, and disk.
 
-Steps: a rules-of-engagement template filled in for the lab; a short, dated summary of the relevant Cambodian laws; hypervisors against emulation; UTM installed on the Mac, a VM's CPU, memory, and disk set (screenshots); VirtualBox and VMware Fusion compared in a table; host-only, NAT, and bridged networks drawn; the lab network created in UTM and Multipass with `10.66.0.0/24`; lab names in `/etc/hosts` and a small DNS; Kali installed in UTM (screenshots), updated, its tools listed by category; Kali's own firewall and no shared folders with the Mac.
+Steps: why a lab; a dated summary of computer crime laws and Cambodia's rules; written permission and scope; a rules-of-engagement template filled in for the lab; type 1 and type 2 hypervisors; virtualisation against emulation; UTM installed and a VM sized (screenshots); VirtualBox and VMware Fusion compared; Multipass and Lima; a resource table.
 
-### Lesson 2 — Targets, a Domain, a SIEM, Resets, and Practice (chapters 5, 6, 7, 8, 9, 10)
+### Lesson 2 — Lab Networks and Kali (chapters 3, 4)
 
-Book sections: 1 What makes a good target; 2 Web targets in Docker; 3 Vulnerable VMs and ARM limits; 4 Vulhub and other target collections; 5 What a domain lab needs; 6 Samba and Windows 11 ARM; 7 Windows Server labs on x86 or in the cloud; 8 Lab users with weak and strong settings; 9 Why log the lab; 10 Wazuh as a SIEM; 11 Agents on Linux and Windows; 12 Seeing an attack in the SIEM; 13 Snapshots before every exercise; 14 Golden images; 15 Backing up the lab; 16 Resetting a broken target; 17 Docker for targets; 18 Compose files for a lab; 19 Isolated container networks; 20 Cleaning up; 21 Online practice platforms; 22 Capture the flag events; 23 Taking notes and writing up; 24 Staying legal and ethical online.
+Book sections: 1 Host-only, NAT, and bridged networks; 2 The lab network plan; 3 Addresses and names; 4 A small DNS for the lab; 5 When the lab may reach the internet; 6 What Kali is; 7 Installing Kali in UTM; 8 First steps: users, updates, and keyboard; 9 The tools Kali brings, by category; 10 Keeping Kali safe: no shared folders, its own firewall.
 
-Steps: Juice Shop, DVWA, WebGoat, and crAPI in Docker on the lab network (`~/lab/targets/compose.yaml`); Metasploitable under emulation and its speed measured; a Vulhub target built for arm64; the course 05 Samba domain and `win-1` reused, with deliberately weak lab accounts documented; Windows Server options on x86 or in the cloud and their costs; Wazuh single-node in Docker, agents on an Ubuntu target and `win-1`, and a brute-force attempt from Kali seen as an alert (screenshot); snapshots in UTM and Multipass, a golden image, a lab backup, and a broken target reset; a Compose lab with an internal network and clean-up; practice platforms and CTFs in a table, a note-taking template, and online ethics.
+Steps: host-only, NAT, and bridged networks drawn; the lab network `10.66.0.0/24` created in UTM and Multipass; addresses and names; a small DNS; when the lab may reach the internet; Kali installed in UTM (screenshots), users and updates, tools listed by category, no shared folders and its own firewall.
+
+### Lesson 3 — Targets and a Windows Domain (chapters 5, 6)
+
+Book sections: 1 What makes a good target; 2 Web targets in Docker; 3 A Compose file for targets; 4 Vulnerable VMs and ARM limits; 5 Vulhub and other target collections; 6 Never exposing targets; 7 What a domain lab needs; 8 Samba and Windows 11 ARM; 9 Windows Server labs on x86 or in the cloud; 10 Lab users with weak and strong settings; 11 Documenting the domain.
+
+Steps: Juice Shop, DVWA, WebGoat, and crAPI in `~/lab/targets/compose.yaml` on the lab network; Metasploitable under emulation and its speed measured; a Vulhub target for arm64; targets never exposed; the course 05 Samba domain and `win-1` reused; Windows Server options on x86 or in the cloud; weak lab accounts documented.
+
+### Lesson 4 — A SIEM, Resets, Containers, and Practice (chapters 7, 8, 9, 10)
+
+Book sections: 1 Why log the lab; 2 Wazuh as a SIEM; 3 Installing Wazuh in Docker; 4 Agents on Linux and Windows; 5 Seeing an attack in the SIEM; 6 Security Onion for x86 labs; 7 Snapshots before every exercise; 8 Golden images; 9 Backing up the lab; 10 Resetting a broken target; 11 Docker for targets; 12 Compose files for a lab; 13 Isolated container networks; 14 Resource limits; 15 Cleaning up; 16 Online practice platforms; 17 Capture the flag events; 18 Taking notes and writing up; 19 Staying legal and ethical online.
+
+Steps: Wazuh single-node in Docker; agents on an Ubuntu target and `win-1`; a brute-force attempt from Kali seen as an alert (screenshot); Security Onion named; snapshots, a golden image, a lab backup, and a reset; a Compose lab with an internal network, resource limits, and clean-up; practice platforms and CTFs; a note-taking template; online ethics.
 
 ## Promises Between Lessons
 
 | Made in | Promise                        | Kept in                        |
 | ------- | ------------------------------ | ------------------------------ |
 | 01–07   | Labs described per course      | 1–2                            |
-| 2       | Wazuh in the lab               | Security Operations (SOC) (25) |
-| 2       | The lab for every later course | Courses 09–43                  |
+| 4       | Wazuh in the lab               | Security Operations (SOC) (25) |
+| 4       | The lab for every later course | Courses 09–43                  |
