@@ -13,7 +13,7 @@ Teaching material, not an app: **43 courses** on cyber security, from fundamenta
 - **01 Security Fundamentals** — all 12 lessons written (en) + built. Concept-led, no code.
 - **02 How Computers Work** — all 12 lessons written (en) + built. Has C and shell examples.
 - **03 Linux for Security** — all 13 lessons written (en) + built (114-page book). Has shell commands; 6 diagrams.
-- Courses 04–43: draft lesson lists only (in each `README.md`).
+- **Planning courses 04–43 (started 2026-12-10; the author asked for every course to be planned first, reviewed afterwards):** each draft lesson list becomes an outline (one chapter per draft lesson), related chapters merge into 2–4 longer lessons, and the six planning files are written. **Book only** (the author's rule, 2026-12-10, as in the sibling repos): English `en/book.md` and `examples/`, no slides, scripts, or Khmer for these courses. Every command says where it runs (the Mac, the Kali VM, a target VM, a container). The shared lab, made-up organisations, ethics rules, and ports (59NN0–59NN9, containers `cs-<short>-*`) are in `EXAMPLE-DATA.md`. Each course gets a font pair and a cover photo no other course here uses (in its `slide-design.md`; 20 photos to copy from the web-development and backend-development repos). Planned so far: none; 04 Networking (60 topics, 3 lessons; captures on three VMs).
 - Khmer versions: not started for any course yet.
 
 ## Layout
@@ -71,6 +71,7 @@ Registered looks: 01 blueprint (navy/amber, Inter+JetBrains Mono) · 02 circuit 
 These differ from mobile-development (no Cambodian-heritage photos here). Keep them consistent across courses.
 
 **Covers — like mobile-development: a light page + big logo + a Cambodian landmark PHOTO at the bottom, toned to the course color** (the author chose this over procedural motifs):
+
 - Add the course to `PHOTO_COVERS` in `tools/course_themes.py`: `"<key>": (photo-filename, credit, caption, object-position)`. Photos live in `assets/photos/` (copied from mobile — Angkor temples etc.); captions use `heritage(en, km, (d,m,y), intangible?)` or `place(en, km, city_en, city_km)`. `apply_covers()` then builds a light cover from the course's `theme` colors (page = the accent mixed with white; the photo is toned to the accent). So the cover automatically matches each course's palette.
 - The **big logo** on the cover is the course's `icon` (set in the theme entry): the real product logo for product courses (Linux→`assets/logos/linux/linux.svg`), or the Material-Symbols course mark for concept courses (Security Fundamentals→shield). Its `credit` line carries the trademark notice.
 - Each course still has its own `theme(...)` palette + font pair (for slides/books). The old `_motif` functions and `cover: {style:"motif", …}` fields are now **unused** for the cover (apply_covers overrides them) — fine to leave or clean up.
@@ -78,6 +79,7 @@ These differ from mobile-development (no Cambodian-heritage photos here). Keep t
 - Course→photo so far: 01 Angkor Wat (navy) · 02 Bayon (teal) · 03 Ta Prohm (green). Assign a distinct Angkor/Cambodian landmark per new course; `assets/photos/README.md` has the credits.
 
 **Logos — use REAL product logos, like mobile-development** (this is the author's explicit preference — do NOT default to a generic course mark):
+
 - If a course is about a specific product/tool, its cover mark and in-book visuals use that product's **real logo**: Linux → **Tux** (`assets/logos/linux/tux-badge.svg` on the cover, `tux.svg` inline); and similarly Ubuntu, Kali, Docker, Kubernetes, AWS/Azure/GCP, Wireshark, Burp Suite, Metasploit, Python, Git, etc. for the courses about them. Set the theme entry's `icon`/`logo_dark`/`logo_light` to that logo. On a dark cover, put a dark logo on a light tile (square corners) so it is visible — see `tux-badge.svg`.
 - Prefer the **official artwork** where its licence allows nominative use in teaching material; a clean SVG recreation is acceptable when the official file isn't to hand (the author can ask for exact artwork). Add the trademark credit to the course's `credit` line (e.g. "Linux is a registered trademark of Linus Torvalds; Tux by Larry Ewing").
 - **Course mark (Material Symbols on a tile, via `build_course_icons.py`) is the FALLBACK**, only for concept courses with no single product (Security Fundamentals, GRC, Threat Intelligence…). Even those should use relevant real tool logos/images inside the lessons.
@@ -88,8 +90,8 @@ These differ from mobile-development (no Cambodian-heritage photos here). Keep t
 
 - **No storyline. Each lesson stands alone.** Never make understanding a lesson depend on an earlier lesson's example. Pointers forward to other courses by name are fine and encouraged ("studied in the Binary Exploitation course").
 - **Ethics in every attack lesson:** state near the top that attacks are only tried on systems you own or have written permission to test (own code, or the course-08 home lab). Every key/password/token/personal detail is made up. No lesson is a ready-to-use weapon.
-- **All command/code output is REAL.** Shell output goes in ```` ```console ```` blocks copied from real runs on this Mac; for Linux-specific tools (`apt`, `systemctl`, `journalctl`, `ufw`) use real Ubuntu-format output and standardize the prompt `dara@ubuntu:~$`. C examples compile and run (clang). Never hand-write output. Addresses change per run (ASLR) — say so.
-- **Code examples** before "Common Mistakes" are complete programs from `examples/`; `-wrong` fences (```` ```c-wrong ````) show a bug and are not run/checked.
+- **All command/code output is REAL.** Shell output goes in ` ```console ` blocks copied from real runs on this Mac; for Linux-specific tools (`apt`, `systemctl`, `journalctl`, `ufw`) use real Ubuntu-format output and standardize the prompt `dara@ubuntu:~$`. C examples compile and run (clang). Never hand-write output. Addresses change per run (ASLR) — say so.
+- **Code examples** before "Common Mistakes" are complete programs from `examples/`; `-wrong` fences (` ```c-wrong `) show a bug and are not run/checked.
 - **Never name `examples/` or a file name** in book or slides; only script **Show:/Do:** lines may.
 - **Lesson shape:** `# Section N: Title`, a `>` outline-chapter line, What You Will Learn, Before You Start, `---`, numbered `## N.` topics, `---`, Common Mistakes (bold numbered), Summary (table), Check Your Understanding (+ **Answers**), Practice (+ worked example/solution). Slides: front matter `title`+`videos`, `---`-separated, each `<!-- V.S -->`, title/recap/table/warning layouts; verify slide IDs match the script. Script: `### V.S — Title` with **Show/Say/Do/Time**, blank lines between.
 - **Security framing throughout:** tie each concept to attack/defense and name the later course that goes deep.

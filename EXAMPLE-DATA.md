@@ -1,0 +1,42 @@
+# Lab and Example Data
+
+The lab and the made-up names every course shares, so courses agree with each other. There is **no storyline and there are no characters**: names only supply realistic targets and records. Decided on 2026-12-10 while planning courses 04–43, for the author's review.
+
+## Ethics
+
+- Every attack runs **only on systems the reader owns, or has written permission to test**: the reader's own lab from Building a Home Lab (08), and the deliberately vulnerable apps in it.
+- Every key, password, token, card number, and personal detail is made up.
+- No lesson is a ready-to-use weapon: attacks are shown to explain how they work and how to detect and stop them.
+- Real malware never runs on the Mac. Malware lessons use samples written for the course that only imitate behaviour, the EICAR test file, and public training samples handled in an isolated VM without network.
+
+## The Lab
+
+- **The host:** a Mac with Apple Silicon (the author's machine: M2 Max, 32 GB). Docker Desktop, UTM, Multipass, and Lima.
+- **The attacker VM:** Kali Linux (ARM64) in UTM, named `kali`; prompt `dara@kali:~$`.
+- **Linux targets:** Ubuntu 26.04 LTS VMs in Multipass (`dara@ubuntu:~$`, as in courses 01–03) and containers.
+- **Vulnerable apps in Docker:** OWASP Juice Shop, DVWA, WebGoat, crAPI, and others named per course; each runs only on the lab network.
+- **Windows:** Windows 11 ARM in UTM (evaluation licence) for Windows topics; Samba as an Active Directory domain controller on Linux for AD basics.
+- **What needs an x86 machine (the author's decision):** Windows Server for full Active Directory labs (05, 14), x86-only targets and tools (some exploitation, forensics, and malware-analysis VMs). This Mac cannot run x86 Windows Server at a usable speed. The options are a spare x86 PC, a lab server, or a short-lived cloud lab.
+- **Hardware the author must supply:**
+  - a Wi-Fi adapter with monitor mode and an RTL-SDR receiver (15)
+  - an ESP32 board, a USB-to-serial adapter, a cheap router or camera, and a logic analyzer (20)
+  - a second phone or emulator images for mobile testing (12)
+
+## Networks and Names
+
+- **Lab network:** `10.66.0.0/24`, host-only, no route to the internet unless a lesson says so. The Kali VM is `10.66.0.10`; targets start at `10.66.0.20`.
+- **Documentation addresses** (`192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`) and **`.example` domains** stand for the internet in text.
+- **Made-up organisations:**
+  - `Acme Co.` (`acme.example`; AD domain `ad.acme.example`, NetBIOS `ACME`)
+  - `Angkor Dental Clinic` (`angkordental.example`)
+  - `Mekong Microfinance` (`mekongmf.example`) for banking and fraud examples
+  - `Sokha Logistics` (`sokhalogistics.example`)
+- **Users:** made-up staff names in Khmer and English; a few passwords are deliberately weak, and the book says so.
+
+## Course Ports
+
+Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and containers named `cs-<short>-*`. Never touch the reader's own containers or VMs: only `cs-*` containers and the VMs a course creates.
+
+| Course        | Ports                        | Containers and VMs                                          |
+| ------------- | ---------------------------- | ----------------------------------------------------------- |
+| 04 Networking | 59040 CoreDNS, 59041 Mailpit | VMs `net-1`, `net-2`, `net-gw`; `cs-net-dns`, `cs-net-mail` |
