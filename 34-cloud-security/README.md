@@ -1,30 +1,26 @@
 # Cloud Security
 
-Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, storage, networks, logging, infrastructure as code, and cloud attacks.
+Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, storage, networks, logging and monitoring, secrets and keys, common misconfigurations, how cloud environments are attacked and defended, infrastructure as code, posture management, serverless, and cloud incident response.
 
 **Path:** Engineering
 **Before this course:** Secure Development and DevSecOps.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons; an AWS sandbox (or LocalStack) with Azure and GCP compared, least-privilege IAM, logging, breach paths each paired with detection and fix, IaC scanning, and CSPM. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | Cloud Basics and Shared Responsibility | Planned |
-| 2 | Cloud Identity and IAM | Planned |
-| 3 | Storage Security | Planned |
-| 4 | Cloud Network Security | Planned |
-| 5 | Logging and Monitoring | Planned |
-| 6 | Secrets and Key Management | Planned |
-| 7 | Common Misconfigurations | Planned |
-| 8 | Attacking Cloud Environments | Planned |
-| 9 | Infrastructure as Code Security | Planned |
-| 10 | Cloud Security Posture Management | Planned |
-| 11 | Serverless Security | Planned |
-| 12 | Cloud Incident Response | Planned |
-| 13 | Practical Project: Secure a Cloud Account | Planned |
+| #   | Lesson                                                | Outline chapters  | Topics | Status  |
+| --- | ----------------------------------------------------- | ----------------- | ------ | ------- |
+| 1   | Shared Responsibility, IAM, Storage, and Networks     | 1, 2, 3, 4        | 16     | Planned |
+| 2   | Logging, Secrets, Misconfigurations, and Attack Paths | 5, 6, 7, 8        | 16     | Planned |
+| 3   | IaC, CSPM, Serverless, Response, and a Project        | 9, 10, 11, 12, 13 | 20     | Planned |

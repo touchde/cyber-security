@@ -59,3 +59,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 31 Dark Web            | none (onion service only)                      | `cs-dark-onion`                                             |
 | 32 Secure Development  | 59320–59323 the notes app                      | `cs-dev-*`                                                  |
 | 33 Data Security       | 59330–59333 PostgreSQL, MinIO, Vault           | `cs-data-*`                                                 |
+| 34 Cloud Security      | 59340 LocalStack                               | `cs-cloud-localstack`                                       |
