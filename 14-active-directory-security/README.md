@@ -5,13 +5,13 @@ How attackers take over Windows domains, and how defenders detect and stop each 
 **Path:** Offensive
 **Before this course:** Network Penetration Testing.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** outline and planning files drafted for author review. No lessons written.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+See [`planning/`](planning/) for the outline, lesson plan, production plan, lesson brief, book design, sources, and task breakdown. This is book-only planning; no storyline is used.
 
-## Lessons (draft)
+## Draft Chapters
 
 | # | Lesson | Status |
 |---:|---|---|

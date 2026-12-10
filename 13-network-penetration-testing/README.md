@@ -5,13 +5,13 @@ A full penetration test in the lab: rules of engagement, scanning, exploitation,
 **Path:** Offensive
 **Before this course:** Web Application Security.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** outline and planning files drafted for author review. No lessons written.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+See [`planning/`](planning/) for the outline, lesson plan, production plan, lesson brief, book design, sources, and task breakdown. This is book-only planning; no storyline is used.
 
-## Lessons (draft)
+## Draft Chapters
 
 | # | Lesson | Status |
 |---:|---|---|
