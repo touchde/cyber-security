@@ -5,7 +5,7 @@ What cryptography can and cannot protect: encoding against encryption, hashes an
 **Path:** Foundations
 **Before this course:** Building a Home Lab.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 15 lessons became 15 chapters with 60 topics, merged into 3 lessons; well-known libraries only, weaknesses broken and fixed on lab containers, TLS read on the wire, and post-quantum key exchange. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 15 chapters with 88 topics, merged into 5 lessons; well-known libraries only, weaknesses broken and fixed on lab containers, TLS read on the wire, and post-quantum key exchange. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,8 +19,10 @@ What cryptography can and cannot protect: encoding against encryption, hashes an
 
 ## Lessons
 
-| #   | Lesson                                                    | Outline chapters       | Topics | Status  |
-| --- | --------------------------------------------------------- | ---------------------- | ------ | ------- |
-| 1   | Goals, Encoding, Hashes, and Passwords                    | 1, 2, 3, 4             | 16     | Planned |
-| 2   | Ciphers, Modes, Public Keys, Signatures, and Key Exchange | 5, 6, 7, 8, 9          | 20     | Planned |
-| 3   | PKI, TLS, Randomness, Mistakes, Attacks, and Post-Quantum | 10, 11, 12, 13, 14, 15 | 24     | Planned |
+| #   | Lesson                                          | Outline chapters | Topics | Status  |
+| --- | ----------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Goals, Encoding, and Hashes                     | 1, 2, 3          | 16     | Planned |
+| 2   | Passwords and Symmetric Encryption              | 4, 5             | 13     | Planned |
+| 3   | Modes, Public Keys, and Signatures              | 6, 7, 8          | 19     | Planned |
+| 4   | Key Exchange, PKI, and TLS                      | 9, 10, 11        | 19     | Planned |
+| 5   | Randomness, Mistakes, Attacks, and Post-Quantum | 12, 13, 14, 15   | 21     | Planned |

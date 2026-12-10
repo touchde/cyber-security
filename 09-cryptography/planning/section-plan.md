@@ -1,6 +1,6 @@
 # Applied Cryptography — Lesson Plan
 
-How the 15 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 15 lessons became 15 chapters with 60 topics, merged into 3 lessons.
+How the 15 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 15 chapters with 88 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -21,40 +21,54 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 | Networking and HTTPS basics        | Networking for Security (04)                               |
 | Password attacks in depth          | Network Penetration Testing (13)                           |
 | Crypto in web apps (JWT, sessions) | Web Application Security (11)                              |
-| Secrets and key management         | Secure Development and DevSecOps (32), Cloud Security (34) |
-| Blockchain cryptography            | Blockchain and Smart Contract Security (39)                |
+| Secrets and key management         | Secure Development and DevSecOps (32), Cloud Security (31) |
+| Blockchain cryptography            | Blockchain and Smart Contract Security (40)                |
 
 ## Lessons
 
-| #   | Lesson                                                    | Outline chapters       | Topics |
-| --- | --------------------------------------------------------- | ---------------------- | ------ |
-| 1   | Goals, Encoding, Hashes, and Passwords                    | 1, 2, 3, 4             | 16     |
-| 2   | Ciphers, Modes, Public Keys, Signatures, and Key Exchange | 5, 6, 7, 8, 9          | 20     |
-| 3   | PKI, TLS, Randomness, Mistakes, Attacks, and Post-Quantum | 10, 11, 12, 13, 14, 15 | 24     |
+| #   | Lesson                                          | Outline chapters | Topics |
+| --- | ----------------------------------------------- | ---------------- | ------ |
+| 1   | Goals, Encoding, and Hashes                     | 1, 2, 3          | 16     |
+| 2   | Passwords and Symmetric Encryption              | 4, 5             | 13     |
+| 3   | Modes, Public Keys, and Signatures              | 6, 7, 8          | 19     |
+| 4   | Key Exchange, PKI, and TLS                      | 9, 10, 11        | 19     |
+| 5   | Randomness, Mistakes, Attacks, and Post-Quantum | 12, 13, 14, 15   | 21     |
 
-### Lesson 1 — Goals, Encoding, Hashes, and Passwords (chapters 1, 2, 3, 4)
+### Lesson 1 — Goals, Encoding, and Hashes (chapters 1, 2, 3)
 
-Book sections: 1 Confidentiality, integrity, and authenticity; 2 Keys and Kerckhoffs's principle; 3 What cryptography cannot do; 4 Choosing well-known libraries; 5 Base64, hex, and URL encoding; 6 Character encodings; 7 XOR is not a cipher; 8 Spotting encoded data; 9 What a hash guarantees; 10 SHA-2 and SHA-3; 11 Collisions and broken hashes; 12 Hashes for integrity and fingerprints; 13 Why fast hashes fail for passwords; 14 Salts and peppers; 15 bcrypt, scrypt, and Argon2id; 16 Cracking a weak hash in the lab.
+Book sections: 1 Confidentiality, integrity, and authenticity; 2 Non-repudiation; 3 Keys and Kerckhoffs's principle; 4 What cryptography cannot do; 5 Choosing well-known libraries; 6 Base64 and hex; 7 URL and HTML encoding; 8 Character encodings: ASCII and UTF-8; 9 XOR is not a cipher; 10 Spotting encoded data; 11 What a hash guarantees; 12 SHA-2 and SHA-3; 13 BLAKE2 and BLAKE3; 14 Collisions and broken hashes: MD5 and SHA-1; 15 Hashes for integrity and fingerprints; 16 Hash length and truncation.
 
-Steps (Mac terminal in `~/lab/crypto`, Python with `cryptography`): the three goals drawn with examples (a clinic's records, a bank transfer); Base64 and hex decoded; a 'secret' XOR file broken in one line; SHA-256 of a file and its fingerprint; an MD5 collision pair shown; fast hashes timed against Argon2id; salts; hashcat in Kali cracking made-up unsalted MD5 hashes from a short list, then failing on Argon2id.
+Steps (Mac terminal in `~/lab/crypto`, Python with `cryptography`): the goals with examples from a clinic and a bank; non-repudiation; Kerckhoffs's principle; Base64, hex, URL, and HTML encoding decoded; UTF-8 bytes; a 'secret' XOR file broken; SHA-2, SHA-3, and BLAKE2 of a file; an MD5 collision pair shown; fingerprints and truncation.
 
-### Lesson 2 — Ciphers, Modes, Public Keys, Signatures, and Key Exchange (chapters 5, 6, 7, 8, 9)
+### Lesson 2 — Passwords and Symmetric Encryption (chapters 4, 5)
 
-Book sections: 1 Block and stream ciphers; 2 AES; 3 ChaCha20; 4 Keys and key sizes; 5 ECB and the penguin; 6 CBC and padding; 7 CTR mode; 8 Authenticated encryption: GCM and ChaCha20-Poly1305; 9 Public and private keys; 10 RSA; 11 Elliptic curves; 12 Hybrid encryption; 13 What a signature proves; 14 RSA-PSS, ECDSA, and Ed25519; 15 Signing files and commits; 16 Signature mistakes; 17 The key-exchange problem; 18 Diffie-Hellman; 19 ECDH and X25519; 20 Forward secrecy.
+Book sections: 1 Why fast hashes fail for passwords; 2 Salts; 3 Peppers; 4 bcrypt; 5 scrypt; 6 Argon2id and its parameters; 7 Cracking a weak hash in the lab; 8 Migrating old password hashes; 9 Block and stream ciphers; 10 AES; 11 ChaCha20; 12 Key sizes and strength; 13 Deriving keys with HKDF and PBKDF2.
 
-Steps: AES and ChaCha20 with the `cryptography` library; the ECB penguin image; CBC padding and why it is risky; CTR; AES-GCM and ChaCha20-Poly1305 with associated data; RSA and Ed25519 keys generated with OpenSSL; hybrid encryption explained; files signed and verified, a Git commit signed with SSH keys; Diffie-Hellman with small numbers by hand, then X25519; forward secrecy explained.
+Steps: fast hashes timed against Argon2id; salts and peppers; bcrypt, scrypt, and Argon2id parameters; hashcat in Kali cracking made-up unsalted MD5 hashes from a short list, then failing on Argon2id; migrating old hashes; AES and ChaCha20; key sizes; HKDF and PBKDF2.
 
-### Lesson 3 — PKI, TLS, Randomness, Mistakes, Attacks, and Post-Quantum (chapters 10, 11, 12, 13, 14, 15)
+### Lesson 3 — Modes, Public Keys, and Signatures (chapters 6, 7, 8)
 
-Book sections: 1 X.509 certificates; 2 Certificate authorities and chains; 3 Revocation, OCSP, and Certificate Transparency; 4 Running a small lab CA; 5 The TLS 1.3 handshake; 6 Cipher suites; 7 Reading TLS with openssl and Wireshark; 8 Common TLS misconfigurations; 9 Why randomness matters; 10 CSPRNGs and the operating system; 11 Bad randomness in real incidents; 12 Generating keys and tokens safely; 13 Rolling your own crypto; 14 Reused nonces and IVs; 15 Hard-coded keys; 16 Comparing secrets in non-constant time; 17 Padding oracles; 18 Hash length extension; 19 Weak RSA keys; 20 CTF-style challenges; 21 What quantum computers threaten; 22 ML-KEM and ML-DSA; 23 Hybrid key exchange in TLS; 24 Planning a migration.
+Book sections: 1 ECB and the penguin; 2 CBC and padding; 3 CTR mode; 4 Nonces and IVs; 5 Authenticated encryption: GCM; 6 ChaCha20-Poly1305; 7 Associated data; 8 Public and private keys; 9 RSA and its padding (OAEP); 10 Elliptic curves; 11 Key sizes compared; 12 Hybrid encryption; 13 What a signature proves; 14 RSA-PSS; 15 ECDSA and its nonce; 16 Ed25519; 17 Signing files; 18 Signing Git commits; 19 Signature mistakes.
 
-Steps: a certificate read field by field; a lab CA issuing a certificate for `shop.acme.example`; chains, revocation, and a CT log search; the TLS 1.3 handshake in Wireshark with `SSLKEYLOGFILE`; `testssl.sh` against a misconfigured lab server; `secrets` and `/dev/urandom` against `random`; a nonce reused in GCM and the plaintext it leaks; a hard-coded key found; constant-time comparison; the padding-oracle container attacked and fixed; length extension on a naive MAC; weak RSA factored; ML-KEM and ML-DSA explained, hybrid key exchange seen in a capture, and a migration checklist.
+Steps: the ECB penguin; CBC padding; CTR; nonces; AES-GCM and ChaCha20-Poly1305 with associated data; RSA-OAEP and Ed25519 keys with OpenSSL; key sizes compared; hybrid encryption; RSA-PSS, ECDSA, and Ed25519 signatures; files signed and verified; a Git commit signed with SSH keys.
+
+### Lesson 4 — Key Exchange, PKI, and TLS (chapters 9, 10, 11)
+
+Book sections: 1 The key-exchange problem; 2 Diffie-Hellman; 3 ECDH and X25519; 4 Forward secrecy; 5 Authenticated key exchange; 6 X.509 certificate fields; 7 Certificate authorities and chains; 8 Trust stores; 9 Revocation: CRLs and OCSP; 10 Certificate Transparency; 11 ACME and Let's Encrypt; 12 Running a small lab CA; 13 The TLS 1.3 handshake; 14 Cipher suites; 15 Session resumption and 0-RTT; 16 Reading TLS with openssl s_client; 17 Decrypting a lab capture with SSLKEYLOGFILE; 18 Mutual TLS; 19 Common TLS misconfigurations.
+
+Steps: Diffie-Hellman with small numbers, then X25519; forward secrecy; a certificate read field by field; a lab CA issuing a certificate for `shop.acme.example`; trust stores; revocation; a CT log search; ACME explained; the TLS 1.3 handshake in Wireshark with `SSLKEYLOGFILE`; resumption; mutual TLS; `testssl.sh` against a misconfigured lab server.
+
+### Lesson 5 — Randomness, Mistakes, Attacks, and Post-Quantum (chapters 12, 13, 14, 15)
+
+Book sections: 1 Why randomness matters; 2 CSPRNGs and the operating system; 3 random against secrets in Python; 4 Bad randomness in real incidents; 5 Generating keys and tokens safely; 6 Rolling your own crypto; 7 Reused nonces and IVs; 8 Hard-coded keys; 9 Encryption without integrity; 10 Comparing secrets in non-constant time; 11 Weak key derivation; 12 Padding oracles; 13 Hash length extension; 14 Weak RSA keys; 15 Nonce reuse in practice; 16 CTF-style challenges; 17 What quantum computers threaten; 18 ML-KEM; 19 ML-DSA and SLH-DSA; 20 Hybrid key exchange in TLS; 21 Planning a migration and crypto agility.
+
+Steps: `secrets` and `/dev/urandom` against `random`; incidents caused by bad randomness; mistakes each shown and fixed (nonce reuse, hard-coded keys, missing integrity, non-constant-time comparison, weak derivation); the padding-oracle container attacked and fixed; length extension on a naive MAC; weak RSA factored; ML-KEM, ML-DSA, and SLH-DSA explained; hybrid key exchange seen in a capture; a migration checklist.
 
 ## Promises Between Lessons
 
 | Made in | Promise               | Kept in                               |
 | ------- | --------------------- | ------------------------------------- |
-| 04      | TLS in short          | 3                                     |
-| 1       | Cracking hashes       | Network Penetration Testing (13)      |
-| 3       | TLS misconfigurations | Web Application Security (11)         |
-| 3       | Key management        | Secure Development and DevSecOps (32) |
+| 04      | TLS in short          | 4                                     |
+| 2       | Cracking hashes       | Network Penetration Testing (13)      |
+| 4       | TLS misconfigurations | Web Application Security (11)         |
+| 5       | Key management        | Secure Development and DevSecOps (32) |
