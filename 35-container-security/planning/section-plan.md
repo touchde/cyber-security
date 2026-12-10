@@ -1,6 +1,6 @@
 # Container and Kubernetes Security — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 62 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -26,31 +26,38 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                                        | Outline chapters  | Topics |
 | --- | ------------------------------------------------------------- | ----------------- | ------ |
-| 1   | Isolation, Docker, Images, and Scanning                       | 1, 2, 3, 4        | 16     |
-| 2   | Escapes, Kubernetes, Threats, and RBAC                        | 5, 6, 7, 8        | 16     |
-| 3   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 20     |
+| 1   | Isolation and Docker                                          | 1, 2              | 11     |
+| 2   | Images, Scanning, and Escapes                                 | 3, 4, 5           | 14     |
+| 3   | Kubernetes, Threats, and RBAC                                 | 6, 7, 8           | 15     |
+| 4   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 22     |
 
-### Lesson 1 — Isolation, Docker, Images, and Scanning (chapters 1, 2, 3, 4)
+### Lesson 1 — Isolation and Docker (chapters 1, 2)
 
-Book sections: 1 Namespaces; 2 cgroups; 3 Capabilities and seccomp; 4 Containers against VMs; 5 The Docker daemon and its socket; 6 Rootless Docker; 7 Running as non-root; 8 Docker Bench for Security; 9 Minimal and distroless bases; 10 Multi-stage builds; 11 No secrets in layers; 12 Signing images; 13 How scanners find vulnerabilities; 14 Trivy and Grype; 15 SBOMs for images; 16 Scanning in CI and registries.
+Book sections: 1 Namespaces; 2 cgroups; 3 Capabilities; 4 seccomp; 5 AppArmor and SELinux for containers; 6 Containers against VMs; 7 The Docker daemon and its socket; 8 Rootless Docker; 9 Running as a non-root user; 10 Read-only file systems and resource limits; 11 Docker Bench for Security.
 
-Steps: namespaces and cgroups seen with `lsns`; capabilities and seccomp; the Docker socket risk; rootless Docker; Docker Bench; a multi-stage distroless image signed with cosign; Trivy and Grype scans and an SBOM.
+Steps: namespaces with `lsns`; cgroups; capabilities dropped; a seccomp profile; AppArmor for a container; containers against VMs; the Docker socket risk; rootless Docker; non-root users; read-only file systems and limits; Docker Bench.
 
-### Lesson 2 — Escapes, Kubernetes, Threats, and RBAC (chapters 5, 6, 7, 8)
+### Lesson 2 — Images, Scanning, and Escapes (chapters 3, 4, 5)
 
-Book sections: 1 Why escapes happen: privileged containers, mounts, kernel bugs; 2 Escape cases from public advisories; 3 Preventing escapes; 4 Detecting escape attempts; 5 Control plane and nodes; 6 The API server and etcd; 7 Pods, deployments, and services; 8 The Kubernetes threat model; 9 How clusters are breached in public reports; 10 Exposed dashboards and APIs; 11 Over-privileged service accounts; 12 Detecting and blocking each path; 13 Roles and bindings; 14 Least privilege; 15 Service account tokens; 16 Auditing RBAC.
+Book sections: 1 Minimal and distroless bases; 2 Multi-stage builds; 3 No secrets in layers; 4 Pinning base images by digest; 5 Signing images; 6 How scanners find vulnerabilities; 7 Trivy; 8 Grype; 9 SBOMs for images; 10 Scanning in CI and registries; 11 Why escapes happen: privileged containers, mounts, kernel bugs; 12 Escape cases from public advisories; 13 Preventing escapes; 14 Detecting escape attempts.
 
-Steps: escape causes explained with the settings that prevent them; a kind cluster's architecture; cluster breach patterns from public reports; RBAC roles written and audited.
+Steps: a distroless multi-stage image pinned by digest and signed with cosign; Trivy and Grype scans; an SBOM; scanning in CI; escape causes explained with the settings that prevent them and how attempts are detected.
 
-### Lesson 3 — Network Policies, Pod Security, Secrets, Falco, and a Project (chapters 9, 10, 11, 12, 13)
+### Lesson 3 — Kubernetes, Threats, and RBAC (chapters 6, 7, 8)
 
-Book sections: 1 Default allow and default deny; 2 Writing policies; 3 Cilium and Calico; 4 Testing policies; 5 Pod Security Standards; 6 Pod Security Admission; 7 Kyverno and policy engines; 8 Security contexts; 9 Kubernetes secrets and their limits; 10 Encryption at rest; 11 External secrets and Vault; 12 Sealed secrets; 13 Runtime detection; 14 Falco rules; 15 Responding to alerts; 16 Kubernetes audit logs; 17 Assessment with Kubescape; 18 Fixes; 19 Monitoring; 20 Report.
+Book sections: 1 Control plane and nodes; 2 The API server; 3 etcd; 4 The kubelet; 5 Pods, deployments, and services; 6 The Kubernetes threat model; 7 How clusters are breached in public reports; 8 Exposed dashboards and APIs; 9 Over-privileged service accounts; 10 Detecting and blocking each path; 11 Roles and ClusterRoles; 12 Bindings; 13 Least privilege; 14 Service account tokens; 15 Auditing RBAC.
 
-Steps: Cilium default-deny policies tested; Pod Security Admission and Kyverno; secrets encrypted at rest and from Vault; Falco rules firing on a shell in a container; audit logs; the project: Kubescape assessment, fixes, monitoring, and report.
+Steps: a kind cluster's control plane, API server, etcd, and kubelet; workloads; the threat model; breach patterns from public reports with detections; roles, ClusterRoles, and bindings written; service account tokens; RBAC audited.
+
+### Lesson 4 — Network Policies, Pod Security, Secrets, Falco, and a Project (chapters 9, 10, 11, 12, 13)
+
+Book sections: 1 Default allow and default deny; 2 Writing policies; 3 Cilium; 4 Calico; 5 Testing policies; 6 Pod Security Standards; 7 Pod Security Admission; 8 Security contexts; 9 Kyverno; 10 OPA Gatekeeper in short; 11 Kubernetes secrets and their limits; 12 Encryption at rest; 13 External Secrets and Vault; 14 Sealed Secrets; 15 Runtime detection; 16 Falco rules; 17 Kubernetes audit logs; 18 Responding to alerts; 19 Assessment with Kubescape and kube-bench; 20 Fixes; 21 Monitoring; 22 Report.
+
+Steps: Cilium default-deny policies tested; Calico named; Pod Security Admission, security contexts, and Kyverno; Gatekeeper in short; secrets encrypted at rest and from Vault; Sealed Secrets; Falco rules firing on a shell in a container; audit logs; the project: Kubescape and kube-bench assessment, fixes, monitoring, and report.
 
 ## Promises Between Lessons
 
 | Made in | Promise            | Kept in                                       |
 | ------- | ------------------ | --------------------------------------------- |
-| 34      | Managed Kubernetes | 2                                             |
-| 3       | Runtime detections | Detection Engineering and Threat Hunting (26) |
+| 34      | Managed Kubernetes | 3                                             |
+| 4       | Runtime detections | Detection Engineering and Threat Hunting (26) |

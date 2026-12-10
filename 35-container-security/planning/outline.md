@@ -8,29 +8,34 @@ Securing Docker images and Kubernetes clusters: how containers isolate, Docker s
 
 1. Namespaces
 2. cgroups
-3. Capabilities and seccomp
-4. Containers against VMs
+3. Capabilities
+4. seccomp
+5. AppArmor and SELinux for containers
+6. Containers against VMs
 
 ## Chapter 2: Docker Security Basics
 
 1. The Docker daemon and its socket
 2. Rootless Docker
-3. Running as non-root
-4. Docker Bench for Security
+3. Running as a non-root user
+4. Read-only file systems and resource limits
+5. Docker Bench for Security
 
 ## Chapter 3: Building Secure Images
 
 1. Minimal and distroless bases
 2. Multi-stage builds
 3. No secrets in layers
-4. Signing images
+4. Pinning base images by digest
+5. Signing images
 
 ## Chapter 4: Image Scanning
 
 1. How scanners find vulnerabilities
-2. Trivy and Grype
-3. SBOMs for images
-4. Scanning in CI and registries
+2. Trivy
+3. Grype
+4. SBOMs for images
+5. Scanning in CI and registries
 
 ## Chapter 5: Container Escapes
 
@@ -42,9 +47,11 @@ Securing Docker images and Kubernetes clusters: how containers isolate, Docker s
 ## Chapter 6: Kubernetes Architecture
 
 1. Control plane and nodes
-2. The API server and etcd
-3. Pods, deployments, and services
-4. The Kubernetes threat model
+2. The API server
+3. etcd
+4. The kubelet
+5. Pods, deployments, and services
+6. The Kubernetes threat model
 
 ## Chapter 7: Attacking Kubernetes
 
@@ -55,42 +62,45 @@ Securing Docker images and Kubernetes clusters: how containers isolate, Docker s
 
 ## Chapter 8: RBAC and Service Accounts
 
-1. Roles and bindings
-2. Least privilege
-3. Service account tokens
-4. Auditing RBAC
+1. Roles and ClusterRoles
+2. Bindings
+3. Least privilege
+4. Service account tokens
+5. Auditing RBAC
 
 ## Chapter 9: Network Policies
 
 1. Default allow and default deny
 2. Writing policies
-3. Cilium and Calico
-4. Testing policies
+3. Cilium
+4. Calico
+5. Testing policies
 
 ## Chapter 10: Pod Security
 
 1. Pod Security Standards
 2. Pod Security Admission
-3. Kyverno and policy engines
-4. Security contexts
+3. Security contexts
+4. Kyverno
+5. OPA Gatekeeper in short
 
 ## Chapter 11: Secrets in Kubernetes
 
 1. Kubernetes secrets and their limits
 2. Encryption at rest
-3. External secrets and Vault
-4. Sealed secrets
+3. External Secrets and Vault
+4. Sealed Secrets
 
 ## Chapter 12: Runtime Security With Falco
 
 1. Runtime detection
 2. Falco rules
-3. Responding to alerts
-4. Kubernetes audit logs
+3. Kubernetes audit logs
+4. Responding to alerts
 
 ## Chapter 13: Practical Project: Harden a Cluster
 
-1. Assessment with Kubescape
+1. Assessment with Kubescape and kube-bench
 2. Fixes
 3. Monitoring
 4. Report

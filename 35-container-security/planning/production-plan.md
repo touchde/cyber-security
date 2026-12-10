@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                          |
 | --------- | ------- | ---------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 35 (manifests) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                     |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                     |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                    |
 | 3         | —       | The author's review                                                                            |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 13 lessons became 13 chapters with 52 topics (2026-12-10, for the author's review) |
-| Lessons  | 3 lessons (16, 16, 20 topics); book only                                                       |
-| Tools    | Trivy, cosign, Kubescape, Kyverno, Cilium, Falco                                               |
-| Look     | New: theme `container-security`, Red Hat Text and Monaspace Xenon, a krama cover               |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 13 chapters with 62 topics (2026-12-10, for the author's review) |
+| Lessons  | 4 lessons (11, 14, 15, 22 topics); book only                                                  |
+| Tools    | Trivy, cosign, Kubescape, Kyverno, Cilium, Falco                                              |
+| Look     | New: theme `container-security`, Red Hat Text and Monaspace Xenon, a krama cover              |
 
 ## Risks
 
