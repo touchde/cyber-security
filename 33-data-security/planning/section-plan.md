@@ -1,6 +1,6 @@
 # Data Security and Backups — Lesson Plan
 
-How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 56 topics, merged into 4 lessons.
+How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 56 topics, merged into 3 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -24,12 +24,11 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                               | Outline chapters | Topics |
-| --- | ------------------------------------ | ---------------- | ------ |
-| 1   | Data, Classification, and Encryption | 1, 2, 3          | 15     |
-| 2   | Keys, DLP, and Tokenisation          | 4, 5, 6          | 16     |
-| 3   | Databases, Backups, and Recovery     | 7, 8, 9          | 15     |
-| 4   | Deletion and a Project               | 10, 11           | 10     |
+| #   | Lesson                                                | Outline chapters | Topics |
+| --- | ----------------------------------------------------- | ---------------- | ------ |
+| 1   | Data, Classification, and Encryption                  | 1, 2, 3          | 15     |
+| 2   | Keys, DLP, and Tokenisation                           | 4, 5, 6          | 16     |
+| 3   | Databases, Backups, Recovery, Deletion, and a Project | 7, 8, 9, 10, 11  | 25     |
 
 ### Lesson 1 — Data, Classification, and Encryption (chapters 1, 2, 3)
 
@@ -43,17 +42,11 @@ Book sections: 1 The key lifecycle; 2 KMS services; 3 HSMs and SoftHSM; 4 Envelo
 
 Steps: the key lifecycle; Vault transit and envelope encryption; SoftHSM; rotation; separation of duties; DLP channels; a Python DLP scanner finding card and ID patterns; alert handling and privacy; tokenisation, format-preserving encryption, masking, and pseudonymised test data.
 
-### Lesson 3 — Databases, Backups, and Recovery (chapters 7, 8, 9)
+### Lesson 3 — Databases, Backups, Recovery, Deletion, and a Project (chapters 7, 8, 9, 10, 11)
 
-Book sections: 1 Accounts and roles; 2 Row-level security; 3 Auditing queries; 4 Network access to databases; 5 Backups and replicas; 6 The 3-2-1-1-0 rule; 7 Immutable backups and object lock; 8 Offline and air-gapped copies; 9 restic in practice; 10 Protecting backup credentials; 11 Backing up SaaS data; 12 RPO and RTO; 13 Restore tests; 14 Disaster recovery exercises; 15 Documenting recovery.
+Book sections: 1 Accounts and roles; 2 Row-level security; 3 Auditing queries; 4 Network access to databases; 5 Backups and replicas; 6 The 3-2-1-1-0 rule; 7 Immutable backups and object lock; 8 Offline and air-gapped copies; 9 restic in practice; 10 Protecting backup credentials; 11 Backing up SaaS data; 12 RPO and RTO; 13 Restore tests; 14 Disaster recovery exercises; 15 Documenting recovery; 16 Why deletion is hard; 17 SSDs and crypto-erase; 18 NIST SP 800-88; 19 Retention schedules; 20 Proving deletion; 21 Classify; 22 Protect; 23 Back up; 24 Recover; 25 Report.
 
-Steps: roles, row-level security, and query auditing in PostgreSQL; network access; replicas; restic to MinIO with object lock; offline copies; backup credentials protected; SaaS backups; RPO and RTO; a restore test; a DR exercise documented.
-
-### Lesson 4 — Deletion and a Project (chapters 10, 11)
-
-Book sections: 1 Why deletion is hard; 2 SSDs and crypto-erase; 3 NIST SP 800-88; 4 Retention schedules; 5 Proving deletion; 6 Classify; 7 Protect; 8 Back up; 9 Recover; 10 Report.
-
-Steps: crypto-erase and NIST SP 800-88; retention schedules; proving deletion; the project: the dataset classified, protected, backed up, recovered, and reported.
+Steps: roles, row-level security, and query auditing in PostgreSQL; network access; replicas; restic to MinIO with object lock; offline copies; backup credentials protected; SaaS backups; RPO and RTO; a restore test; a DR exercise documented. Then: crypto-erase and NIST SP 800-88; retention schedules; proving deletion; the project: the dataset classified, protected, backed up, recovered, and reported.
 
 ## Promises Between Lessons
 

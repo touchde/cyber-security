@@ -23,7 +23,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                               |
 | --------- | ------- | --------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 33 (Python and SQL) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                          |
+| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                          |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                         |
 | 3         | —       | The author's review                                                                                 |
 
@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                        |
 | -------- | --------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 11 chapters with 56 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (15, 16, 15, 10 topics); book only                                                  |
+| Lessons  | 3 lessons (15, 16, 25 topics); book only                                                      |
 | Tools    | PostgreSQL 18, Vault, SoftHSM, restic, MinIO                                                  |
 | Look     | New: theme `data-security`, Onest and Sometype Mono, a Baphuon cover                          |
 
