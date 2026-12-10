@@ -6,7 +6,7 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for
 
 | ID  | Status | Task                                                                                                                                                                     |
 | --- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 0.1 | ✅     | Outline (12 chapters, 48 topics), 3 lessons; planning files (2026-12-10)                                                                                                 |
+| 0.1 | ✅     | Outline (12 chapters, 74 topics), 5 lessons; planning files (2026-12-10)                                                                                                 |
 | 0.2 | ⬜     | **The author's review of the outline and plans. Stop**                                                                                                                   |
 | 0.3 | ✅     | The domain `ad.acme.example`, `dc-1`, `win-1`, and ports 59050–59059 in `EXAMPLE-DATA.md`; the Windows Server question for the author                                    |
 | 0.4 | ⬜     | The look: theme `windows-active-directory` in `tools/course_themes.py`, Open Sans and Cascadia Code, the Windows logo (if Microsoft's rules allow) and credit, the cover |
@@ -14,15 +14,17 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for
 
 ## Milestone 1 — English
 
-| ID  | Status | Task                                                                   | Done when               |
-| --- | ------ | ---------------------------------------------------------------------- | ----------------------- |
-| 1.1 | ⬜     | Lesson 1: Windows, PowerShell, Users, and Permissions (1, 2, 3, 4)     | 0 errors, overlap clean |
-| 1.2 | ⬜     | Lesson 2: Processes, Event Logs, and Active Directory (5, 6, 7, 8)     | same                    |
-| 1.3 | ⬜     | Lesson 3: Kerberos, a Domain, Hardening, and a Project (9, 10, 11, 12) | same                    |
-| 1.4 | ⬜     | The full English book, with `book/` front matter                       | built                   |
-| 1.5 | ⬜     | **The author's review. Stop**                                          | changes made            |
+| ID  | Status | Task                                                      | Done when               |
+| --- | ------ | --------------------------------------------------------- | ----------------------- |
+| 1.1 | ⬜     | Lesson 1: Windows, PowerShell, and Users (1, 2, 3)        | 0 errors, overlap clean |
+| 1.2 | ⬜     | Lesson 2: Permissions, Processes, and the Registry (4, 5) | same                    |
+| 1.3 | ⬜     | Lesson 3: Event Logs and Active Directory (6, 7)          | same                    |
+| 1.4 | ⬜     | Lesson 4: Group Policy, Kerberos, and a Domain (8, 9, 10) | same                    |
+| 1.5 | ⬜     | Lesson 5: Hardening and a Project (11, 12)                | same                    |
+| 1.6 | ⬜     | The full English book, with `book/` front matter          | built                   |
+| 1.7 | ⬜     | **The author's review. Stop**                             | changes made            |
 
 ## Notes
 
-- The author decides whether a Windows Server domain controller (x86 or cloud) replaces Samba for some topics.
-- Windows evaluation VMs expire; note the date and how to rebuild.
+- Lessons hold 13–19 topics.
+- The author decides whether a Windows Server domain controller replaces Samba for some topics.

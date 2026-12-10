@@ -25,7 +25,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                   |
 | --------- | ------- | ------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 05 (PowerShell scripts) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                              |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                              |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                             |
 | 3         | —       | The author's review                                                                                     |
 
@@ -33,8 +33,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                                                           |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 12 lessons became 12 chapters with 48 topics (2026-12-10, for the author's review)                                   |
-| Lessons  | 3 lessons (16, 16, 16 topics); book only                                                                                         |
+| Outline  | The draft's 0 lessons became 12 chapters with 74 topics (2026-12-10, for the author's review)                                    |
+| Lessons  | 5 lessons (18, 14, 14, 17, 11 topics); book only                                                                                 |
 | Lab      | Windows 11 ARM, Samba AD on Ubuntu; Windows Server is the author's decision                                                      |
 | Look     | New: theme `windows-active-directory`, Open Sans and Cascadia Code, the Windows logo, a Royal Palace cover (see the book design) |
 

@@ -1,6 +1,6 @@
 # Windows and Active Directory Fundamentals — Lesson Plan
 
-How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons.
+How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 12 chapters with 74 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -27,35 +27,49 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics |
-| --- | -------------------------------------------- | ---------------- | ------ |
-| 1   | Windows, PowerShell, Users, and Permissions  | 1, 2, 3, 4       | 16     |
-| 2   | Processes, Event Logs, and Active Directory  | 5, 6, 7, 8       | 16     |
-| 3   | Kerberos, a Domain, Hardening, and a Project | 9, 10, 11, 12    | 16     |
+| #   | Lesson                                   | Outline chapters | Topics |
+| --- | ---------------------------------------- | ---------------- | ------ |
+| 1   | Windows, PowerShell, and Users           | 1, 2, 3          | 18     |
+| 2   | Permissions, Processes, and the Registry | 4, 5             | 14     |
+| 3   | Event Logs and Active Directory          | 6, 7             | 14     |
+| 4   | Group Policy, Kerberos, and a Domain     | 8, 9, 10         | 17     |
+| 5   | Hardening and a Project                  | 11, 12           | 11     |
 
-### Lesson 1 — Windows, PowerShell, Users, and Permissions (chapters 1, 2, 3, 4)
+### Lesson 1 — Windows, PowerShell, and Users (chapters 1, 2, 3)
 
-Book sections: 1 Why Windows matters in security; 2 Editions, versions, and support; 3 The parts of Windows: kernel, services, sessions; 4 Where attackers and defenders look; 5 Cmdlets, verbs, and help; 6 Objects and the pipeline; 7 Providers: files, registry, certificates; 8 PowerShell 7 and Windows PowerShell; 9 Local users and groups; 10 Security identifiers (SIDs); 11 Access tokens and privileges; 12 User Account Control; 13 Files, folders, and ACLs; 14 Inheritance; 15 Share and NTFS permissions together; 16 Auditing access.
+Book sections: 1 Why Windows matters in security; 2 Editions, versions, and support dates; 3 Kernel mode and user mode; 4 Sessions, desktops, and logons; 5 Where attackers and defenders look; 6 Cmdlets, verbs, and nouns; 7 Get-Help and Get-Command; 8 Objects and Get-Member; 9 The pipeline: Where-Object, Select-Object, Sort-Object; 10 Providers: files, registry, certificates; 11 PowerShell 7 and Windows PowerShell 5.1; 12 Local users and groups; 13 Built-in accounts and groups; 14 Security identifiers (SIDs); 15 Access tokens; 16 Privileges such as SeDebugPrivilege; 17 User Account Control and its levels; 18 Microsoft accounts and local accounts.
 
-Steps (in the Windows 11 VM unless noted): Windows versions and support dates; `Get-Command`, `Get-Help`, and objects piped to `Select-Object` and `Where-Object` (also on the Mac with `pwsh`); the registry and certificate drives; local users and groups with `Get-LocalUser`; SIDs with `whoami /user` and well-known SIDs; `whoami /priv` before and after elevation; UAC prompts and levels; `icacls` reading and changing an ACL on `C:\Data`, inheritance broken and restored; share against NTFS permissions; an audit rule and its event 4663.
+Steps (in the Windows 11 VM `win-1` unless noted): versions and support dates; kernel and user mode drawn; sessions with `query user`; `Get-Command`, `Get-Help`, `Get-Member`, and the pipeline (also on the Mac with `pwsh`); the registry and certificate drives; local users and groups with `Get-LocalUser`; built-in accounts; SIDs with `whoami /user`; `whoami /priv` before and after elevation; UAC levels.
 
-### Lesson 2 — Processes, Event Logs, and Active Directory (chapters 5, 6, 7, 8)
+### Lesson 2 — Permissions, Processes, and the Registry (chapters 4, 5)
 
-Book sections: 1 Processes and integrity levels; 2 Services and their accounts; 3 The registry's structure; 4 Autoruns: where programs start themselves; 5 Event logs and channels; 6 Important event IDs; 7 Sysmon; 8 Collecting and forwarding events; 9 Directories and domains; 10 Domain controllers; 11 Objects: users, computers, groups; 12 LDAP and DNS in a domain; 13 Organizational units; 14 Group Policy objects; 15 How policy applies; 16 Trusts and forests.
+Book sections: 1 Security descriptors and ACLs; 2 Basic and advanced permissions; 3 Inheritance; 4 Ownership; 5 Share and NTFS permissions together; 6 Reading and changing ACLs with icacls; 7 Auditing access; 8 Processes, threads, and handles; 9 Integrity levels; 10 Services and service accounts; 11 Scheduled tasks; 12 The registry's hives and keys; 13 Autoruns: where programs start themselves; 14 Sysinternals for defenders.
 
-Steps: Process Explorer showing integrity levels and parents; `Get-Service` and service accounts; the registry hives and a Run key; Autoruns finding a planted test entry; Event Viewer and `Get-WinEvent` for 4624, 4625, 4688, 4720, 7045; Sysmon installed with a configuration and its process-creation events; Windows Event Forwarding in short; on `dc-1` (Ubuntu), Samba provisioned as a domain controller; users, computers, and groups as LDAP objects with `ldapsearch`; DNS SRV records for the domain; OUs and a GPO setting a password policy and a desktop banner, applied with `gpupdate` and checked with `gpresult`; trusts and forests explained.
+Steps: a folder's security descriptor read; basic and advanced permissions; inheritance broken and restored; ownership taken; share against NTFS permissions; `icacls` changes; an audit rule and its event 4663; Process Explorer showing integrity levels and handles; services and their accounts; a scheduled task; registry hives; a planted test entry found with Autoruns.
 
-### Lesson 3 — Kerberos, a Domain, Hardening, and a Project (chapters 9, 10, 11, 12)
+### Lesson 3 — Event Logs and Active Directory (chapters 6, 7)
 
-Book sections: 1 NTLM step by step; 2 Kerberos tickets; 3 Service principal names; 4 Why these protocols are attacked; 5 Planning the domain; 6 Promoting a domain controller; 7 Joining a client; 8 Users, groups, and a first policy; 9 Security baselines; 10 Microsoft Defender and attack surface reduction; 11 LAPS and local admin passwords; 12 Tiered administration in short; 13 The brief and its checks; 14 Building and hardening; 15 Auditing with logs and tools; 16 Writing up what was done.
+Book sections: 1 Logs and channels; 2 Audit policy; 3 Logon events: 4624, 4625, 4634; 4 Process and account events: 4688, 4720, 4732; 5 Service and task events: 7045, 4698; 6 Sysmon and its events; 7 Forwarding events; 8 Directories and domains; 9 Domain controllers; 10 Objects: users, computers, groups; 11 Attributes and the schema; 12 LDAP; 13 DNS in a domain; 14 Sites and replication in short.
 
-Steps: NTLM challenge and response in a capture; Kerberos AS, TGS, and service tickets with `klist`; SPNs on a service account and why weak passwords on them are dangerous; the domain planned, `dc-1` promoted, the Windows VM joined, users and groups created, and a first policy; the Microsoft security baseline compared with the VM's settings; Defender and attack surface reduction rules; Windows LAPS rotating the local admin password; tiered admin drawn; the project: a written brief and checks, the domain hardened, audited with logs and `gpresult`, and a short write-up.
+Steps: audit policy set; logon, process, account, service, and task events found with `Get-WinEvent`; Sysmon installed with a configuration; event forwarding in short; on `dc-1` (Ubuntu), Samba provisioned; objects and attributes read with `ldapsearch`; DNS SRV records; sites in short.
+
+### Lesson 4 — Group Policy, Kerberos, and a Domain (chapters 8, 9, 10)
+
+Book sections: 1 Organizational units; 2 Group types and scopes; 3 Group Policy objects; 4 How policy applies: LSDOU and precedence; 5 gpupdate and gpresult; 6 Trusts and forests; 7 NTLM challenge and response; 8 Kerberos: KDC, TGT, and service tickets; 9 Service principal names; 10 Ticket lifetimes and klist; 11 Why these protocols are attacked; 12 Planning names and addresses; 13 Samba as a domain controller; 14 Promoting the controller; 15 Joining a Windows client; 16 Users, groups, and OUs; 17 A first Group Policy.
+
+Steps: OUs created; group scopes; a GPO setting a password policy and banner, applied with `gpupdate`, checked with `gpresult`; trusts explained; NTLM in a capture; Kerberos tickets with `klist`; SPNs; the domain planned, `dc-1` promoted, `win-1` joined, users, groups, OUs, and a first policy.
+
+### Lesson 5 — Hardening and a Project (chapters 11, 12)
+
+Book sections: 1 Security baselines; 2 Microsoft Defender settings; 3 Attack surface reduction rules; 4 Windows LAPS; 5 Credential protection: LSA protection and Credential Guard; 6 Tiered administration in short; 7 The brief and its checks; 8 Building the domain; 9 Hardening it; 10 Auditing with logs and gpresult; 11 Writing up what was done.
+
+Steps: the Microsoft baseline compared with the VM; Defender settings; ASR rules in audit then block mode; Windows LAPS rotating a password; LSA protection; tiered admin drawn; the project: brief, build, harden, audit, write-up.
 
 ## Promises Between Lessons
 
 | Made in | Promise                 | Kept in                                       |
 | ------- | ----------------------- | --------------------------------------------- |
-| 04      | Kerberos and LDAP ports | 2–3                                           |
-| 2       | Event IDs that matter   | Detection Engineering and Threat Hunting (26) |
-| 3       | Why AD is attacked      | Active Directory Attack and Defense (14)      |
-| 3       | Baselines in short      | Endpoint and System Hardening (23)            |
+| 04      | Kerberos and LDAP ports | 3–4                                           |
+| 3       | Event IDs that matter   | Detection Engineering and Threat Hunting (26) |
+| 4       | Why AD is attacked      | Active Directory Attack and Defense (14)      |
+| 5       | Baselines in short      | Endpoint and System Hardening (23)            |
