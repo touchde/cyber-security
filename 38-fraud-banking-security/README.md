@@ -23,5 +23,5 @@ How online payment and banking fraud works and how banks and apps stop it: digit
 | --- | --------------------------------------------------- | ---------------- | ------ | ------- |
 | 1   | Payments, the Fraud Landscape, and Account Takeover | 1, 2, 3          | 16     | Planned |
 | 2   | Scams, Cards, and QR Payments                       | 4, 5, 6          | 15     | Planned |
-| 3   | Mules and Detection Systems                         | 7, 8             | 10     | Planned |
-| 4   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 18     | Planned |
+| 3   | Mules, Detection Systems, and Rules                 | 7, 8, 9          | 15     | Planned |
+| 4   | KYC and AML, Protecting Users, and a Project        | 10, 11, 12       | 13     | Planned |

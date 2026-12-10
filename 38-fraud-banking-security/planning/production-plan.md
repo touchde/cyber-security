@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                            |
 | -------- | ------------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 12 chapters with 59 topics (2026-12-10, for the author's review)     |
-| Lessons  | 4 lessons (16, 15, 10, 18 topics); book only                                                      |
+| Lessons  | 4 lessons (16, 15, 15, 13 topics); book only                                                      |
 | Tools    | Python, DuckDB, scikit-learn                                                                      |
 | Look     | New: theme `fraud-banking-security`, Merriweather Sans and M PLUS 1 Code, an Orussey Market cover |
 

@@ -29,8 +29,8 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 | --- | --------------------------------------------------- | ---------------- | ------ |
 | 1   | Payments, the Fraud Landscape, and Account Takeover | 1, 2, 3          | 16     |
 | 2   | Scams, Cards, and QR Payments                       | 4, 5, 6          | 15     |
-| 3   | Mules and Detection Systems                         | 7, 8             | 10     |
-| 4   | Rules, KYC and AML, Protecting Users, and a Project | 9, 10, 11, 12    | 18     |
+| 3   | Mules, Detection Systems, and Rules                 | 7, 8, 9          | 15     |
+| 4   | KYC and AML, Protecting Users, and a Project        | 10, 11, 12       | 13     |
 
 ### Lesson 1 — Payments, the Fraud Landscape, and Account Takeover (chapters 1, 2, 3)
 
@@ -44,17 +44,17 @@ Book sections: 1 Impersonation of banks and officials; 2 Investment scams; 3 Rom
 
 Steps: scam types from public reports; scam centres; APP fraud; a warning design; card fraud, skimming, EMV, tokenised cards, and 3-D Secure; PCI DSS 4.0 summary; swapped QR codes; mobile banking malware reports; app protections; merchant checks.
 
-### Lesson 3 — Mules and Detection Systems (chapters 7, 8)
+### Lesson 3 — Mules, Detection Systems, and Rules (chapters 7, 8, 9)
 
-Book sections: 1 Mule recruitment; 2 The stages of laundering; 3 Detecting mule accounts; 4 Working with law enforcement; 5 Rules, scores, and models; 6 Device and behavioural features; 7 Velocity features; 8 Machine learning in fraud; 9 False positives and customer friction; 10 Feedback loops.
+Book sections: 1 Mule recruitment; 2 The stages of laundering; 3 Detecting mule accounts; 4 Working with law enforcement; 5 Rules, scores, and models; 6 Device and behavioural features; 7 Velocity features; 8 Machine learning in fraud; 9 False positives and customer friction; 10 Feedback loops; 11 Writing rules; 12 Thresholds and velocity checks; 13 Testing rules on data; 14 Precision and recall; 15 Case handling.
 
-Steps: mule recruitment and laundering stages; mule patterns in synthetic data; law enforcement; device, behavioural, and velocity features; a scikit-learn model compared with rules; friction and feedback.
+Steps: mule recruitment and laundering stages; mule patterns in synthetic data; law enforcement; device, behavioural, and velocity features; a scikit-learn model compared with rules; friction and feedback. Velocity and threshold rules in DuckDB tested for precision and recall; case handling.
 
-### Lesson 4 — Rules, KYC and AML, Protecting Users, and a Project (chapters 9, 10, 11, 12)
+### Lesson 4 — KYC and AML, Protecting Users, and a Project (chapters 10, 11, 12)
 
-Book sections: 1 Writing rules; 2 Thresholds and velocity checks; 3 Testing rules on data; 4 Precision and recall; 5 Case handling; 6 KYC and eKYC; 7 Sanctions and PEP screening; 8 Suspicious transaction reports; 9 Cambodia's AML rules in short; 10 FATF and the grey list; 11 In-app warnings and delays; 12 Confirmation of payee; 13 User education; 14 Reimbursement and recovery; 15 The data; 16 Rules; 17 Testing; 18 Report.
+Book sections: 1 KYC and eKYC; 2 Sanctions and PEP screening; 3 Suspicious transaction reports; 4 Cambodia's AML rules in short; 5 FATF and the grey list; 6 In-app warnings and delays; 7 Confirmation of payee; 8 User education; 9 Reimbursement and recovery; 10 The data; 11 Rules; 12 Testing; 13 Report.
 
-Steps: velocity and threshold rules in DuckDB tested for precision and recall; case handling; KYC, sanctions screening, STRs, Cambodia's AML rules, and FATF; confirmation of payee, delays, education, and reimbursement; the project: a ruleset built and tested on synthetic data with a report.
+Steps: KYC, sanctions screening, STRs, Cambodia's AML rules, and FATF; confirmation of payee, delays, education, and reimbursement; the project: a ruleset built and tested on synthetic data with a report.
 
 ## Promises Between Lessons
 
