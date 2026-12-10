@@ -51,28 +51,29 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 14 Active Directory    | 59140–59149 dashboards and telemetry           | `cs-ad-*`; isolated domain VMs (x86 Server prerequisite)    |
 | 15 Wireless            | 59150–59159 local broker and captures          | `cs-wifi-*`; owned AP and author-supplied radio hardware    |
 | 16 Social Engineering  | 59160–59169 Mailpit and synthetic pages        | `cs-social-*`; closed simulation only                       |
-| 17 Reverse Engineering | 59170–59179 local analysis artifacts           | `cs-re-*`; synthetic binaries, offline                      |
-| 18 Binary Exploitation | 59180–59189 local challenge services           | `cs-pwn-*`; offline purpose-built challenges                |
-| 19 Advanced Research   | 59190–59199 local fuzzing/report tools         | `cs-vuln-*`; emulator and training targets                  |
-| 20 IoT and Hardware    | 59200–59209 local MQTT/CoAP services           | `cs-iot-*`; owned devices only                              |
-| 21 Red Team            | 59210–59219 dashboards and simulators          | `cs-red-*`; isolated emulation only                         |
-| 22 Network Defense     | 59220–59224 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
-| 23 Hardening           | 59230–59232 Wazuh and reports                  | fleet VMs; `cs-hard-*`                                      |
-| 24 Vulnerability Mgmt  | 59240–59243 OpenVAS, DefectDojo                | `cs-vm-*`                                                   |
-| 25 SOC                 | 59250–59256 SIEM, cases, SOAR                  | `cs-soc-*`                                                  |
-| 26 Detection           | 59260–59263 Velociraptor, RITA                 | `cs-det-*`                                                  |
-| 27 Incident Response   | 59270–59272 Velociraptor, cases                | `cs-ir-*`                                                   |
-| 28 Forensics           | 59280 Timesketch                               | `cs-for-*`                                                  |
-| 29 Malware Analysis    | none (isolated VM)                             | analysis VM without network                                 |
-| 30 Threat Intelligence | 59300 MISP                                     | `cs-cti-misp`                                               |
-| 31 Dark Web            | none (onion service only)                      | `cs-dark-onion`                                             |
-| 32 Secure Development  | 59320–59323 the notes app                      | `cs-dev-*`                                                  |
-| 33 Data Security       | 59330–59333 PostgreSQL, MinIO, Vault           | `cs-data-*`                                                 |
-| 34 Cloud Security      | 59340 LocalStack                               | `cs-cloud-localstack`                                       |
-| 35 Containers          | 59350–59353 cluster services                   | `cs-k8s-*`                                                  |
-| 36 IAM                 | 59360–59362 Keycloak and apps                  | `cs-iam-*`                                                  |
-| 37 OT and ICS          | 59370–59374 simulated plant                    | `cs-ot-*`                                                   |
-| 39 Blockchain          | 59390 anvil                                    | local chain                                                 |
-| 40 AI Security         | 59400–59402 the assistant                      | `cs-ai-*`                                                   |
-| 41 GRC                 | 59410 GRC tool                                 | `cs-grc-*`                                                  |
-| 43 Capstone            | 59430–59439 course challenges                  | `cs-ctf-*`                                                  |
+| 17 Messaging Security   | 59170–59179 local mock and bot services    | `cs-msg-*`; owned Telegram test bot/group only              |
+| 18 Reverse Engineering | 59180–59189 local analysis artifacts           | `cs-re-*`; synthetic binaries, offline                      |
+| 19 Binary Exploitation | 59190–59199 local challenge services           | `cs-pwn-*`; offline purpose-built challenges                |
+| 20 Advanced Research   | 59200–59209 local fuzzing/report tools         | `cs-vuln-*`; emulator and training targets                  |
+| 21 IoT and Hardware    | 59210–59219 local MQTT/CoAP services           | `cs-iot-*`; owned devices only                              |
+| 22 Red Team            | 59220–59229 dashboards and simulators          | `cs-red-*`; isolated emulation only                         |
+| 23 Network Defense     | 59230–59234 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
+| 24 Hardening           | 59240–59242 Wazuh and reports                  | fleet VMs; `cs-hard-*`                                      |
+| 25 Vulnerability Mgmt  | 59250–59253 OpenVAS, DefectDojo                | `cs-vm-*`                                                   |
+| 26 SOC                 | 59260–59266 SIEM, cases, SOAR                  | `cs-soc-*`                                                  |
+| 27 Detection           | 59270–59273 Velociraptor, RITA                 | `cs-det-*`                                                  |
+| 28 Incident Response   | 59280–59282 Velociraptor, cases                | `cs-ir-*`                                                   |
+| 29 Forensics           | 59290 Timesketch                               | `cs-for-*`                                                  |
+| 30 Malware Analysis    | none (isolated VM)                             | analysis VM without network                                 |
+| 31 Threat Intelligence | 59310 MISP                                     | `cs-cti-misp`                                               |
+| 32 Dark Web            | none (onion service only)                      | `cs-dark-onion`                                             |
+| 33 Secure Development  | 59330–59333 the notes app                      | `cs-dev-*`                                                  |
+| 34 Data Security       | 59340–59343 PostgreSQL, MinIO, Vault           | `cs-data-*`                                                 |
+| 35 Cloud Security      | 59350 LocalStack                               | `cs-cloud-localstack`                                       |
+| 36 Containers          | 59360–59363 cluster services                   | `cs-k8s-*`                                                  |
+| 37 IAM                 | 59370–59372 Keycloak and apps                  | `cs-iam-*`                                                  |
+| 38 OT and ICS          | 59380–59384 simulated plant                    | `cs-ot-*`                                                   |
+| 40 Blockchain          | 59400 anvil                                    | local chain                                                 |
+| 41 AI Security         | 59410–59412 the assistant                      | `cs-ai-*`                                                   |
+| 42 GRC                 | 59420 GRC tool                                 | `cs-grc-*`                                                  |
+| 44 Capstone            | 59440–59449 course challenges                  | `cs-ctf-*`                                                  |

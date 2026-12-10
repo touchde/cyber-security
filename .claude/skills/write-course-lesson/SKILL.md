@@ -1,6 +1,6 @@
 ---
 name: write-course-lesson
-description: Write, rewrite, fix, review, or build a lesson (book.md, slides.md, script.md, and examples/) in any course of this cyber-security teaching repo, or set up a new course (planning + theme). Use whenever the user says "continue <course>", "do lesson N", "write the next lesson", "complete this course", "start the next course", "rewrite/fix lesson N", "why does the build fail", or asks for book/slide/script changes in a course folder (01-security-fundamentals … 43-capstone-ctf), even if they don't say "lesson". Also use for starting a new course (planning files + theme registration + cover).
+description: Write, rewrite, fix, review, or build a lesson (book.md, slides.md, script.md, and examples/) in any course of this cyber-security teaching repo, or set up a new course (planning + theme). Use whenever the user says "continue <course>", "do lesson N", "write the next lesson", "complete this course", "start the next course", "rewrite/fix lesson N", "why does the build fail", or asks for book/slide/script changes in a course folder (01-security-fundamentals … 44-capstone-ctf), even if they don't say "lesson". Also use for starting a new course (planning files + theme registration + cover).
 ---
 
 # Write a Cyber-Security Course Lesson
@@ -9,7 +9,7 @@ A lesson is `NN-course/sections/NN-title/` with optional `examples/` (real code/
 
 ## The defining rule of this repo: NO storyline
 
-Unlike mobile-development, these courses are **topic-driven**. Each lesson stands alone. Open each topic with the concept itself and a concrete, *varied* example (a dental clinic, a bank balance, "Acme Co.", a specific command) — never one narrative carried across lessons, never a recurring character, and never "understanding this needs lesson N's example". Pointers *forward* to other courses by name are good ("studied in Binary Exploitation, course 18").
+Unlike mobile-development, these courses are **topic-driven**. Each lesson stands alone. Open each topic with the concept itself and a concrete, *varied* example (a dental clinic, a bank balance, "Acme Co.", a specific command) — never one narrative carried across lessons, never a recurring character, and never "understanding this needs lesson N's example". Pointers *forward* to other courses by name are good ("studied in Binary Exploitation, course 19").
 
 ## Before writing a lesson
 

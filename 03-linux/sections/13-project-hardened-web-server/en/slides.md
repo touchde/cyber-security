@@ -176,7 +176,7 @@ Next in the program:
 - **Networking (04):** what's under ports, addresses, firewalls.
 - **Scripting (06) / Python (07):** automate this build.
 - **Home Lab (08):** attack your own hardening, legally.
-- **Endpoint Hardening (23) / SOC (25):** go professional.
+- **Endpoint Hardening (24) / SOC (26):** go professional.
 
 ---
 

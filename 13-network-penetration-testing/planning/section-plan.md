@@ -22,7 +22,7 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | The lab                  | Building a Home Lab (08)                 |
 | Web testing              | Web Application Security (11)            |
 | Active Directory         | Active Directory Attack and Defense (14) |
-| Vulnerability management | Vulnerability Management (24)            |
+| Vulnerability management | Vulnerability Management (25)            |
 
 ## Lessons
 
@@ -62,5 +62,5 @@ Steps: routing against tunnelling; trust boundaries; a reachability matrix with 
 | Made in | Promise                  | Kept in                                  |
 | ------- | ------------------------ | ---------------------------------------- |
 | 08      | The lab                  | 1                                        |
-| 4       | Vulnerability management | Vulnerability Management (24)            |
+| 4       | Vulnerability management | Vulnerability Management (25)            |
 | 3       | Active Directory         | Active Directory Attack and Defense (14) |

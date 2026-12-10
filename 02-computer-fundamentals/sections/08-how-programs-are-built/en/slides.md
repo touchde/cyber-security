@@ -117,7 +117,7 @@ The ladder:
 - **Machine code** (bytes the CPU runs) ↔
 - **Assembly** (readable form of machine code).
 
-Compiler goes **down**; a reverse engineer climbs **back up** (machine code → assembly) with a **disassembler**. (Course 17.)
+Compiler goes **down**; a reverse engineer climbs **back up** (machine code → assembly) with a **disassembler**. (Course 18.)
 
 ---
 

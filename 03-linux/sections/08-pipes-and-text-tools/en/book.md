@@ -108,7 +108,7 @@ Read the pipeline left to right, each `|` passing results onward:
 4. **`uniq -c`** collapses and counts each IP.
 5. **`sort -rn`** sorts by that count, highest first.
 
-The answer is immediate and actionable: **`185.22.1.9` failed three times**, against the `root` and `admin` accounts, that is someone trying to break in, while `91.3.7.44` tried once. In a real log of millions of lines, this exact pipeline surfaces the attackers in seconds. You have just done real SOC work (course 25): reading an auth log to find a brute-force attempt. And you did it by combining five tiny commands, none of which is complicated on its own.
+The answer is immediate and actionable: **`185.22.1.9` failed three times**, against the `root` and `admin` accounts, that is someone trying to break in, while `91.3.7.44` tried once. In a real log of millions of lines, this exact pipeline surfaces the attackers in seconds. You have just done real SOC work (course 26): reading an auth log to find a brute-force attempt. And you did it by combining five tiny commands, none of which is complicated on its own.
 
 This is why the command line is the security professional's tool. The commands from this lesson, `grep`, `cut`, `sort`, `uniq`, `wc`, joined by pipes and saved with redirection, are the foundation of log analysis, detection, and investigation. You will use this exact style of pipeline throughout the defensive courses, and the Python course will teach you to automate it further. Next, we turn to the network from the Linux command line: the networking commands.
 

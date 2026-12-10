@@ -137,7 +137,7 @@ auth.log  auth.log.1  auth.log.2.gz  auth.log.3.gz
 
 **logrotate** renames, compresses (`.gz`), and eventually **deletes** old logs so the disk doesn't fill. Read old ones with `zcat` / `zless`.
 
-**Security:** logs are kept only so long. If an intrusion is found after its logs rotated away, the evidence is gone, so copy logs to a central **SIEM** (course 25).
+**Security:** logs are kept only so long. If an intrusion is found after its logs rotated away, the evidence is gone, so copy logs to a central **SIEM** (course 26).
 
 ---
 

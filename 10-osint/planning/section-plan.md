@@ -71,4 +71,4 @@ Steps: the reader's own footprint audited and reduced; privacy settings; a staff
 | 04      | DNS records          | 2                                             |
 | 4       | Email patterns       | Social Engineering and Physical Security (16) |
 | 4       | Exposed services     | Network Penetration Testing (13)              |
-| 5       | Intelligence reports | Cyber Threat Intelligence (30)                |
+| 5       | Intelligence reports | Cyber Threat Intelligence (31)                |

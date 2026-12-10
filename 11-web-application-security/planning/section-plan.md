@@ -21,7 +21,7 @@ How the 22 outline chapters become lessons, so every topic has a place. Planned 
 | HTTP and TLS                 | Networking for Security (04)          |
 | Mobile back ends             | Mobile App Penetration Testing (12)   |
 | Network testing              | Network Penetration Testing (13)      |
-| Secure coding, SAST and DAST | Secure Development and DevSecOps (32) |
+| Secure coding, SAST and DAST | Secure Development and DevSecOps (33) |
 | Bug bounty work              | Bug Bounty Hunting (34)               |
 
 ## Lessons
@@ -76,5 +76,5 @@ Steps: a logic flaw and a race condition in a lab shop and their fixes; headers,
 | Made in | Promise             | Kept in                                                |
 | ------- | ------------------- | ------------------------------------------------------ |
 | 04      | HTTP and TLS        | 1                                                      |
-| 4       | Secure coding fixes | Secure Development and DevSecOps (32)                  |
-| 6       | Reports             | Security Careers and Certifications (42), bug bounties |
+| 4       | Secure coding fixes | Secure Development and DevSecOps (33)                  |
+| 6       | Reports             | Security Careers and Certifications (43), bug bounties |

@@ -144,7 +144,7 @@ dara@ubuntu:~$ grep "Failed password" auth.log | grep -oE 'from [0-9.]+' | sort 
 
 1. keep failed logins → 2. extract the IP → 3. `sort` → 4. `uniq -c` count → 5. `sort -rn` rank.
 
-**`185.22.1.9` failed 3× on root/admin, a brute-force attack.** Real SOC work (course 25), from five tiny commands.
+**`185.22.1.9` failed 3× on root/admin, a brute-force attack.** Real SOC work (course 26), from five tiny commands.
 
 ---
 

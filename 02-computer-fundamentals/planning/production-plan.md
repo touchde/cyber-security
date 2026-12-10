@@ -19,7 +19,7 @@ How we make this course: a book, slides, and video scripts for each lesson, in E
 | Topic | What it means for the lessons |
 |---|---|
 | **Some real code and commands** | Lessons 2–3, 5–9, 11–12 show commands or small programs. Each `examples/` sample must run and show real output (shared checker rules). |
-| **C appears early** | Lessons 8 and 11 use tiny C programs, compiled with Clang. C is introduced from zero; it is used to *see* memory, not to teach full C (that is course 21, in mobile-development, and not required here). |
+| **C appears early** | Lessons 8 and 11 use tiny C programs, compiled with Clang. C is introduced from zero; it is used to *see* memory, not to teach full C (that is course 22, in mobile-development, and not required here). |
 | **Cross-platform ideas** | Concepts are general (CPU, OS, files); where a command is OS-specific, prefer Linux/macOS, and note the Windows equivalent. The dedicated OS courses are 03 (Linux) and 05 (Windows). |
 | **Hex and encoding accuracy** | Hex dumps, ASCII, Unicode, and Base64 must be exact and real, copied from actual tool output. |
 

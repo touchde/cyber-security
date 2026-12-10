@@ -172,7 +172,7 @@ Where this leads in the program:
 - **Windows and Active Directory (05)** gives you the other big operating system.
 - **Scripting (06) and Python (07)** let you automate this whole build so it can be repeated perfectly.
 - **The Home Lab (08)** puts this server on a network with an attacker machine, so you can attack your own hardening (legally, in your own lab) and see which layers hold.
-- **Endpoint Hardening (23)** and **Security Operations (25)** take hardening and log monitoring to a professional level.
+- **Endpoint Hardening (24)** and **Security Operations (25)** take hardening and log monitoring to a professional level.
 
 You started this course having never used a Linux shell. You are finishing it having built, hardened, and verified a real server from the command line. That is a solid foundation, and it is the ground the rest of this program stands on.
 
@@ -221,7 +221,7 @@ You started this course having never used a Linux shell. You are finishing it ha
 4. To test the configuration for errors before applying it, so a typo cannot take the website down.
 5. Try to log in while forcing password authentication (`ssh -o PubkeyAuthentication=no dara@<server>`); it should fail with `Permission denied (publickey)`.
 6. Because attackers see the server from outside; a setting can look right on the server while something is still reachable, and only an outside test shows what is really exposed.
-7. Any three: Networking (04) explains ports, addresses, and firewalls; Scripting (06) and Python (07) automate the build; the Home Lab (08) lets you attack your own hardened server legally; Endpoint Hardening (23) and Security Operations (25) take hardening and monitoring further; Windows (05) adds the other main OS.
+7. Any three: Networking (04) explains ports, addresses, and firewalls; Scripting (06) and Python (07) automate the build; the Home Lab (08) lets you attack your own hardened server legally; Endpoint Hardening (24) and Security Operations (25) take hardening and monitoring further; Windows (05) adds the other main OS.
 
 ## Practice
 

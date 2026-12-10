@@ -2,7 +2,7 @@
 
 How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
 
-**The learner:** finished Windows and Active Directory (05). **Prerequisites:** The lab domain, `win-1`, the course 25 SIEM; an x86 Windows Server VM for AD CS.
+**The learner:** finished Windows and Active Directory (05). **Prerequisites:** The lab domain, `win-1`, the course 26 SIEM; an x86 Windows Server VM for AD CS.
 
 ## Teaching Style
 

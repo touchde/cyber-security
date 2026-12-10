@@ -70,7 +70,7 @@ Storage is the opposite of RAM in the two qualities that matter:
 
 So the normal flow of using a computer is a constant movement between the two: files live in **storage**; when you open one, it is copied into **RAM** to be worked on; when you save, the changes are written back to **storage**. "Save your work" literally means "copy it from volatile RAM to persistent storage".
 
-The RAM/storage split is central to forensics (course 28). **Disk forensics** recovers data from storage, which persists and can even survive deletion (lesson 7). **Memory forensics** captures RAM, which holds live secrets but disappears on power-off. The two are different disciplines precisely because the two kinds of memory behave so differently.
+The RAM/storage split is central to forensics (course 29). **Disk forensics** recovers data from storage, which persists and can even survive deletion (lesson 7). **Memory forensics** captures RAM, which holds live secrets but disappears on power-off. The two are different disciplines precisely because the two kinds of memory behave so differently.
 
 ## 5. The Memory Hierarchy and Cache
 

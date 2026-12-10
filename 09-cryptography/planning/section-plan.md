@@ -21,7 +21,7 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 | Networking and HTTPS basics        | Networking for Security (04)                               |
 | Password attacks in depth          | Network Penetration Testing (13)                           |
 | Crypto in web apps (JWT, sessions) | Web Application Security (11)                              |
-| Secrets and key management         | Secure Development and DevSecOps (32), Cloud Security (31) |
+| Secrets and key management         | Secure Development and DevSecOps (33), Cloud Security (31) |
 | Blockchain cryptography            | Blockchain and Smart Contract Security (40)                |
 
 ## Lessons
@@ -71,4 +71,4 @@ Steps: `secrets` and `/dev/urandom` against `random`; incidents caused by bad ra
 | 04      | TLS in short          | 4                                     |
 | 2       | Cracking hashes       | Network Penetration Testing (13)      |
 | 4       | TLS misconfigurations | Web Application Security (11)         |
-| 5       | Key management        | Secure Development and DevSecOps (32) |
+| 5       | Key management        | Secure Development and DevSecOps (33) |

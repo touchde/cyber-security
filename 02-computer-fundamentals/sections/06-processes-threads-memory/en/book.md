@@ -14,7 +14,7 @@
 
 ## Before You Start
 
-Read lessons 4 and 5. You know the CPU runs instructions and the OS manages programs. This lesson zooms into a single running program: a **process**. This is one of the most important lessons in the course, because the memory layout here is the ground the Binary Exploitation (18) and Reverse Engineering (17) courses stand on. The console example uses the `ps` command; the layout shown is the real format, with illustrative values.
+Read lessons 4 and 5. You know the CPU runs instructions and the OS manages programs. This lesson zooms into a single running program: a **process**. This is one of the most important lessons in the course, because the memory layout here is the ground the Binary Exploitation (19) and Reverse Engineering (18) courses stand on. The console example uses the `ps` command; the layout shown is the real format, with illustrative values.
 
 ---
 
@@ -44,7 +44,7 @@ When a process runs, the OS gives it a block of memory, and that memory is organ
 
 Picture it as a tall strip of memory. The program's fixed parts, its instructions (code) and its set-up data, sit at the bottom. Above them, two regions grow *toward each other*: the **heap** grows up from below, and the **stack** grows down from the top. Between them is free space they can grow into.
 
-Why does a security course care about this map? Because attacks live in it. The **code** region is what a reverse engineer reads. The **stack** is where classic buffer-overflow attacks happen. The **heap** is where a different family of attacks happens. Keeping or breaking the boundaries between these regions is the entire game of memory-corruption exploitation (course 18). For now, just fix the picture: a running process is a strip of memory with instructions at the bottom and two regions, stack and heap, growing toward each other.
+Why does a security course care about this map? Because attacks live in it. The **code** region is what a reverse engineer reads. The **stack** is where classic buffer-overflow attacks happen. The **heap** is where a different family of attacks happens. Keeping or breaking the boundaries between these regions is the entire game of memory-corruption exploitation (course 19). For now, just fix the picture: a running process is a strip of memory with instructions at the bottom and two regions, stack and heap, growing toward each other.
 
 ## 3. The Stack and the Heap
 
@@ -110,7 +110,7 @@ Read the columns with what you now know:
 - **%CPU** and **%MEM**: how much processor time and memory the process is using.
 - **COMM**: the program's name.
 
-This simple view is the foundation of a lot of defensive work. A SOC analyst or incident responder (courses 25, 27) scans process lists for the abnormal: a process with a strange name, an unusual parent (a document viewer whose child is a command shell), or one eating CPU for no reason. Malware hides among processes, and finding it starts with being able to read a list like this. You will do this hands-on in lesson 12's project, and constantly in the defensive courses.
+This simple view is the foundation of a lot of defensive work. A SOC analyst or incident responder (courses 26, 27) scans process lists for the abnormal: a process with a strange name, an unusual parent (a document viewer whose child is a command shell), or one eating CPU for no reason. Malware hides among processes, and finding it starts with being able to read a list like this. You will do this hands-on in lesson 12's project, and constantly in the defensive courses.
 
 You now understand a running process inside and out: what it is, how its memory is laid out, the stack and heap, threads, and the isolation that keeps processes apart. Next, we look at where programs and data rest when they are *not* running: files and file systems.
 

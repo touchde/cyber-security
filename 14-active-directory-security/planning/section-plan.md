@@ -20,9 +20,9 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 | --------------------- | --------------------------------------------- |
 | Windows and AD basics | Windows and Active Directory (05)             |
 | Network testing       | Network Penetration Testing (13)              |
-| Adversary emulation   | Red Teaming and Adversary Emulation (21)      |
-| Identity platforms    | Identity and Access Management (36)           |
-| Detection             | Detection Engineering and Threat Hunting (26) |
+| Adversary emulation   | Red Teaming and Adversary Emulation (22)      |
+| Identity platforms    | Identity and Access Management (37)           |
+| Detection             | Detection Engineering and Threat Hunting (27) |
 
 ## Lessons
 
@@ -69,5 +69,5 @@ Steps: event sources, authentication patterns, directory changes, sensors, honey
 | Made in | Promise            | Kept in                                       |
 | ------- | ------------------ | --------------------------------------------- |
 | 05      | AD basics          | 1                                             |
-| 5       | Detection          | Detection Engineering and Threat Hunting (26) |
-| 4       | Identity platforms | Identity and Access Management (36)           |
+| 5       | Detection          | Detection Engineering and Threat Hunting (27) |
+| 4       | Identity platforms | Identity and Access Management (37)           |

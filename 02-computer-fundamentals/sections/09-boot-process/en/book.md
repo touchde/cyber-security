@@ -95,7 +95,7 @@ The earlier in the chain the malware sits, the more dangerous it is:
 | Kernel (as a driver) | Rootkit | Runs with full privilege; can hide itself, files, and processes from the OS |
 | Startup programs/services | Autostart persistence | Common and easier to find; runs after boot as a normal (if hidden) program |
 
-The deeper ones, bootkits and rootkits, are so serious because they load **before** the tools that would detect them, and can then **lie** to those tools, hiding their own files and processes. This is a central theme of Malware Analysis (course 29) and a reason forensic investigators sometimes examine a disk from a *separate*, trusted machine: if the suspect system's own OS is compromised, you cannot trust what it tells you about itself. The principle from topic 1 returns with full force: control an early link, and you control, and can hide from, everything later.
+The deeper ones, bootkits and rootkits, are so serious because they load **before** the tools that would detect them, and can then **lie** to those tools, hiding their own files and processes. This is a central theme of Malware Analysis (course 30) and a reason forensic investigators sometimes examine a disk from a *separate*, trusted machine: if the suspect system's own OS is compromised, you cannot trust what it tells you about itself. The principle from topic 1 returns with full force: control an early link, and you control, and can hide from, everything later.
 
 ## 7. Secure Boot
 

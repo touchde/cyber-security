@@ -21,7 +21,7 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 | Linux commands, `ip`, `ss`, `ufw` basics | Linux for Security (03)                        |
 | Scanning and attacking networks          | Network Penetration Testing (13)               |
 | Wi-Fi attacks with real hardware         | Wireless and Radio Security (15)               |
-| Network design, IDS, segmentation        | Network Defense and Security Architecture (22) |
+| Network design, IDS, segmentation        | Network Defense and Security Architecture (23) |
 | TLS and cryptography in depth            | Applied Cryptography (09)                      |
 | Web application attacks                  | Web Application Security (11)                  |
 
@@ -72,4 +72,4 @@ Steps: stateless against stateful rules; nftables rules on `net-1` and the same 
 | 03      | Networking commands in short | 1–4                                            |
 | 2       | Port scans seen on the wire  | Network Penetration Testing (13)               |
 | 5       | Wi-Fi in short               | Wireless and Radio Security (15)               |
-| 5       | Firewalls on hosts           | Network Defense and Security Architecture (22) |
+| 5       | Firewalls on hosts           | Network Defense and Security Architecture (23) |

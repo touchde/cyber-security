@@ -163,7 +163,7 @@ Getting permission properly, scope, rules of engagement, and bug bounty programs
 
 ## 11. The Road Ahead
 
-This is one of 43 courses. They fit together like this:
+This is one of 44 courses. They fit together like this:
 
 | Stage | Courses | What you gain |
 |---|---|---|

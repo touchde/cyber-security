@@ -21,8 +21,8 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 | Linux and Windows basics | Linux for Security (03), Windows and Active Directory Fundamentals (05) |
 | Using the attack tools   | Offensive courses 10–21                                                 |
 | SIEM work and alerts     | Security Operations (25)                                                |
-| Detection rules          | Detection Engineering and Threat Hunting (26)                           |
-| CTF practice in depth    | Capstone and CTF Practice (43)                                          |
+| Detection rules          | Detection Engineering and Threat Hunting (27)                           |
+| CTF practice in depth    | Capstone and CTF Practice (44)                                          |
 
 ## Lessons
 
@@ -55,5 +55,5 @@ Steps: Wazuh single-node in Docker; agents on an Ubuntu target and `win-1`; a br
 | Made in | Promise                        | Kept in                        |
 | ------- | ------------------------------ | ------------------------------ |
 | 01–07   | Labs described per course      | 1–2                            |
-| 3       | Wazuh in the lab               | Security Operations (SOC) (25) |
+| 3       | Wazuh in the lab               | Security Operations (SOC) (26) |
 | 3       | The lab for every later course | Courses 09–43                  |

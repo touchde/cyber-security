@@ -94,10 +94,10 @@ You might wonder why a security course spends time on CPUs and memory. Because *
 
 | Security work | The machine knowledge it needs |
 |---|---|
-| **Reverse engineering** (course 17) | Reading a program's instructions and memory |
-| **Binary exploitation** (course 18) | Bending how a program uses memory, especially the stack |
-| **Malware analysis** (course 29) | Understanding executables, processes, and the OS |
-| **Digital forensics** (course 28) | Recovering data from memory, disks, and deleted files |
+| **Reverse engineering** (course 18) | Reading a program's instructions and memory |
+| **Binary exploitation** (course 19) | Bending how a program uses memory, especially the stack |
+| **Malware analysis** (course 30) | Understanding executables, processes, and the OS |
+| **Digital forensics** (course 29) | Recovering data from memory, disks, and deleted files |
 | **Defense and detection** | Knowing what "normal" processes, files, and boot look like |
 
 Notice how often the later courses appear. This course is the trunk; those are the branches. When a forensic analyst recovers a deleted file, they are using what lesson 7 teaches about how files are stored. When an exploit developer overflows a buffer, they are using what lessons 6 and 11 teach about the stack. Skip the trunk, and the branches never hold.

@@ -66,7 +66,7 @@ $ ls -l
 
 Read the first column, `-rw-r-----`, in groups: the first character is the type (`-` for a normal file, `d` for a directory), then three characters for the **owner** (`rw-`: read and write), three for the **group** (`r--`: read only), and three for **everyone else** (`---`: nothing). So `menu.txt` can be read and written by its owner, read by its group, and not touched by anyone else, exactly the least-privilege idea (Security Fundamentals, lesson 7), enforced per file by the OS.
 
-Metadata matters enormously in digital forensics (course 28). Timestamps build a **timeline** of what happened and when (did this file appear right after the suspicious login?). Permissions reveal what an attacker could reach. And because metadata can sometimes be altered, investigators treat it carefully and cross-check it. For now: a file is its bytes *plus* its metadata, and the permissions in that metadata are how the OS controls access to it.
+Metadata matters enormously in digital forensics (course 29). Timestamps build a **timeline** of what happened and when (did this file appear right after the suspicious login?). Permissions reveal what an attacker could reach. And because metadata can sometimes be altered, investigators treat it carefully and cross-check it. For now: a file is its bytes *plus* its metadata, and the permissions in that metadata are how the OS controls access to it.
 
 ## 5. File Types and Magic Bytes, and Why the Extension Can Lie
 
@@ -113,7 +113,7 @@ A final idea that ties storage to the file system. A drive's file system does no
 
 On Windows, mounting a USB stick makes it appear as a new drive letter like `E:`. On Linux and macOS, a mounted drive appears as a folder somewhere in the single tree (for example under `/Volumes` on macOS or `/mnt` on Linux). Either way, mounting is the act of saying "this device's files are now available here."
 
-Mounting matters in forensics and security in a specific, important way. When an investigator examines a suspect's drive, they mount it **read-only**, so that the act of looking cannot change anything on it, preserving the evidence (and often using a hardware **write blocker** to guarantee it). This connects to the forensic principle you will meet in course 28: never alter the original evidence. More broadly, understanding mounting demystifies where your files "come from": every drive, USB stick, and memory card is a file system that the OS mounts into the tree you see.
+Mounting matters in forensics and security in a specific, important way. When an investigator examines a suspect's drive, they mount it **read-only**, so that the act of looking cannot change anything on it, preserving the evidence (and often using a hardware **write blocker** to guarantee it). This connects to the forensic principle you will meet in course 29: never alter the original evidence. More broadly, understanding mounting demystifies where your files "come from": every drive, USB stick, and memory card is a file system that the OS mounts into the tree you see.
 
 You now understand how data lives at rest: a file is bytes plus metadata, organized by a file system, named by a path, typed by its magic bytes, recoverable after deletion, and made available by mounting. Next, we look at a special and important kind of file, the **program**, and how source code becomes something the CPU can run.
 

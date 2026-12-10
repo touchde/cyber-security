@@ -194,7 +194,7 @@ Every tool in this program is powerful. Used on your own lab, or on a system who
 
 **Show:** slide 3.6
 
-**Say:** So where does this lesson sit? This is one of 43 courses. Everyone starts with Foundations, in order: the basics, how computers work, Linux, networking, Windows, scripting, Python, a home lab, and cryptography. That's the ground every security person stands on. After that you pick a path. Offensive, where you learn how attacks really work, hands-on. Defensive, where you learn to watch, catch, and recover from attacks. Engineering, where you build systems that resist attack. And specialized fields, from industrial systems to fraud, blockchain, and AI, plus turning all of it into a job.
+**Say:** So where does this lesson sit? This is one of 44 courses. Everyone starts with Foundations, in order: the basics, how computers work, Linux, networking, Windows, scripting, Python, a home lab, and cryptography. That's the ground every security person stands on. After that you pick a path. Offensive, where you learn how attacks really work, hands-on. Defensive, where you learn to watch, catch, and recover from attacks. Engineering, where you build systems that resist attack. And specialized fields, from industrial systems to fraud, blockchain, and AI, plus turning all of it into a job.
 
 You don't have to finish all 43 to be useful. After Foundations and one path, you're employable. But a complete professional eventually touches all of them.
 

@@ -123,7 +123,7 @@ A **snapshot** saves the VM's whole state so you can restore it instantly (cours
 
 - **Mistakes become free:** break your VM → restore → clean in seconds.
 - **Experiment boldly**, how you learn fastest.
-- **A real practice:** analysts snapshot before detonating malware (course 29).
+- **A real practice:** analysts snapshot before detonating malware (course 30).
 
 **Snapshot before anything risky, and whenever the VM is known-good.**
 

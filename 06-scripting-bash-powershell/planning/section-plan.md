@@ -21,8 +21,8 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 | Linux commands and logs             | Linux for Security (03)                        |
 | Windows users, logs, and the domain | Windows and Active Directory Fundamentals (05) |
 | Python automation                   | Python for Security (07)                       |
-| Attackers' use of PowerShell        | Red Teaming and Adversary Emulation (21)       |
-| Detecting malicious scripts         | Detection Engineering and Threat Hunting (26)  |
+| Attackers' use of PowerShell        | Red Teaming and Adversary Emulation (22)       |
+| Detecting malicious scripts         | Detection Engineering and Threat Hunting (27)  |
 
 ## Lessons
 
@@ -63,5 +63,5 @@ Steps: SSH remoting to `win-1`, `Invoke-Command` on two machines, a JEA endpoint
 | ------- | ----------------------------------- | --------------------------------------------- |
 | 03      | Commands typed by hand              | 1–2                                           |
 | 05      | Event IDs that matter               | 4                                             |
-| 4       | Remoting as a lateral movement path | Red Teaming and Adversary Emulation (21)      |
-| 4       | Script logging                      | Detection Engineering and Threat Hunting (26) |
+| 4       | Remoting as a lateral movement path | Red Teaming and Adversary Emulation (22)      |
+| 4       | Script logging                      | Detection Engineering and Threat Hunting (27) |

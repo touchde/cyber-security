@@ -21,9 +21,9 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 | PowerShell scripting       | Scripting With Bash and PowerShell (06)       |
 | The lab's Windows domain   | Building a Home Lab (08)                      |
 | Attacking Active Directory | Active Directory Attack and Defense (14)      |
-| Hardening in depth, EDR    | Endpoint and System Hardening (23)            |
-| Hunting in Windows logs    | Detection Engineering and Threat Hunting (26) |
-| Windows forensics          | Digital Forensics (28)                        |
+| Hardening in depth, EDR    | Endpoint and System Hardening (24)            |
+| Hunting in Windows logs    | Detection Engineering and Threat Hunting (27) |
+| Windows forensics          | Digital Forensics (29)                        |
 
 ## Lessons
 
@@ -70,6 +70,6 @@ Steps: the Microsoft baseline compared with the VM; Defender settings; ASR rules
 | Made in | Promise                 | Kept in                                       |
 | ------- | ----------------------- | --------------------------------------------- |
 | 04      | Kerberos and LDAP ports | 3–4                                           |
-| 3       | Event IDs that matter   | Detection Engineering and Threat Hunting (26) |
+| 3       | Event IDs that matter   | Detection Engineering and Threat Hunting (27) |
 | 4       | Why AD is attacked      | Active Directory Attack and Defense (14)      |
-| 5       | Baselines in short      | Endpoint and System Hardening (23)            |
+| 5       | Baselines in short      | Endpoint and System Hardening (24)            |

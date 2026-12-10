@@ -107,7 +107,7 @@ Step back and see what you just did. With five simple commands, you examined a r
 | `xxd` | A file's raw bytes: offset, hex, text | 2, 3 (binary, encoding) |
 | `uptime` | How long since the boot chain completed | 4, 9 (CPU, boot) |
 
-This is not a toy exercise; it is the real starting posture of security work. A **SOC analyst** or **incident responder** (courses 25, 27) begins triage with exactly these questions: who am I, what is running, what are these files, how and when did this system start. A **forensic analyst** (course 28) reads bytes and timestamps the same way. A **reverse engineer** (course 17) and **malware analyst** (course 29) use `file`, `xxd`, and `strings` as their first moves on an unknown program. You now share their basic vocabulary and their first instincts.
+This is not a toy exercise; it is the real starting posture of security work. A **SOC analyst** or **incident responder** (courses 26, 27) begins triage with exactly these questions: who am I, what is running, what are these files, how and when did this system start. A **forensic analyst** (course 29) reads bytes and timestamps the same way. A **reverse engineer** (course 18) and **malware analyst** (course 30) use `file`, `xxd`, and `strings` as their first moves on an unknown program. You now share their basic vocabulary and their first instincts.
 
 More importantly, you have proven to yourself that a computer is not magic. Every concept from this course, bits, encoding, the CPU, the OS, processes, memory, files, programs, boot, and virtualization, is real, visible, and inspectable with simple tools. That demystified, confident view of the machine is the true deliverable of this course, and the foundation everything ahead is built on.
 

@@ -58,8 +58,8 @@ A **hypervisor** creates VMs and shares the real hardware (a manager of OSes, li
 # Why security relies on VMs
 
 - **Your home lab is VMs** (course 08): an attacker machine + vulnerable targets, on an isolated virtual network. Makes attacks **safe and legal**, everything is yours and disposable.
-- **Malware is detonated in VMs** (course 29): it infects the VM, not your real computer.
-- **The cloud is virtualization at scale** (course 34).
+- **Malware is detonated in VMs** (course 30): it infects the VM, not your real computer.
+- **The cloud is virtualization at scale** (course 35).
 
 The very next hands-on things you do rest on this.
 

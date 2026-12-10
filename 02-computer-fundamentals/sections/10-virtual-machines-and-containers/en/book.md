@@ -27,7 +27,7 @@ Why is this so useful, especially in security?
 
 - **Isolation.** Each virtual computer is sealed off from the others and, importantly, from the real host machine. Something that happens inside one, even something destructive, is contained.
 - **Safety for experiments.** You can run dangerous or untrusted software (including real malware) inside a virtual computer, study it, and then throw the whole thing away, without risking your real machine.
-- **Efficiency.** One powerful physical server can host many virtual servers, which is the foundation of cloud computing (course 34).
+- **Efficiency.** One powerful physical server can host many virtual servers, which is the foundation of cloud computing (course 35).
 
 This single capability, running isolated, disposable, whole systems, is why virtualization underlies both your learning lab and a huge part of modern computing. The next topics explain the two main forms it takes.
 
@@ -60,15 +60,15 @@ The difference is best seen side by side:
 
 An analogy: a VM is like a separate house, with its own foundation, plumbing, and electricity (its own OS). A container is like a separate apartment in one building, it has its own locked door and rooms (isolated file system and processes), but it shares the building's foundation and utilities (the host's kernel). The apartment is far cheaper and quicker to set up, but it is less independent than a standalone house.
 
-Containers (the best-known tool is **Docker**) transformed how software is built and deployed, because they make an app and everything it needs into one light, portable package that runs the same everywhere. That power, and its security implications, is a whole course of its own (Container and Kubernetes Security, course 35). The key fact to carry: **containers are lighter and faster than VMs but share the host kernel, which makes their isolation strong but not as strong as a VM's.**
+Containers (the best-known tool is **Docker**) transformed how software is built and deployed, because they make an app and everything it needs into one light, portable package that runs the same everywhere. That power, and its security implications, is a whole course of its own (Container and Kubernetes Security, course 36). The key fact to carry: **containers are lighter and faster than VMs but share the host kernel, which makes their isolation strong but not as strong as a VM's.**
 
 ## 4. Why Security Work Relies on Both
 
 Virtualization is not a side topic in security; it is woven through the whole field. You will use VMs and containers constantly.
 
 - **Your home lab is built on VMs** (course 08). You will run an attacker machine (often Kali Linux) and several vulnerable target machines as VMs on your own computer, on an isolated virtual network. This is what makes it *safe and legal* to practise attacks: everything is your own, contained, and disposable. The "only test what you own" rule (Security Fundamentals, lesson 9) is satisfied by design, because the whole lab is virtual machines you own.
-- **Malware is analyzed in VMs** (course 29). You detonate real malicious software inside a disposable VM, watch what it does, and discard it, without endangering a real system.
-- **The cloud is virtualization at scale** (course 34). Cloud servers are virtual machines and containers running on providers' hardware; securing them is a major field.
+- **Malware is analyzed in VMs** (course 30). You detonate real malicious software inside a disposable VM, watch what it does, and discard it, without endangering a real system.
+- **The cloud is virtualization at scale** (course 35). Cloud servers are virtual machines and containers running on providers' hardware; securing them is a major field.
 - **Defenders use containers and VMs** to run tools in clean, consistent, isolated environments.
 
 So this lesson is unusually practical: the very next hands-on things you do in this program, building a lab, running tools, examining malware, all rest on virtualization. Understanding what a VM and a container *are*, and how they isolate, is the groundwork for all of it.

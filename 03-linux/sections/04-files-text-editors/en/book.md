@@ -145,7 +145,7 @@ That `2026-11-27 13:42` is when the file was last **modified**. Linux actually t
 | **Access (atime)** | Content last read | You read the file |
 | **Change (ctime)** | Metadata last changed | Permissions/owner/name change |
 
-Timestamps are one of the most important things in **digital forensics** (course 28). By reading them, an investigator builds a **timeline**: which files were created or changed, and when, around the time of an attack. "These ten files were all modified within the same minute, at 3 a.m." is exactly the kind of clue that reveals what an attacker did and when.
+Timestamps are one of the most important things in **digital forensics** (course 29). By reading them, an investigator builds a **timeline**: which files were created or changed, and when, around the time of an attack. "These ten files were all modified within the same minute, at 3 a.m." is exactly the kind of clue that reveals what an attacker did and when.
 
 This cuts both ways, and it is why security people treat timestamps carefully: attackers sometimes **alter timestamps** (a technique called **timestomping**) to hide their tracks and confuse a timeline. So an investigator cross-checks timestamps against other evidence (logs, the `ctime` which is harder to fake) rather than trusting them blindly. For now, know that every file remembers when it was touched, that `ls -l` shows the modify time, and that those times are evidence.
 

@@ -270,7 +270,7 @@ Your own lab, or written permission. There is no third option.
 
 # The road ahead
 
-This is one of 43 courses. Everyone starts with Foundations, then picks a path.
+This is one of 44 courses. Everyone starts with Foundations, then picks a path.
 
 | Stage | What you gain |
 |---|---|

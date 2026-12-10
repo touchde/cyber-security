@@ -20,8 +20,8 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | ---------------------- | ---------------------------------------------- |
 | Wi-Fi basics           | Networking for Security (04)                   |
 | Network testing        | Network Penetration Testing (13)               |
-| IoT radios             | IoT and Hardware Hacking (20)                  |
-| Network access control | Network Defense and Security Architecture (22) |
+| IoT radios             | IoT and Hardware Hacking (21)                  |
+| Network access control | Network Defense and Security Architecture (23) |
 
 ## Lessons
 
@@ -68,5 +68,5 @@ Steps: I/Q samples, sampling rate, antennas, and local spectrum rules; an RTL-SD
 | Made in | Promise                | Kept in                                        |
 | ------- | ---------------------- | ---------------------------------------------- |
 | 04      | Wi-Fi in short         | 1                                              |
-| 3       | Network access control | Network Defense and Security Architecture (22) |
-| 4       | IoT radios             | IoT and Hardware Hacking (20)                  |
+| 3       | Network access control | Network Defense and Security Architecture (23) |
+| 4       | IoT radios             | IoT and Hardware Hacking (21)                  |

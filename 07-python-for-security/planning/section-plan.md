@@ -21,9 +21,9 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | Bash and PowerShell              | Scripting With Bash and PowerShell (06) |
 | Network scanning in depth (Nmap) | Network Penetration Testing (13)        |
 | Cryptography beyond hashes       | Applied Cryptography (09)               |
-| Exploit writing with pwntools    | Binary Exploitation (18)                |
+| Exploit writing with pwntools    | Binary Exploitation (19)                |
 | Log analysis at scale            | Security Operations (25)                |
-| Secure coding                    | Secure Development and DevSecOps (32)   |
+| Secure coding                    | Secure Development and DevSecOps (33)   |
 
 ## Lessons
 
@@ -72,4 +72,4 @@ Steps: a connect scanner against `cs-py-*`, then with threads and `asyncio`, tim
 | 06      | Scripts in shells | 1–5                                   |
 | 5       | A connect scanner | Network Penetration Testing (13)      |
 | 4       | Hashes and HMAC   | Applied Cryptography (09)             |
-| 5       | pytest            | Secure Development and DevSecOps (32) |
+| 5       | pytest            | Secure Development and DevSecOps (33) |

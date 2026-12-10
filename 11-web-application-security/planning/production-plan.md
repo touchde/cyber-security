@@ -42,4 +42,4 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Risk                           | What we do                            |
 | ------------------------------ | ------------------------------------- |
 | Content could read as a recipe | Recognition, impact, and fix only     |
-| Overlap with course 32         | Testing here; building securely there |
+| Overlap with course 33         | Testing here; building securely there |

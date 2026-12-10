@@ -61,7 +61,7 @@ A system call is the official, controlled doorway from user space into kernel sp
 System calls are the complete list of everything a program can ask the computer to do. That makes them deeply important for security:
 
 - **They are the checkpoints.** Every file opened, every network connection, every new program, goes through a system call, where the kernel can enforce permissions. This is where the OS says yes or no.
-- **They are how we watch programs.** Security tools and investigators observe a program's system calls to see what it *really* does, what files it touches, what it sends on the network, regardless of what it claims. Malware analysis (course 29) leans heavily on this: you learn far more from the calls a program makes than from what it says.
+- **They are how we watch programs.** Security tools and investigators observe a program's system calls to see what it *really* does, what files it touches, what it sends on the network, regardless of what it claims. Malware analysis (course 30) leans heavily on this: you learn far more from the calls a program makes than from what it says.
 
 So the system-call boundary is both the OS's main control point and a prime place to observe behavior. Keep the picture: a program wanting anything real must knock on the kernel's door with a system call, and the kernel decides.
 

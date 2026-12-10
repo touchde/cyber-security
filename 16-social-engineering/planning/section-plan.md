@@ -20,9 +20,9 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 | -------------------- | ------------------------------------- |
 | OSINT                | OSINT: Open-Source Intelligence (10)  |
 | Email infrastructure | Networking for Security (04)          |
-| Awareness programmes | Governance, Risk, and Compliance (41) |
-| Phishing response    | Incident Response (27)                |
-| Fraud and scams      | Fraud and Banking Security (38)       |
+| Awareness programmes | Governance, Risk, and Compliance (42) |
+| Phishing response    | Incident Response (28)                |
+| Fraud and scams      | Fraud and Banking Security (39)       |
 
 ## Lessons
 
@@ -69,5 +69,5 @@ Steps: voice and video cloning explained with their limitations; public deepfake
 | Made in | Promise              | Kept in                               |
 | ------- | -------------------- | ------------------------------------- |
 | 10      | Public information   | 2                                     |
-| 5       | Awareness programmes | Governance, Risk, and Compliance (41) |
-| 2       | Payment fraud        | Fraud and Banking Security (38)       |
+| 5       | Awareness programmes | Governance, Risk, and Compliance (42) |
+| 2       | Payment fraud        | Fraud and Banking Security (39)       |

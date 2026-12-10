@@ -28,7 +28,7 @@ For security, logs are the closest thing to a security camera. Recall **accounti
 - **Prove** what happened, for a report, a manager, or a court.
 - **Notice problems** that are not attacks at all: a crashing service, a full disk.
 
-Without logs, an intrusion can happen and leave no trace you can find. With good logs, read regularly, attackers struggle to stay hidden. That is why a defender's first questions after "is it patched?" are "is it logging?" and "is anyone reading the logs?" A whole career, the SOC analyst (course 25), is built largely on reading and searching logs.
+Without logs, an intrusion can happen and leave no trace you can find. With good logs, read regularly, attackers struggle to stay hidden. That is why a defender's first questions after "is it patched?" are "is it logging?" and "is anyone reading the logs?" A whole career, the SOC analyst (course 26), is built largely on reading and searching logs.
 
 ## 2. Where Logs Live: /var/log
 

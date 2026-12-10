@@ -49,7 +49,7 @@ There are two strategies for running source code.
 
 The difference matters for security in a very practical way:
 
-- A **compiled** program ships as machine code, not readable source. To understand what it does, you must **reverse engineer** it (course 17): read the machine instructions. This is the world of analyzing a suspicious `.exe`, where the source is nowhere to be found.
+- A **compiled** program ships as machine code, not readable source. To understand what it does, you must **reverse engineer** it (course 18): read the machine instructions. This is the world of analyzing a suspicious `.exe`, where the source is nowhere to be found.
 - An **interpreted** program ships as source (or something close to it), so its logic is often much easier to read, sometimes you can just open it. Malicious scripts (in Python, JavaScript, PowerShell) are common precisely because they are easy to write and deliver, and analyzing them is reading code rather than machine instructions.
 
 Many modern languages blend the two (Java and C# compile to an in-between "bytecode" that a runtime then runs), but the core distinction holds: **compiled code hides its logic in machine code; interpreted code ships its logic as readable source.**
@@ -128,8 +128,8 @@ Understanding executable formats is the foundation of reverse engineering and ma
 
 Pulling the lesson together: the journey from source code to a running program is the exact ground that two major security fields stand on.
 
-- **Reverse engineering** (course 17) runs this journey *backward*. Given only an executable, no source, the analyst uses a disassembler to turn machine code into assembly and reconstruct what the program does. Everything here, compiled vs interpreted, machine code vs assembly, executable formats, libraries, defines what that work involves.
-- **Malware analysis** (course 29) applies reversing to malicious programs. Is this `.exe` a trojan? What does it do? The analyst checks its format (PE), its strings, its libraries, and its code, exactly the concepts of this lesson, often starting with the easy wins (`file`, `strings`) before the hard work of reading assembly.
+- **Reverse engineering** (course 18) runs this journey *backward*. Given only an executable, no source, the analyst uses a disassembler to turn machine code into assembly and reconstruct what the program does. Everything here, compiled vs interpreted, machine code vs assembly, executable formats, libraries, defines what that work involves.
+- **Malware analysis** (course 30) applies reversing to malicious programs. Is this `.exe` a trojan? What does it do? The analyst checks its format (PE), its strings, its libraries, and its code, exactly the concepts of this lesson, often starting with the easy wins (`file`, `strings`) before the hard work of reading assembly.
 
 Even on defense, this knowledge is everyday. Knowing that compiled programs hide their logic, that interpreted scripts reveal it, that strings leak clues, and that libraries carry risk, shapes how you analyze any unknown program you find on a system.
 
