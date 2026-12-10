@@ -54,3 +54,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 26 Detection          | 59260–59263 Velociraptor, RITA                 | `cs-det-*`                                                  |
 | 27 Incident Response  | 59270–59272 Velociraptor, cases                | `cs-ir-*`                                                   |
 | 28 Forensics          | 59280 Timesketch                               | `cs-for-*`                                                  |
+| 29 Malware Analysis   | none (isolated VM)                             | analysis VM without network                                 |
