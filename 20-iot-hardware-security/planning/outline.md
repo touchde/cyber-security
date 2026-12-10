@@ -1,115 +1,110 @@
 # IOT AND HARDWARE HACKING — TABLE OF CONTENTS
 
-Opening up devices the reader owns: the IoT attack surface, electronics and bench safety, tools, identifying components, UART, JTAG and SWD, SPI and I2C flash, extracting and analysing firmware, emulation, MQTT and CoAP, and how to build secure IoT products.
+A course outline for the author’s review. Practical work is bounded to owned or explicitly authorized training labs.
 
-**Before this course:** Binary Exploitation.
+**Before this course:** See the course README and complete its prerequisites. Every lab uses synthetic data and records defensive observations.
 
 ## Chapter 1: The IoT Attack Surface
 
-1. What counts as IoT
-2. Device, cloud, and app: trust boundaries and data flows
-3. Exposed interfaces: radio, network, debug ports, USB
-4. Update and support lifetimes
-5. Threat modelling a device
-6. OWASP IoT Top 10 and ETSI EN 303 645
+1. device lifecycle
+2. trust boundaries and data flows
+3. exposed interfaces
+4. update and support lifetime
+5. threat modeling — inventory and ownership
 
 ## Chapter 2: Electronics Basics for Hackers
 
-1. Voltage, current, and resistance
-2. Digital logic levels: 3.3 V and 5 V
-3. Reading a schematic
+1. voltage and current
+2. digital logic levels
+3. UART voltage compatibility
 4. ESD and short-circuit safety
-5. A safe bench
+5. board power limits — safe bench setup
 
 ## Chapter 3: Hardware Lab Tools
 
-1. Multimeter and continuity
-2. USB-to-serial adapters
-3. Logic analysers and sampling
-4. Probes, clips, and grounding
-5. Soldering basics
+1. multimeter and continuity
+2. USB-to-serial adapter — logic analyzer sampling
+3. probes and ground — adapter driver checks
+4. safe tool storage
 
 ## Chapter 4: Identifying Components
 
-1. Board markings and datasheets
-2. Microcontrollers and SoCs
-3. Flash chips and packages
-4. Debug headers and test points
-5. Photographing and documenting a board
+1. board markings and datasheets
+2. MCU and flash packages
+3. debug headers — test points — pinout confidence
+4. photograph and document baseline
 
 ## Chapter 5: UART
 
-1. How UART works
-2. Finding TX, RX, and GND
-3. Finding the baud rate
-4. Boot logs and console access
-5. Disabling or restricting the console
+1. TX/RX/GND identification — baud-rate observation
+2. boot logs and console access
+3. authentication exposure
+4. firmware recovery risk
+5. disable or restrict console
 
 ## Chapter 6: JTAG and SWD
 
-1. What debug ports are for
-2. Finding JTAG and SWD pins
-3. OpenOCD
-4. Lock states and readout protection
-5. Debug fuses and lifecycle controls
+1. debug-port purpose — pin discovery limits
+2. device lock states
+3. authorized connection
+4. read-only identification
+5. lifecycle/debug fuse controls
 
 ## Chapter 7: SPI and I2C Flash
 
-1. SPI and I2C buses
-2. Identifying a flash chip
-3. Reading flash with a clip and flashrom
-4. Secrets stored in flash
-5. Encryption and secure boot as defences
+1. bus roles and addressing
+2. flash chip identification
+3. read-only capture
+4. contents and secrets risk — integrity hashes
+5. encryption and secure boot
 
 ## Chapter 8: Extracting Firmware
 
-1. Vendor update packages
-2. Backups from the device
-3. Serial and bootloader recovery
-4. Chip-off and its risks
-5. Verifying image hashes
+1. vendor update packages
+2. device backup methods
+3. serial recovery
+4. chip-off risk
+5. chain of custody
+6. verify image hash and source
 
 ## Chapter 9: Firmware Analysis With binwalk
 
-1. Signatures and entropy
-2. Extracting file systems
-3. Configuration and startup scripts
-4. Embedded secrets and keys
-5. Outdated components and SBOMs
-6. Comparing firmware versions
+1. file signatures and entropy
+2. filesystem extraction concepts
+3. firmware manifests
+4. embedded secrets and keys
+5. outdated component identification
+6. false-positive triage
 
 ## Chapter 10: Emulating Firmware
 
-1. Architecture and root file system
-2. QEMU user and system modes
-3. Firmadyne-style full emulation
-4. Network isolation
-5. Emulation gaps
+1. architecture and root filesystem
+2. QEMU user/system modes
+3. network isolation — emulation gaps
+4. simulated service behavior — document non-equivalence
 
 ## Chapter 11: IoT Protocols: MQTT and CoAP
 
-1. MQTT brokers, clients, and topics
-2. MQTT authentication, ACLs, and TLS
-3. Retained messages and wildcards
-4. CoAP methods and DTLS
-5. Capturing IoT traffic in the lab
-6. Zigbee and BLE in short
+1. broker and client roles
+2. topics and ACLs
+3. authentication and TLS
+4. retained messages
+5. CoAP methods and DTLS
+6. local traffic capture
 
 ## Chapter 12: Securing IoT Devices
 
-1. Secure boot
-2. Signed updates
-3. Unique device identity and credentials
-4. Least-privilege services
-5. SBOMs and patch policy
-6. Secure decommissioning
-7. Labelling schemes and regulation
+1. secure boot — signed update pipeline
+2. unique device identity
+3. least-privilege services
+4. SBOM and patch policy
+5. decommissioning
 
 ## Chapter 13: Practical Project: Assess a Lab Router
 
-1. Authorisation and scope
-2. Inventory of interfaces
-3. Firmware review
-4. Network services
-5. Prioritised findings
-6. Hardening and retest
+1. device authorization and scope
+2. inventory interfaces
+3. inspect firmware safely
+4. map network services
+5. prioritize findings
+6. hardening and retest

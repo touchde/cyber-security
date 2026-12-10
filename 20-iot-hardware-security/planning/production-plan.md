@@ -1,44 +1,37 @@
-# IoT and Hardware Hacking — Production Plan
+# IoT and Hardware Security — Production Plan
 
-How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
+An English, book-only course: one chapter per lesson and a full-book build after review. The author reviews the plans before lesson writing starts.
 
-**The learner:** finished Binary Exploitation (18). **Prerequisites:** The hardware list above, Docker Desktop, QEMU, binwalk.
+**Learner outcome:** The learner can inventory an owned device, inspect exposed interfaces and firmware safely, and produce a prioritized remediation plan.
 
 ## Teaching Style
 
-- **Owned devices only.**
-- **Safety at the bench.**
-- **Find, then fix.** Each weakness ends with the product fix.
-- **Photos and traces.**
+- Begin each lesson with scope, assumptions, and the lab boundary.
+- Explain the concept, demonstrate only against a controlled target, then interpret observable evidence.
+- Pair every offensive finding with detection, mitigation, cleanup, and a clear report.
+- Use synthetic names, accounts, keys, and data; no storyline or recurring characters.
+- Every command identifies where it runs (Mac, Kali VM, target VM, or container).
 
-## What Is Different in This Course
+## Lab and Tooling
 
-| Topic                | What it means for the lessons       |
-| -------------------- | ----------------------------------- |
-| **Checker language** | added when lesson 1 starts: scripts |
-| **Hardware**         | author-supplied                     |
+- **Lab:** Author-supplied ESP32, own router/camera, USB-serial adapter and logic analyzer; disconnect from production networks; no third-party device access.
+- **Tools:** esptool, binwalk, Ghidra, OpenOCD, logic analyzer, MQTT broker in a local container; versions checked at lesson start.
+- **Ports and names:** 59200–59209; containers use `cs-<short>-*`. Never touch unrelated containers or VMs.
+- **Capacity and dependencies:** plan for the machine/hardware listed in `EXAMPLE-DATA.md`; document a no-hardware or theory fallback where possible.
+
+## Scope Boundaries
+
+Only course-owned or explicitly authorized targets. Use offline challenge programs or synthetic data when a real-world technique would create unnecessary risk. No stealth, evasion, persistence, credential theft, public scanning, or deployable payloads outside a clearly isolated teaching simulation. Stop if lab isolation cannot be established.
 
 ## Milestones
 
-| Milestone | Lessons | Notes                                                                                        |
-| --------- | ------- | -------------------------------------------------------------------------------------------- |
-| 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 20 (scripts) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
-| 2         | —       | The full English book (`--book`), with `book/` front matter                                  |
-| 3         | —       | The author's review                                                                          |
+| Milestone | Work | Gate |
+|---|---|---|
+| 0 | Review outline, lesson grouping, sources, lab requirements, and safety boundaries | Author review before lessons |
+| 1 | Write English lessons and lab materials | Lesson checker, overlap check, reproducible evidence |
+| 2 | Build full book and front matter | Build succeeds and pages are readable |
+| 3 | Author review | Resolve requested changes before translation |
 
-## Decisions
+## Decisions to Verify at Lesson Start
 
-| Decision | Answer                                                                                              |
-| -------- | --------------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 0 lessons became 13 chapters with 71 topics (2026-12-10, for the author's review)       |
-| Lessons  | 4 lessons (21, 15, 16, 19 topics); book only                                                        |
-| Hardware | ESP32, a router or camera, serial adapter, SOIC clip, logic analyser                                |
-| Look     | New: theme `iot-hardware-security`, Plus Jakarta Sans and Share Tech Mono, a chapei dang veng cover |
-
-## Risks
-
-| Risk              | What we do                     |
-| ----------------- | ------------------------------ |
-| Damaging hardware | Cheap devices, safety rules    |
-| Firmware licences | Own devices and public updates |
+Tool versions, platform support, hardware availability, lab isolation, and source links are rechecked before hands-on writing. The book must remain independently followable; never assume output from a prior lesson.

@@ -1,15 +1,11 @@
 # Sources (Social Engineering and Physical Security)
 
-Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
+Planning references; verify current documentation and versions again when each lesson begins. Prefer primary standards and vendor documentation.
 
-| Tool or library | Version                    |
-| --------------- | -------------------------- |
-| GoPhish         | 0.12.1                     |
-| Mailpit         | check when lesson 3 starts |
+- NIST SP 800-50 Rev. 1, Building a Cybersecurity and Privacy Learning Program — https://csrc.nist.gov/pubs/sp/800/50/r1/final
+- CISA phishing guidance and resources — https://www.cisa.gov/topics/cyber-threats-and-advisories/phishing
+- CISA Secure Our World — https://www.cisa.gov/secure-our-world
+- DMARC.org — https://dmarc.org/
+- NIST SP 800-53 Rev. 5, Awareness and Training (AT) — https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
-- **Verizon DBIR**: https://www.verizon.com/business/resources/reports/dbir/
-- **CISA phishing guidance**: https://www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one
-- **DMARC**: https://dmarc.org/
-- **FBI IC3 BEC reports**: https://www.ic3.gov/
-- **NCSC phishing guidance**: https://www.ncsc.gov.uk/guidance/phishing
-- **GoPhish**: https://getgophish.com/
+- Shared project rules and lab data: [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md), [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md), [`GLOSSARY.md`](../../GLOSSARY.md).
