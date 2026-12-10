@@ -1,6 +1,6 @@
 # Secure Development and DevSecOps — Lesson Plan
 
-How the 15 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 15 lessons became 15 chapters with 60 topics, merged into 4 lessons.
+How the 15 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 15 chapters with 76 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,40 +25,47 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                              | Outline chapters | Topics |
-| --- | --------------------------------------------------- | ---------------- | ------ |
-| 1   | Ownership, Design, Threat Modelling, and Validation | 1, 2, 3, 4       | 16     |
-| 2   | Authentication, Secrets, Dependencies, and SBOMs    | 5, 6, 7, 8       | 16     |
-| 3   | SAST, DAST, CI/CD, and Code Review                  | 9, 10, 11, 12    | 16     |
-| 4   | Databases, the Lifecycle, and a Project             | 13, 14, 15       | 12     |
+| #   | Lesson                                  | Outline chapters | Topics |
+| --- | --------------------------------------- | ---------------- | ------ |
+| 1   | Ownership, Design, and Threat Modelling | 1, 2, 3          | 18     |
+| 2   | Validation, Authentication, and Secrets | 4, 5, 6          | 16     |
+| 3   | Dependencies, SBOMs, and SAST           | 7, 8, 9          | 15     |
+| 4   | DAST, CI/CD, and Code Review            | 10, 11, 12       | 13     |
+| 5   | Databases, the Lifecycle, and a Project | 13, 14, 15       | 14     |
 
-### Lesson 1 — Ownership, Design, Threat Modelling, and Validation (chapters 1, 2, 3, 4)
+### Lesson 1 — Ownership, Design, and Threat Modelling (chapters 1, 2, 3)
 
-Book sections: 1 Bugs that became breaches; 2 Shifting security left; 3 Security champions; 4 Secure by design; 5 Least privilege and defence in depth; 6 Fail safe and secure defaults; 7 Minimise attack surface; 8 Design patterns and anti-patterns; 9 Data flow diagrams; 10 STRIDE; 11 Rating and ranking threats; 12 Threat modelling in a sprint; 13 Validation strategies; 14 Encoding by context; 15 Parameterised queries; 16 Framework protections.
+Book sections: 1 Bugs that became breaches; 2 Shifting security left; 3 Security champions; 4 Secure by design and by default; 5 Least privilege; 6 Defence in depth; 7 Fail safe and secure defaults; 8 Minimise attack surface; 9 Separation of duties; 10 Complete mediation; 11 Design patterns and anti-patterns; 12 Why threat model; 13 Data flow diagrams and trust boundaries; 14 STRIDE; 15 Attack trees; 16 Rating and ranking threats; 17 Threat modelling in a sprint; 18 Tools: OWASP Threat Dragon.
 
-Steps: breaches caused by bugs; design principles applied to the notes app; a data flow diagram and STRIDE threats; validation and context encoding fixed in code.
+Steps: breaches caused by bugs; champions; secure by design; each design principle applied to the notes app; a data flow diagram with trust boundaries; STRIDE threats; an attack tree; ranking; Threat Dragon.
 
-### Lesson 2 — Authentication, Secrets, Dependencies, and SBOMs (chapters 5, 6, 7, 8)
+### Lesson 2 — Validation, Authentication, and Secrets (chapters 4, 5, 6)
 
-Book sections: 1 Password storage; 2 Passkeys and MFA; 3 Session tokens and cookies; 4 Authorisation checks in code; 5 Secrets in code and history; 6 Secret scanning with gitleaks; 7 Vaults and cloud secret managers; 8 Rotation; 9 Dependency risk; 10 Software composition analysis; 11 Typosquatting and dependency confusion; 12 Pinning and updating; 13 SBOM formats: SPDX and CycloneDX; 14 Generating SBOMs with Syft; 15 Signing with Sigstore cosign; 16 SLSA levels.
+Book sections: 1 Validation strategies: allow lists; 2 Validation at the boundary; 3 Encoding by context; 4 Parameterised queries; 5 Framework protections; 6 Password storage; 7 Passkeys and MFA; 8 Session tokens and cookies; 9 Authorisation checks in code; 10 Rate limiting; 11 Secrets in code and Git history; 12 Secret scanning with gitleaks; 13 Pre-commit hooks; 14 Vaults and cloud secret managers; 15 Rotation; 16 Secrets in CI.
 
-Steps: Argon2id password storage and passkeys; sessions and authorisation checks; a secret found in Git history with gitleaks and moved to a vault; SCA with OSV-Scanner; an SBOM with Syft and an image signed with cosign.
+Steps: allow-list validation at the boundary; context encoding; parameterised queries; framework protections; Argon2id password storage and passkeys; sessions and authorisation checks; rate limits; a secret found in Git history with gitleaks; a pre-commit hook; Vault; rotation; secrets in CI.
 
-### Lesson 3 — SAST, DAST, CI/CD, and Code Review (chapters 9, 10, 11, 12)
+### Lesson 3 — Dependencies, SBOMs, and SAST (chapters 7, 8, 9)
 
-Book sections: 1 How SAST works; 2 Semgrep and CodeQL; 3 Writing a custom rule; 4 Triage of findings; 5 How DAST works; 6 ZAP in automation; 7 Authenticated scans; 8 DAST against SAST; 9 Pipeline threats; 10 Security gates; 11 Protecting runners and tokens; 12 Reporting results to developers; 13 What to look for; 14 Review checklists; 15 Reviewing pull requests; 16 Giving useful feedback.
+Book sections: 1 Dependency risk; 2 Software composition analysis with OSV-Scanner; 3 Typosquatting and dependency confusion; 4 Pinning, lock files, and updates; 5 Dependabot and Renovate; 6 SBOM formats: SPDX and CycloneDX; 7 Generating SBOMs with Syft; 8 Signing with Sigstore cosign; 9 Provenance; 10 SLSA levels; 11 How SAST works; 12 Semgrep; 13 CodeQL; 14 Writing a custom rule; 15 Triage of findings.
 
-Steps: Semgrep and CodeQL with a custom rule; ZAP automation with authentication; a pipeline with gates; runner and token protection; a code review checklist used on a pull request.
+Steps: SCA with OSV-Scanner; typosquatting and dependency confusion explained; lock files; Renovate; an SBOM with Syft; an image signed with cosign; provenance and SLSA; Semgrep and CodeQL; a custom Semgrep rule; triage.
 
-### Lesson 4 — Databases, the Lifecycle, and a Project (chapters 13, 14, 15)
+### Lesson 4 — DAST, CI/CD, and Code Review (chapters 10, 11, 12)
 
-Book sections: 1 Database accounts and least privilege; 2 NoSQL injection and its fix; 3 Encryption and backups; 4 ORM pitfalls; 5 SSDLC models; 6 NIST SSDF and OWASP SAMM; 7 Metrics; 8 Rolling it out; 9 Threat model; 10 Fixes; 11 Pipeline; 12 Report.
+Book sections: 1 How DAST works; 2 ZAP in automation; 3 Authenticated scans; 4 DAST against SAST; 5 Pipeline threats; 6 Security gates; 7 Protecting runners; 8 Tokens and OIDC in CI; 9 Reporting results to developers; 10 What to look for; 11 Review checklists; 12 Reviewing pull requests; 13 Giving useful feedback.
 
-Steps: database least privilege and a NoSQL injection fixed; SSDF and SAMM; the project: the app threat modelled, fixed, and gated in CI with a report.
+Steps: ZAP automation with authentication; DAST against SAST; pipeline threats; gates; runner protection; OIDC tokens in CI; results reported in pull requests; a code review checklist used on a pull request.
+
+### Lesson 5 — Databases, the Lifecycle, and a Project (chapters 13, 14, 15)
+
+Book sections: 1 Database accounts and least privilege; 2 NoSQL injection and its fix; 3 Encryption at rest and in transit; 4 ORM pitfalls; 5 Migrations and backups; 6 SSDLC models; 7 NIST SSDF; 8 OWASP SAMM; 9 Metrics; 10 Rolling it out; 11 Threat model; 12 Fixes; 13 Pipeline; 14 Report.
+
+Steps: database least privilege; a NoSQL injection fixed; encryption; ORM pitfalls; migrations and backups; SSDF and SAMM; metrics; the project: the app threat modelled, fixed, and gated in CI with a report.
 
 ## Promises Between Lessons
 
 | Made in | Promise          | Kept in                                |
 | ------- | ---------------- | -------------------------------------- |
-| 11      | Web flaws        | 1                                      |
-| 2       | Container images | Container and Kubernetes Security (35) |
+| 11      | Web flaws        | 2                                      |
+| 3       | Container images | Container and Kubernetes Security (35) |

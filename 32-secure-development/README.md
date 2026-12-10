@@ -5,7 +5,7 @@ Building software that is hard to attack: secure design and threat modelling, va
 **Path:** Engineering
 **Before this course:** All Foundations courses and some programming.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 15 lessons became 15 chapters with 60 topics, merged into 4 lessons; one small app threat modelled and fixed lesson by lesson, with SCA, SBOMs, signing, SAST, DAST, and gates in CI. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 15 chapters with 76 topics, merged into 5 lessons; one small app threat modelled and fixed lesson by lesson, with SCA, SBOMs, signing, SAST, DAST, and gates in CI. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,9 +19,10 @@ Building software that is hard to attack: secure design and threat modelling, va
 
 ## Lessons
 
-| #   | Lesson                                              | Outline chapters | Topics | Status  |
-| --- | --------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Ownership, Design, Threat Modelling, and Validation | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Authentication, Secrets, Dependencies, and SBOMs    | 5, 6, 7, 8       | 16     | Planned |
-| 3   | SAST, DAST, CI/CD, and Code Review                  | 9, 10, 11, 12    | 16     | Planned |
-| 4   | Databases, the Lifecycle, and a Project             | 13, 14, 15       | 12     | Planned |
+| #   | Lesson                                  | Outline chapters | Topics | Status  |
+| --- | --------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Ownership, Design, and Threat Modelling | 1, 2, 3          | 18     | Planned |
+| 2   | Validation, Authentication, and Secrets | 4, 5, 6          | 16     | Planned |
+| 3   | Dependencies, SBOMs, and SAST           | 7, 8, 9          | 15     | Planned |
+| 4   | DAST, CI/CD, and Code Review            | 10, 11, 12       | 13     | Planned |
+| 5   | Databases, the Lifecycle, and a Project | 13, 14, 15       | 14     | Planned |

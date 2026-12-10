@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                            |
 | --------- | ------- | ---------------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 32 (Python and TypeScript tests) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                       |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                       |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                                      |
 | 3         | —       | The author's review                                                                                              |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 15 lessons became 15 chapters with 60 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (16, 16, 16, 12 topics); book only                                                   |
-| Tools    | Semgrep, CodeQL, gitleaks, Syft, cosign, ZAP, OSV-Scanner                                      |
-| Look     | New: theme `secure-development`, Inter Tight and Monaspace Argon, a Spean Praptos cover        |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 15 chapters with 76 topics (2026-12-10, for the author's review) |
+| Lessons  | 5 lessons (18, 16, 15, 13, 14 topics); book only                                              |
+| Tools    | Semgrep, CodeQL, gitleaks, Syft, cosign, ZAP, OSV-Scanner                                     |
+| Look     | New: theme `secure-development`, Inter Tight and Monaspace Argon, a Spean Praptos cover       |
 
 ## Risks
 
