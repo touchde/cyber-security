@@ -1,11 +1,19 @@
-# Sources (IoT and Hardware Security)
+# Sources (IoT and Hardware Hacking)
 
-Planning references; verify current documentation and versions again when each lesson begins. Prefer primary standards and vendor documentation.
+Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
 
-- NISTIR 8259A, IoT Device Cybersecurity Capability Core Baseline — https://csrc.nist.gov/pubs/ir/8259/a/final
-- OWASP Internet of Things Project — https://owasp.org/www-project-internet-of-things/
-- OWASP Firmware Security Testing Methodology — https://github.com/scriptingxss/owasp-fstm
-- Espressif ESP-IDF Security — https://docs.espressif.com/projects/esp-idf/en/stable/esp32/security/index.html
-- OpenOCD documentation — https://openocd.org/doc/
+| Tool or library | Version                    |
+| --------------- | -------------------------- |
+| binwalk         | check when lesson 3 starts |
+| OpenOCD         | check when lesson 2 starts |
+| flashrom        | check when lesson 2 starts |
+| Mosquitto       | check when lesson 4 starts |
+| QEMU            | check when lesson 3 starts |
 
-- Shared project rules and lab data: [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md), [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md), [`GLOSSARY.md`](../../GLOSSARY.md).
+- **OWASP IoT Top 10**: https://owasp.org/www-project-internet-of-things/
+- **ETSI EN 303 645**: https://www.etsi.org/technologies/consumer-iot-security
+- **NIST IR 8259A**: https://csrc.nist.gov/pubs/ir/8259/a/final
+- **binwalk**: https://github.com/ReFirmLabs/binwalk
+- **OpenOCD**: https://openocd.org/
+- **flashrom**: https://www.flashrom.org/
+- **MQTT**: https://mqtt.org/

@@ -1,61 +1,66 @@
 # Social Engineering and Physical Security — Lesson Plan
 
-The 13 outline chapters contain 65 distinct topics, grouped into 4 book lessons. Planned on 2026-12-10 for author review.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 69 topics, merged into 4 lessons.
 
-**Book only:** English `en/book.md` and course lab materials. No slides, scripts, or Khmer at this stage.
+**Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
-**Scope:** Every hands-on exercise is limited to the isolated course lab, synthetic data, and authorized systems. Each lesson pairs observations with detection, mitigation, cleanup, and reporting.
+**Who it is for:** someone who finished OSINT (10). The learner leaves able to explain why social engineering works; recognise phishing, BEC, vishing, smishing, pretexts, and deepfake scams; design verification processes; plan an ethical, consent-based simulation in a closed lab; enforce SPF, DKIM, and DMARC; review physical controls, badges, and locks; and build a reporting culture without blame.
+
+**Decisions (2026-12-10):**
+
+- **Defence-led:** every attack pattern is shown through real public examples and recognition cues, followed by the process or control that stops it.
+- **Simulations only in a closed lab:** GoPhish and Mailpit in `cs-social-*` (59160–59169), sending to made-up lab mailboxes; no credential collection; real organisational simulations need written authorisation, which the course shows as a template.
+- **Physical security as review:** walkthrough checklists of the reader's own workplace with permission; no bypass techniques.
+- **Real cases:** dated public BEC, vishing, and deepfake cases.
+- **No storyline and no characters:** each lesson stands alone; examples use the made-up organisations in `EXAMPLE-DATA.md`.
+
+**Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
+
+| Topic                | Taught in full in                     |
+| -------------------- | ------------------------------------- |
+| OSINT                | OSINT: Open-Source Intelligence (10)  |
+| Email infrastructure | Networking for Security (04)          |
+| Awareness programmes | Governance, Risk, and Compliance (41) |
+| Phishing response    | Incident Response (27)                |
+| Fraud and scams      | Fraud and Banking Security (38)       |
 
 ## Lessons
 
-| # | Lesson | Outline chapters | Topics |
-|---:|---|---|---:|
-| 1 | Human Factors and Manipulation | 1–3 | 14 |
-| 2 | Phishing Signals and Safe Simulations | 4–6 | 15 |
-| 3 | Email, Physical, and Synthetic-Media Risks | 7–10 | 21 |
-| 4 | Culture and Consent-Based Exercise | 11–13 | 15 |
+| #   | Lesson                                                   | Outline chapters | Topics |
+| --- | -------------------------------------------------------- | ---------------- | ------ |
+| 1   | People, Persuasion, and Phishing                         | 1, 2, 3          | 15     |
+| 2   | Targeted Fraud, Phone Scams, and Pretexts                | 4, 5, 6          | 15     |
+| 3   | Simulations, Email Authentication, and Physical Security | 7, 8, 9, 10      | 24     |
+| 4   | Deepfakes, Culture, and a Project                        | 11, 12, 13       | 15     |
 
-### Lesson 1 — Human Factors and Manipulation
+### Lesson 1 — People, Persuasion, and Phishing (chapters 1, 2, 3)
 
-This lesson covers:
-- **Chapter 1: The Human Side of Security** (4 topics): human factors and cognitive load — usable security, incentives and organizational context, avoid blame-based framing, reporting pathways — inclusive training.
-- **Chapter 2: Persuasion, Pressure, and Decision Making** (5 topics): authority and urgency cues, scarcity and reciprocity, familiarity and trust, stress and interruption — verification habits, supportive response design.
-- **Chapter 3: Phishing Patterns and Safe Recognition** (5 topics): sender and domain clues, links and attachments, credential prompts — QR phishing signals, reporting workflow, safe handling without opening.
+Book sections: 1 Why attackers target people; 2 Human factors and cognitive load; 3 Usable security; 4 Blame-free framing; 5 Social engineering in breach reports; 6 Cialdini's principles: authority, urgency, scarcity, reciprocity, liking, social proof; 7 Stress and interruption; 8 Building verification habits; 9 Kinds of phishing; 10 Sender and domain clues; 11 Links and lookalike domains; 12 Attachments; 13 Credential prompts and adversary-in-the-middle pages; 14 QR phishing; 15 Safe reporting without opening.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: breach reports on the human element; cognitive load and usable security; blame-free framing; Cialdini's principles with examples; stress and verification habits; kinds of phishing; sender, domain, link, attachment, credential-page, and QR clues in sample emails in Mailpit; safe reporting.
 
-### Lesson 2 — Phishing Signals and Safe Simulations
+### Lesson 2 — Targeted Fraud, Phone Scams, and Pretexts (chapters 4, 5, 6)
 
-This lesson covers:
-- **Chapter 4: Spear Phishing and Business Email Compromise Signals** (6 topics): pretext and context cues, invoice and payroll fraud, reply-chain abuse, payment-change verification, mailbox controls, incident escalation.
-- **Chapter 5: Vishing and Smishing Warning Signs** (4 topics): caller and sender spoofing, one-time-code theft patterns, callback verification — mobile link handling, carrier and device controls — reporting scripts.
-- **Chapter 6: Pretexts, Impersonation, and Verification** (5 topics): identity claims and borrowed authority, help-desk manipulation, independent verification channels, privacy-respecting checks, refusal support — escalation records.
+Book sections: 1 Targeting from public information; 2 Invoice and payroll fraud; 3 Reply-chain abuse; 4 Payment-change verification; 5 Mailbox rule and forwarding controls; 6 Escalation; 7 Caller ID and sender spoofing; 8 One-time-code theft; 9 Callback verification; 10 Mobile link handling; 11 Carrier and device controls; 12 Identity claims and borrowed authority; 13 Help desk manipulation; 14 Independent verification channels; 15 Supporting staff who refuse.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: targeting from public information; invoice, payroll, and reply-chain BEC cases; a payment-change verification process; mailbox rule controls; escalation; spoofed caller ID and SMS; one-time-code theft; callback verification; carrier and device controls; help desk verification and support for staff who refuse.
 
-### Lesson 3 — Email, Physical, and Synthetic-Media Risks
+### Lesson 3 — Simulations, Email Authentication, and Physical Security (chapters 7, 8, 9, 10)
 
-This lesson covers:
-- **Chapter 7: Consent and Design for Simulations** (6 topics): purpose and authorization, audience and timing, data minimization, no credential collection, accessibility and opt-outs, debrief and measurement.
-- **Chapter 8: Mail Authentication: SPF, DKIM, and DMARC** (6 topics): domain alignment, SPF evaluation limits, DKIM signatures, DMARC policy and reporting, staged enforcement, lookalike-domain monitoring.
-- **Chapter 9: Physical Security and Site Boundaries** (4 topics): zones and visitor controls — reception and escort procedures, sensitive information exposure, alarm and camera trade-offs, emergency egress — privacy and accessibility.
-- **Chapter 10: Badges, Tailgating, and Lock Controls** (5 topics): credential lifecycle, anti-passback and revocation, tailgating risks — door and lock grades, lost-badge response, authorized physical assessment.
+Book sections: 1 Purpose and authorisation; 2 Audience, timing, and ethics; 3 No credential collection; 4 Accessibility and opt-outs; 5 GoPhish in a closed lab; 6 Debrief and measurement; 7 SPF; 8 DKIM; 9 DMARC alignment and policies; 10 DMARC reports; 11 Staged enforcement; 12 BIMI and ARC in short; 13 Lookalike-domain monitoring; 14 Zones and layers; 15 Reception, visitors, and escorts; 16 Clean desk and screen privacy; 17 Cameras and alarms; 18 Emergency egress; 19 Badge technologies and their weaknesses; 20 Credential lifecycle and revocation; 21 Tailgating and mantraps; 22 Locks and their grades; 23 Lost-badge response; 24 Authorised physical assessments.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: authorisation and ethics for simulations; a template; GoPhish and Mailpit in a closed lab sending a harmless simulated email to made-up mailboxes with no credential collection; accessibility and opt-outs; debrief metrics; SPF, DKIM, and DMARC set up for a lab domain; DMARC reports read; staged enforcement; BIMI and ARC; lookalike-domain monitoring. Then: zones and layers drawn for Angkor Dental Clinic; reception, visitors, escorts, clean desk, cameras, alarms, and egress; badge technologies and their weaknesses in short; credential lifecycle; tailgating and mantraps; lock grades; lost-badge response; what an authorised physical assessment looks like on paper.
 
-### Lesson 4 — Culture and Consent-Based Exercise
+### Lesson 4 — Deepfakes, Culture, and a Project (chapters 11, 12, 13)
 
-This lesson covers:
-- **Chapter 11: Synthetic Media and AI-Enabled Scams** (5 topics): voice and video cloning signals, provenance and verification, deepfake limitations, payment and identity safeguards, incident response — employee support.
-- **Chapter 12: Reporting, Support, and Security Culture** (4 topics): psychological safety — easy reporting channels, response time and feedback, outcome measures — avoid click-shame metrics, continuous improvement.
-- **Chapter 13: Practical Project: Design a Consent-Based Exercise** (6 topics): written authorization, audience and scope, synthetic scenario, safety stop rules, measures and debrief, improvement plan.
+Book sections: 1 Voice and video cloning; 2 Real cases of deepfake fraud; 3 Verification and code words; 4 Payment safeguards; 5 Supporting targeted staff; 6 Psychological safety; 7 Easy reporting channels; 8 Feedback and response time; 9 Metrics that help and click-shame metrics that harm; 10 Continuous improvement; 11 Written authorisation; 12 Audience and scope; 13 A synthetic scenario; 14 Stop rules; 15 Measures, debrief, and an improvement plan.
 
-Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
+Steps: voice and video cloning explained; public deepfake fraud cases; code words and verification; payment safeguards; supporting staff; psychological safety, reporting channels, feedback, and metrics; the project: a consent-based exercise designed with authorisation, scope, a synthetic scenario, stop rules, and a debrief plan.
 
-## Cross-Course Boundaries
+## Promises Between Lessons
 
-| Topic | Full treatment |
-|---|---|
-| Foundational networking, operating systems, and scripting | Courses 02–07 |
-| Detection, incident response, and remediation operations | Courses 22–30 |
-| Course-specific deeper material | See the course README prerequisites and related courses |
+| Made in | Promise              | Kept in                               |
+| ------- | -------------------- | ------------------------------------- |
+| 10      | Public information   | 2                                     |
+| 4       | Awareness programmes | Governance, Risk, and Compliance (41) |
+| 2       | Payment fraud        | Fraud and Banking Security (38)       |

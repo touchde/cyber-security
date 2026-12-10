@@ -1,37 +1,44 @@
 # Red Teaming and Adversary Emulation — Production Plan
 
-An English, book-only course: one chapter per lesson and a full-book build after review. The author reviews the plans before lesson writing starts.
+How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
 
-**Learner outcome:** The learner can plan a threat-informed, authorized emulation, coordinate with defenders, measure detections, and report improvements.
+**The learner:** finished Active Directory Attack and Defense (14). **Prerequisites:** The course 08 lab, the course 25 SOC, Docker Desktop.
 
 ## Teaching Style
 
-- Begin each lesson with scope, assumptions, and the lab boundary.
-- Explain the concept, demonstrate only against a controlled target, then interpret observable evidence.
-- Pair every offensive finding with detection, mitigation, cleanup, and a clear report.
-- Use synthetic names, accounts, keys, and data; no storyline or recurring characters.
-- Every command identifies where it runs (Mac, Kali VM, target VM, or container).
+- **Authorised and planned.**
+- **Every behaviour detected.**
+- **Purple, not only red.**
+- **Reports that drive change.**
 
-## Lab and Tooling
+## What Is Different in This Course
 
-- **Lab:** Closed lab emulation with benign simulators and Atomic Red Team tests; no public C2, real credentials, stealth/evasion, or persistence on non-lab systems.
-- **Tools:** MITRE ATT&CK, Caldera in isolated lab if feasible, Atomic Red Team, Sysmon, Wazuh; tools reviewed for safe lab-only use.
-- **Ports and names:** 59210–59219; containers use `cs-<short>-*`. Never touch unrelated containers or VMs.
-- **Capacity and dependencies:** plan for the machine/hardware listed in `EXAMPLE-DATA.md`; document a no-hardware or theory fallback where possible.
-
-## Scope Boundaries
-
-Only course-owned or explicitly authorized targets. Use offline challenge programs or synthetic data when a real-world technique would create unnecessary risk. No stealth, evasion, persistence, credential theft, public scanning, or deployable payloads outside a clearly isolated teaching simulation. Stop if lab isolation cannot be established.
+| Topic                | What it means for the lessons         |
+| -------------------- | ------------------------------------- |
+| **Checker language** | added when lesson 1 starts: templates |
+| **Containers**       | `cs-red-*`                            |
 
 ## Milestones
 
-| Milestone | Work | Gate |
-|---|---|---|
-| 0 | Review outline, lesson grouping, sources, lab requirements, and safety boundaries | Author review before lessons |
-| 1 | Write English lessons and lab materials | Lesson checker, overlap check, reproducible evidence |
-| 2 | Build full book and front matter | Build succeeds and pages are readable |
-| 3 | Author review | Resolve requested changes before translation |
+| Milestone | Lessons | Notes                                                                                          |
+| --------- | ------- | ---------------------------------------------------------------------------------------------- |
+| 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 21 (templates) |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                     |
+| 2         | —       | The full English book (`--book`), with `book/` front matter                                    |
+| 3         | —       | The author's review                                                                            |
 
-## Decisions to Verify at Lesson Start
+## Decisions
 
-Tool versions, platform support, hardware availability, lab isolation, and source links are rechecked before hands-on writing. The book must remain independently followable; never assume output from a prior lesson.
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 13 chapters with 61 topics (2026-12-10, for the author's review) |
+| Lessons  | 4 lessons (16, 20, 14, 11 topics); book only                                                  |
+| Tools    | Caldera 5.3, Atomic Red Team, VECTR, ATT&CK Navigator                                         |
+| Look     | New: theme `red-teaming`, Chivo and Monaspace Krypton, a bokator cover                        |
+
+## Risks
+
+| Risk                       | What we do                         |
+| -------------------------- | ---------------------------------- |
+| Simulations change systems | Snapshots and safe tests           |
+| Misuse                     | Lab-only, no public infrastructure |

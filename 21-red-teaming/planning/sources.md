@@ -1,11 +1,16 @@
 # Sources (Red Teaming and Adversary Emulation)
 
-Planning references; verify current documentation and versions again when each lesson begins. Prefer primary standards and vendor documentation.
+Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
 
-- MITRE ATT&CK — https://attack.mitre.org/
-- MITRE ATT&CK Evaluations — https://attackevals.mitre.org/
-- Atomic Red Team documentation — https://www.atomicredteam.io/
-- NIST SP 800-115 — https://csrc.nist.gov/pubs/sp/800/115/final
-- CISA Red Team Assessment guidance — https://www.cisa.gov/resources-tools
+| Tool or library | Version                    |
+| --------------- | -------------------------- |
+| Caldera         | 5.3.0                      |
+| Atomic Red Team | check when lesson 2 starts |
+| VECTR           | check when lesson 3 starts |
 
-- Shared project rules and lab data: [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md), [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md), [`GLOSSARY.md`](../../GLOSSARY.md).
+- **MITRE ATT&CK**: https://attack.mitre.org/
+- **CTID Adversary Emulation Library**: https://github.com/center-for-threat-informed-defense/adversary_emulation_library
+- **MITRE Caldera**: https://caldera.mitre.org/
+- **Atomic Red Team**: https://github.com/redcanaryco/atomic-red-team
+- **VECTR**: https://vectr.io/
+- **TIBER-EU framework**: https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html
