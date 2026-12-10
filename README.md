@@ -38,52 +38,52 @@ The developer side of mobile security is in the mobile-development repository (c
 
 ## Progress
 
-| Topic                                                                             | Path                   | Lessons (draft) |   Outline   |    Written    |
-| --------------------------------------------------------------------------------- | ---------------------- | --------------: | :---------: | :-----------: |
-| [01. Security Fundamentals](01-security-fundamentals/)                            | Foundations            |              12 |     ✅      | ✅ All 12, en |
-| [02. How Computers Work](02-computer-fundamentals/)                               | Foundations            |              12 |     ✅      | ✅ All 12, en |
-| [03. Linux for Security](03-linux/)                                               | Foundations            |              13 |     ✅      | ✅ All 13, en |
-| [04. Networking for Security](04-networking/)                                     | Foundations            |               3 | 📝 expanded |      ⬜       |
-| [05. Windows and Active Directory Fundamentals](05-windows-active-directory/)     | Foundations            |               3 | 📝 expanded |      ⬜       |
-| [06. Scripting With Bash and PowerShell](06-scripting-bash-powershell/)           | Foundations            |               2 | 📝 expanded |      ⬜       |
-| [07. Python for Security](07-python-for-security/)                                | Foundations            |               3 | 📝 expanded |      ⬜       |
-| [08. Building a Home Lab](08-home-lab/)                                           | Foundations            |               2 | 📝 expanded |      ⬜       |
-| [09. Applied Cryptography](09-cryptography/)                                      | Foundations            |               3 | 📝 expanded |      ⬜       |
-| [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |               3 | 📝 expanded |      ⬜       |
-| [11. Web Application Security](11-web-application-security/)                      | Offensive              |               4 | 📝 expanded |      ⬜       |
-| [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |               3 | 📝 expanded |      ⬜       |
-| [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |              13 |     ⬜      |      ⬜       |
-| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |              14 |     ⬜      |      ⬜       |
-| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |              13 |     ⬜      |      ⬜       |
-| [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |              13 |     ⬜      |      ⬜       |
-| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |              14 |     ⬜      |      ⬜       |
-| [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |              14 |     ⬜      |      ⬜       |
-| [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |              12 |     ⬜      |      ⬜       |
-| [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |              13 |     ⬜      |      ⬜       |
-| [21. Red Teaming and Adversary Emulation](21-red-teaming/)                        | Offensive              |              13 |     ⬜      |      ⬜       |
-| [22. Network Defense and Security Architecture](22-network-defense/)              | Defensive              |               3 | 📝 expanded |      ⬜       |
-| [23. Endpoint and System Hardening](23-endpoint-hardening/)                       | Defensive              |               3 | 📝 expanded |      ⬜       |
-| [24. Vulnerability Management](24-vulnerability-management/)                      | Defensive              |               2 | 📝 expanded |      ⬜       |
-| [25. Security Operations (SOC)](25-security-operations/)                          | Defensive              |               3 | 📝 expanded |      ⬜       |
-| [26. Detection Engineering and Threat Hunting](26-detection-engineering/)         | Defensive              |               3 | 📝 expanded |      ⬜       |
-| [27. Incident Response](27-incident-response/)                                    | Defensive              |               3 | 📝 expanded |      ⬜       |
-| [28. Digital Forensics](28-digital-forensics/)                                    | Defensive              |               4 | 📝 expanded |      ⬜       |
-| [29. Malware Analysis](29-malware-analysis/)                                      | Defensive              |               4 | 📝 expanded |      ⬜       |
-| [30. Cyber Threat Intelligence](30-threat-intelligence/)                          | Defensive              |               2 | 📝 expanded |      ⬜       |
-| [31. Anonymity, Privacy, and the Dark Web](31-dark-web/)                          | Defensive              |               4 | 📝 expanded |      ⬜       |
-| [32. Secure Development and DevSecOps](32-secure-development/)                    | Engineering            |               4 | 📝 expanded |      ⬜       |
-| [33. Data Security and Backups](33-data-security/)                                | Engineering            |               2 | 📝 expanded |      ⬜       |
-| [34. Cloud Security](34-cloud-security/)                                          | Engineering            |               3 | 📝 expanded |      ⬜       |
-| [35. Container and Kubernetes Security](35-container-security/)                   | Engineering            |               3 | 📝 expanded |      ⬜       |
-| [36. Identity and Access Management](36-identity-access-management/)              | Engineering            |               2 | 📝 expanded |      ⬜       |
-| [37. OT and Industrial Control System Security](37-ot-ics-security/)              | Specialized and Career |               3 | 📝 expanded |      ⬜       |
-| [38. Fraud and Banking Security](38-fraud-banking-security/)                      | Specialized and Career |               3 | 📝 expanded |      ⬜       |
-| [39. Blockchain and Smart Contract Security](39-blockchain-security/)             | Specialized and Career |               3 | 📝 expanded |      ⬜       |
-| [40. AI Security](40-ai-security/)                                                | Specialized and Career |               3 | 📝 expanded |      ⬜       |
-| [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |               3 | 📝 expanded |      ⬜       |
-| [42. Security Careers and Certifications](42-career-certifications/)              | Specialized and Career |               2 | 📝 expanded |      ⬜       |
-| [43. Capstone and CTF Practice](43-capstone-ctf/)                                 | Specialized and Career |               2 | 📝 expanded |      ⬜       |
-| **Total: 43 courses**                                                             |                        |         **544** |             |               |
+| Topic                                                                             | Path                   | Lessons |   Outline   |    Written    |
+| --------------------------------------------------------------------------------- | ---------------------- | ------: | :---------: | :-----------: |
+| [01. Security Fundamentals](01-security-fundamentals/)                            | Foundations            |      12 |     ✅      | ✅ All 12, en |
+| [02. How Computers Work](02-computer-fundamentals/)                               | Foundations            |      12 |     ✅      | ✅ All 12, en |
+| [03. Linux for Security](03-linux/)                                               | Foundations            |      13 |     ✅      | ✅ All 13, en |
+| [04. Networking for Security](04-networking/)                                     | Foundations            |       3 | 📝 expanded |      ⬜       |
+| [05. Windows and Active Directory Fundamentals](05-windows-active-directory/)     | Foundations            |       3 | 📝 expanded |      ⬜       |
+| [06. Scripting With Bash and PowerShell](06-scripting-bash-powershell/)           | Foundations            |       2 | 📝 expanded |      ⬜       |
+| [07. Python for Security](07-python-for-security/)                                | Foundations            |       3 | 📝 expanded |      ⬜       |
+| [08. Building a Home Lab](08-home-lab/)                                           | Foundations            |       2 | 📝 expanded |      ⬜       |
+| [09. Applied Cryptography](09-cryptography/)                                      | Foundations            |       3 | 📝 expanded |      ⬜       |
+| [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |       3 | 📝 expanded |      ⬜       |
+| [11. Web Application Security](11-web-application-security/)                      | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |       3 | 📝 expanded |      ⬜       |
+| [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |      13 |     ⬜      |      ⬜       |
+| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |      14 |     ⬜      |      ⬜       |
+| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |      13 |     ⬜      |      ⬜       |
+| [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |      13 |     ⬜      |      ⬜       |
+| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |      14 |     ⬜      |      ⬜       |
+| [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |      14 |     ⬜      |      ⬜       |
+| [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |      12 |     ⬜      |      ⬜       |
+| [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |      13 |     ⬜      |      ⬜       |
+| [21. Red Teaming and Adversary Emulation](21-red-teaming/)                        | Offensive              |      13 |     ⬜      |      ⬜       |
+| [22. Network Defense and Security Architecture](22-network-defense/)              | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [23. Endpoint and System Hardening](23-endpoint-hardening/)                       | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [24. Vulnerability Management](24-vulnerability-management/)                      | Defensive              |       2 | 📝 expanded |      ⬜       |
+| [25. Security Operations (SOC)](25-security-operations/)                          | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [26. Detection Engineering and Threat Hunting](26-detection-engineering/)         | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [27. Incident Response](27-incident-response/)                                    | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [28. Digital Forensics](28-digital-forensics/)                                    | Defensive              |       4 | 📝 expanded |      ⬜       |
+| [29. Malware Analysis](29-malware-analysis/)                                      | Defensive              |       4 | 📝 expanded |      ⬜       |
+| [30. Cyber Threat Intelligence](30-threat-intelligence/)                          | Defensive              |       2 | 📝 expanded |      ⬜       |
+| [31. Anonymity, Privacy, and the Dark Web](31-dark-web/)                          | Defensive              |       4 | 📝 expanded |      ⬜       |
+| [32. Secure Development and DevSecOps](32-secure-development/)                    | Engineering            |       4 | 📝 expanded |      ⬜       |
+| [33. Data Security and Backups](33-data-security/)                                | Engineering            |       2 | 📝 expanded |      ⬜       |
+| [34. Cloud Security](34-cloud-security/)                                          | Engineering            |       3 | 📝 expanded |      ⬜       |
+| [35. Container and Kubernetes Security](35-container-security/)                   | Engineering            |       3 | 📝 expanded |      ⬜       |
+| [36. Identity and Access Management](36-identity-access-management/)              | Engineering            |       2 | 📝 expanded |      ⬜       |
+| [37. OT and Industrial Control System Security](37-ot-ics-security/)              | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [38. Fraud and Banking Security](38-fraud-banking-security/)                      | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [39. Blockchain and Smart Contract Security](39-blockchain-security/)             | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [40. AI Security](40-ai-security/)                                                | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [42. Security Careers and Certifications](42-career-certifications/)              | Specialized and Career |       2 | 📝 expanded |      ⬜       |
+| [43. Capstone and CTF Practice](43-capstone-ctf/)                                 | Specialized and Career |       2 | 📝 expanded |      ⬜       |
+| **Total: 43 courses**                                                             |                        | **246** |             |               |
 
 ## Current Work
 
