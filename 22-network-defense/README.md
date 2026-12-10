@@ -5,7 +5,7 @@ Designing and defending networks: secure design, firewalls and next-generation f
 **Path:** Defensive
 **Before this course:** All Foundations courses.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 70 topics, merged into 5 lessons; a zoned virtual network with OPNsense, Suricata, 802.1X, protective DNS, and honeypots, each control tested with harmless traffic. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 70 topics, merged into 4 lessons; a zoned virtual network with OPNsense, Suricata, 802.1X, protective DNS, and honeypots, each control tested with harmless traffic. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,10 +19,9 @@ Designing and defending networks: secure design, firewalls and next-generation f
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics | Status  |
-| --- | -------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Design, Firewalls, and Segmentation          | 1, 2, 3          | 18     | Planned |
-| 2   | IDS, IPS, and Remote Access                  | 4, 5             | 12     | Planned |
-| 3   | Zero Trust, DNS, and Gateways                | 6, 7, 8          | 16     | Planned |
-| 4   | Access Control, Devices, DDoS, and Deception | 9, 10, 11, 12    | 19     | Planned |
-| 5   | Project: Design and Defend the Lab Network   | 13               | 5      | Planned |
+| #   | Lesson                                                  | Outline chapters  | Topics | Status  |
+| --- | ------------------------------------------------------- | ----------------- | ------ | ------- |
+| 1   | Design, Firewalls, and Segmentation                     | 1, 2, 3           | 18     | Planned |
+| 2   | IDS, IPS, and Remote Access                             | 4, 5              | 12     | Planned |
+| 3   | Zero Trust, DNS, and Gateways                           | 6, 7, 8           | 16     | Planned |
+| 4   | Access Control, Devices, DDoS, Deception, and a Project | 9, 10, 11, 12, 13 | 24     | Planned |

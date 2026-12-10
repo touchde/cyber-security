@@ -1,6 +1,6 @@
 # Network Defense and Security Architecture — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 70 topics, merged into 5 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 70 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,13 +25,12 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics |
-| --- | -------------------------------------------- | ---------------- | ------ |
-| 1   | Design, Firewalls, and Segmentation          | 1, 2, 3          | 18     |
-| 2   | IDS, IPS, and Remote Access                  | 4, 5             | 12     |
-| 3   | Zero Trust, DNS, and Gateways                | 6, 7, 8          | 16     |
-| 4   | Access Control, Devices, DDoS, and Deception | 9, 10, 11, 12    | 19     |
-| 5   | Project: Design and Defend the Lab Network   | 13               | 5      |
+| #   | Lesson                                                  | Outline chapters  | Topics |
+| --- | ------------------------------------------------------- | ----------------- | ------ |
+| 1   | Design, Firewalls, and Segmentation                     | 1, 2, 3           | 18     |
+| 2   | IDS, IPS, and Remote Access                             | 4, 5              | 12     |
+| 3   | Zero Trust, DNS, and Gateways                           | 6, 7, 8           | 16     |
+| 4   | Access Control, Devices, DDoS, Deception, and a Project | 9, 10, 11, 12, 13 | 24     |
 
 ### Lesson 1 — Design, Firewalls, and Segmentation (chapters 1, 2, 3)
 
@@ -51,17 +50,11 @@ Book sections: 1 Zero trust principles; 2 NIST SP 800-207; 3 Identity-aware prox
 
 Steps: zero trust principles and NIST SP 800-207; an identity-aware proxy (Pomerium or oauth2-proxy) in front of an internal app; device posture; a roadmap from VPN; protective DNS with Unbound, DNSSEC validation, encrypted DNS policy, and a tunnelling sample spotted; DMARC enforced in Mailpit; a web proxy with URL filtering.
 
-### Lesson 4 — Access Control, Devices, DDoS, and Deception (chapters 9, 10, 11, 12)
+### Lesson 4 — Access Control, Devices, DDoS, Deception, and a Project (chapters 9, 10, 11, 12, 13)
 
-Book sections: 1 802.1X on wired networks; 2 RADIUS with FreeRADIUS; 3 MAC authentication bypass and its risks; 4 Guest and IoT networks; 5 Posture checks; 6 Management planes; 7 Secure protocols and AAA; 8 Firmware updates; 9 Configuration backups; 10 Device benchmarks; 11 Kinds of DDoS; 12 Rate limiting and SYN cookies; 13 Upstream and CDN protection; 14 A DDoS response plan; 15 Why deception works; 16 Low-interaction honeypots; 17 OpenCanary; 18 Canary tokens; 19 Alerting on deception.
+Book sections: 1 802.1X on wired networks; 2 RADIUS with FreeRADIUS; 3 MAC authentication bypass and its risks; 4 Guest and IoT networks; 5 Posture checks; 6 Management planes; 7 Secure protocols and AAA; 8 Firmware updates; 9 Configuration backups; 10 Device benchmarks; 11 Kinds of DDoS; 12 Rate limiting and SYN cookies; 13 Upstream and CDN protection; 14 A DDoS response plan; 15 Why deception works; 16 Low-interaction honeypots; 17 OpenCanary; 18 Canary tokens; 19 Alerting on deception; 20 Requirements; 21 The design; 22 Building it; 23 Testing every control; 24 The design document.
 
-Steps: 802.1X with FreeRADIUS and the MAC bypass risk; guest and IoT networks; a device's management plane locked down, AAA, firmware, and backups; SYN cookies and rate limits; a DDoS plan; OpenCanary and a canary token alerting.
-
-### Lesson 5 — Project: Design and Defend the Lab Network (chapter 13)
-
-Book sections: 1 Requirements; 2 The design; 3 Building it; 4 Testing every control; 5 The design document.
-
-Steps: the project: requirements, a design, the build, every control tested with harmless traffic, and a design document.
+Steps: 802.1X with FreeRADIUS and the MAC bypass risk; guest and IoT networks; a device's management plane locked down, AAA, firmware, and backups; SYN cookies and rate limits; a DDoS plan; OpenCanary and a canary token alerting. The project: requirements, a design, the build, every control tested with harmless traffic, and a design document.
 
 ## Promises Between Lessons
 
