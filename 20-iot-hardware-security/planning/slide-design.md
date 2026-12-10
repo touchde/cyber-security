@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: the chapei, a 
 | Code panels | Dark wood `#1B1612` with green keywords, sand strings, light blue types                                                                                                                                                          |
 | Wire output | `console` blocks with a green left edge                                                                                                                                                                                          |
 | Fonts       | **Plus Jakarta Sans** (text) and **Share Tech Mono** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | Chapei dang veng (`assets/photos/chapei-dang-veng-commons.jpg`; check its credit)                                                                                                                                                |
+| Book cover  | Chapei dang veng (`assets/photos/chapei-dang-veng-mcfa.jpg`; check its credit)                                                                                                                                                |
 
 ## Diagrams
 

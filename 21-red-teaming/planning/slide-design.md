@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: bokator, a mar
 | Code panels | Dark `#181415` with blue keywords, pale green strings, sand types                                                                                                                                                      |
 | Wire output | `console` blocks with a blue left edge                                                                                                                                                                                 |
 | Fonts       | **Chivo** (text) and **Monaspace Krypton** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | Bokator (`assets/photos/bokator-commons.jpg`; check its credit)                                                                                                                                                        |
+| Book cover  | Bokator (`assets/photos/bokator-mcfa.jpg`; check its credit)                                                                                                                                                        |
 
 ## Diagrams
 

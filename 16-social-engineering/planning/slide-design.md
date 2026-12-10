@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: masked dance t
 | Code panels | Stage dark `#191517` with gold keywords, pale green strings, light blue types                                                                                                                                    |
 | Wire output | `console` blocks with a gold left edge                                                                                                                                                                           |
 | Fonts       | **Karla** (text) and **Inconsolata** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | Lkhon khol masked dance (`assets/photos/lkhon-khol-commons.jpg`; check its credit)                                                                                                                               |
+| Book cover  | Lkhon khol masked dance (`assets/photos/lkhon-khol-mcfa.jpg`; check its credit)                                                                                                                               |
 
 ## Diagrams
 
