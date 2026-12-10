@@ -46,7 +46,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [04. Networking for Security](04-networking/)                                     | Foundations            |               3 | 📝 expanded |      ⬜       |
 | [05. Windows and Active Directory Fundamentals](05-windows-active-directory/)     | Foundations            |               3 | 📝 expanded |      ⬜       |
 | [06. Scripting With Bash and PowerShell](06-scripting-bash-powershell/)           | Foundations            |               2 | 📝 expanded |      ⬜       |
-| [07. Python for Security](07-python-for-security/)                                | Foundations            |              14 |     ⬜      |      ⬜       |
+| [07. Python for Security](07-python-for-security/)                                | Foundations            |               3 | 📝 expanded |      ⬜       |
 | [08. Building a Home Lab](08-home-lab/)                                           | Foundations            |              10 |     ⬜      |      ⬜       |
 | [09. Applied Cryptography](09-cryptography/)                                      | Foundations            |              15 |     ⬜      |      ⬜       |
 | [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |              14 |     ⬜      |      ⬜       |

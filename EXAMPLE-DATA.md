@@ -41,3 +41,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | ----------------- | ---------------------------- | ----------------------------------------------------------- |
 | 04 Networking     | 59040 CoreDNS, 59041 Mailpit | VMs `net-1`, `net-2`, `net-gw`; `cs-net-dns`, `cs-net-mail` |
 | 05 Windows and AD | none (VMs only)              | VMs `win-1` (UTM), `dc-1` (Multipass)                       |
+| 07 Python         | 59070–59079 lab services     | `cs-py-*`                                                   |

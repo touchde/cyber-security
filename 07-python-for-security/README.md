@@ -1,31 +1,26 @@
 # Python for Security
 
-Python as a security tool: parsing text and logs, talking to networks and APIs, and writing small scanners and analyzers.
+Python as a security tool: the language from first programs to modules, then parsing text and logs with regular expressions, command-line tools, sockets, HTTP and APIs, hashing and encoding, and writing small scanners and analyzers for your own lab.
 
 **Path:** Foundations
 **Before this course:** Scripting With Bash and PowerShell.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons; Python 3.14 with uv for security tasks, ending with a scanner, a log analyzer, and a tested toolkit used only on lab services. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | Python Setup and First Programs | Planned |
-| 2 | Data Types and Control Flow | Planned |
-| 3 | Functions and Modules | Planned |
-| 4 | Files and Text Parsing | Planned |
-| 5 | Regular Expressions | Planned |
-| 6 | Command-Line Tools With argparse and subprocess | Planned |
-| 7 | Sockets and Network Programming | Planned |
-| 8 | HTTP With requests | Planned |
-| 9 | Parsing Logs | Planned |
-| 10 | Hashing and Encoding | Planned |
-| 11 | Automating Tasks With APIs | Planned |
-| 12 | Writing a Port Scanner | Planned |
-| 13 | Writing a Log Analyzer | Planned |
-| 14 | Practical Project: A Small Security Toolkit | Planned |
+| #   | Lesson                                      | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Python Basics for Security Work             | 1, 2, 3, 4, 5    | 20     | Planned |
+| 2   | Tools, Networks, HTTP, Logs, and Hashes     | 6, 7, 8, 9, 10   | 20     | Planned |
+| 3   | APIs, a Scanner, an Analyzer, and a Toolkit | 11, 12, 13, 14   | 16     | Planned |
