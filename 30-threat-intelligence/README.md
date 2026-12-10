@@ -5,7 +5,7 @@ Turning information about attackers into decisions: the intelligence lifecycle, 
 **Path:** Defensive
 **Before this course:** Security Operations.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; public sources only, the lifecycle from requirements, MISP and STIX sharing, careful attribution, and intelligence fed into detections. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 54 topics, merged into 4 lessons; public sources only, the lifecycle from requirements, MISP and STIX sharing, careful attribution, and intelligence fed into detections. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,7 +19,9 @@ Turning information about attackers into decisions: the intelligence lifecycle, 
 
 ## Lessons
 
-| #   | Lesson                                                     | Outline chapters  | Topics | Status  |
-| --- | ---------------------------------------------------------- | ----------------- | ------ | ------- |
-| 1   | Intelligence, the Lifecycle, Indicators, and Sources       | 1, 2, 3, 4        | 16     | Planned |
-| 2   | Actors, ATT&CK, Sharing, Reports, Detection, and a Project | 5, 6, 7, 8, 9, 10 | 24     | Planned |
+| #   | Lesson                            | Outline chapters | Topics | Status  |
+| --- | --------------------------------- | ---------------- | ------ | ------- |
+| 1   | Intelligence and the Lifecycle    | 1, 2             | 13     | Planned |
+| 2   | Indicators, TTPs, and Sources     | 3, 4             | 12     | Planned |
+| 3   | Actors, ATT&CK, and Sharing       | 5, 6, 7          | 15     | Planned |
+| 4   | Reports, Detection, and a Project | 8, 9, 10         | 14     | Planned |

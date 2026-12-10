@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                |
 | --------- | ------- | ---------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 30 (Python and STIX) |
-| 1         | 1–2     | **English book, all lessons**, each checked (0 errors) and overlap-checked                           |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                           |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                          |
 | 3         | —       | The author's review                                                                                  |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 10 lessons became 10 chapters with 40 topics (2026-12-10, for the author's review) |
-| Lessons  | 2 lessons (16, 24 topics); book only                                                           |
-| Tools    | MISP, STIX 2.1, ATT&CK Navigator                                                               |
-| Look     | New: theme `threat-intelligence`, Albert Sans and Reddit Mono, a National Library cover        |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 10 chapters with 54 topics (2026-12-10, for the author's review) |
+| Lessons  | 4 lessons (13, 12, 15, 14 topics); book only                                                  |
+| Tools    | MISP, STIX 2.1, ATT&CK Navigator                                                              |
+| Look     | New: theme `threat-intelligence`, Albert Sans and Reddit Mono, a National Library cover       |
 
 ## Risks
 
