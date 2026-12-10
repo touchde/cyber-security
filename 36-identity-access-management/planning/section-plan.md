@@ -1,6 +1,6 @@
 # Identity and Access Management — Lesson Plan
 
-How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons.
+How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 56 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -24,26 +24,40 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                                 | Outline chapters | Topics |
-| --- | ------------------------------------------------------ | ---------------- | ------ |
-| 1   | Identity, MFA, Passkeys, SAML, and OIDC                | 1, 2, 3, 4, 5    | 20     |
-| 2   | Authorisation, PAM, Zero Trust, Attacks, and a Project | 6, 7, 8, 9, 10   | 20     |
+| #   | Lesson                             | Outline chapters | Topics |
+| --- | ---------------------------------- | ---------------- | ------ |
+| 1   | Identity, MFA, and Passkeys        | 1, 2, 3          | 18     |
+| 2   | SAML and OpenID Connect            | 4, 5             | 12     |
+| 3   | Authorisation, PAM, and Zero Trust | 6, 7, 8          | 15     |
+| 4   | Identity Attacks and a Project     | 9, 10            | 11     |
 
-### Lesson 1 — Identity, MFA, Passkeys, SAML, and OIDC (chapters 1, 2, 3, 4, 5)
+### Lesson 1 — Identity, MFA, and Passkeys (chapters 1, 2, 3)
 
-Book sections: 1 Why identity matters more than networks; 2 Identity lifecycle: joiner, mover, leaver; 3 Directories and identity providers; 4 Identity in breach reports; 5 Knowledge, possession, and inherence; 6 OTP, push, and SMS; 7 MFA fatigue and phishing-resistant MFA; 8 Rolling out MFA; 9 How WebAuthn works; 10 Platform and roaming authenticators; 11 Passkey sync and recovery; 12 Adding passkeys to an app; 13 How SAML works; 14 Assertions and signatures; 15 Setting up SAML with Keycloak; 16 SAML pitfalls; 17 OAuth roles and flows; 18 Authorization code with PKCE; 19 OpenID Connect ID tokens; 20 OAuth 2.1 and security best practice.
+Book sections: 1 Why identity matters more than networks; 2 The identity lifecycle: joiner, mover, leaver; 3 Directories and identity providers; 4 Provisioning with SCIM; 5 Identity in breach reports; 6 Knowledge, possession, and inherence; 7 One-time passwords: TOTP and HOTP; 8 Push notifications and number matching; 9 SMS and its weaknesses; 10 MFA fatigue; 11 Phishing-resistant MFA; 12 Rolling out MFA; 13 How WebAuthn works; 14 Platform and roaming authenticators; 15 Registration and authentication ceremonies; 16 Passkey sync and recovery; 17 Attestation; 18 Adding passkeys to an app.
 
-Steps: the identity lifecycle for Sokha Logistics; MFA factors compared; MFA fatigue and phishing-resistant options; WebAuthn passkeys added to a small app; Keycloak as an identity provider; SAML SSO for one app; OIDC with PKCE for another; tokens decoded and validated.
+Steps: the identity lifecycle for Sokha Logistics; directories and IdPs; SCIM provisioning; MFA factors compared; TOTP set up; push with number matching; SMS weaknesses; MFA fatigue; phishing-resistant options; a rollout plan; WebAuthn ceremonies; passkeys added to a small app with Touch ID; sync, recovery, and attestation.
 
-### Lesson 2 — Authorisation, PAM, Zero Trust, Attacks, and a Project (chapters 6, 7, 8, 9, 10)
+### Lesson 2 — SAML and OpenID Connect (chapters 4, 5)
 
-Book sections: 1 RBAC; 2 ABAC and ReBAC; 3 Policy engines: OPA and Cedar; 4 Access reviews; 5 Privileged accounts; 6 Just-in-time access; 7 Session recording; 8 Break-glass accounts; 9 Zero trust for identity; 10 Conditional access; 11 Device trust; 12 A roadmap; 13 Credential stuffing and password spraying; 14 Phishing and token theft; 15 Consent phishing and OAuth abuse; 16 Detecting and stopping identity attacks; 17 Requirements; 18 Keycloak setup; 19 Apps and policies; 20 Report.
+Book sections: 1 How SAML works; 2 Assertions and signatures; 3 IdP-initiated and SP-initiated flows; 4 Setting up SAML with Keycloak; 5 SAML pitfalls; 6 OAuth roles; 7 Authorization code with PKCE; 8 Client credentials; 9 Access, refresh, and ID tokens; 10 Token validation; 11 Scopes and consent; 12 OAuth 2.1 and RFC 9700.
 
-Steps: RBAC and ABAC with OPA; access reviews; just-in-time admin and break-glass; conditional access rules; identity attacks recognised in Keycloak events and stopped; the project: SSO and MFA for the company with a report.
+Steps: Keycloak as an IdP; SAML SSO for one app with signed assertions; IdP- and SP-initiated flows; pitfalls; OIDC with PKCE for another app; client credentials; tokens decoded and validated; scopes and consent; RFC 9700 recommendations.
+
+### Lesson 3 — Authorisation, PAM, and Zero Trust (chapters 6, 7, 8)
+
+Book sections: 1 RBAC; 2 ABAC; 3 ReBAC; 4 Policy engines: OPA and Cedar; 5 Access reviews; 6 Privileged accounts; 7 Vaulting credentials; 8 Just-in-time access; 9 Session recording; 10 Break-glass accounts; 11 Zero trust for identity; 12 Conditional access; 13 Device trust; 14 Continuous evaluation; 15 A roadmap.
+
+Steps: RBAC, ABAC, and ReBAC with OPA and Cedar; an access review; vaulted credentials; just-in-time admin; session recording; break-glass; conditional access rules; device trust; continuous evaluation; a roadmap.
+
+### Lesson 4 — Identity Attacks and a Project (chapters 9, 10)
+
+Book sections: 1 Credential stuffing and password spraying; 2 Phishing and adversary-in-the-middle kits; 3 Token and session theft; 4 Consent phishing and OAuth abuse; 5 Help desk social engineering; 6 Detecting and stopping identity attacks; 7 Requirements; 8 Keycloak setup; 9 Apps and policies; 10 Testing; 11 Report.
+
+Steps: identity attacks from public reports recognised in Keycloak events and stopped: spraying, AitM kits, token theft, consent phishing, and help desk social engineering; the project: SSO and MFA for the company, tested and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                | Kept in                                        |
 | ------- | ---------------------- | ---------------------------------------------- |
 | 32      | Authentication in code | 1                                              |
-| 2       | Zero trust             | Network Defense and Security Architecture (22) |
+| 3       | Zero trust             | Network Defense and Security Architecture (22) |
