@@ -9,7 +9,7 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for
 | 0.1 | ✅     | Outline (13 chapters, 52 topics), 3 lessons; planning files (2026-12-10)                                                                                                   |
 | 0.2 | ⬜     | **The author's review of the outline and plans. Stop**                                                                                                                     |
 | 0.3 | ✅     | Zones, OPNsense VM, and ports 59220–59224 in `EXAMPLE-DATA.md`                                                                                                             |
-| 0.4 | ⬜     | The look: theme `network-defense` in `tools/course_themes.py`, Urbanist and Intel One Mono, a Material Symbols mark (`security`), the cover                                |
+| 0.4 | ⬜     | The look: theme `network-defense` in `tools/course_themes.py`, Noto Sans and Noto Sans Mono, a Material Symbols mark (`security`), the cover                                |
 | 0.5 | ⬜     | Checker: add `22-network-defense` to `COURSE_LANGUAGE` in `tools/check_lesson.py` (configuration files linted where tools exist; Suricata rules tested with `suricata -T`) |
 
 ## Milestone 1 — English

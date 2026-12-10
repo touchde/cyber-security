@@ -35,7 +35,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Outline  | The draft's 13 lessons became 13 chapters with 52 topics (2026-12-10, for the author's review) |
 | Lessons  | 3 lessons (16, 20, 16 topics); book only                                                       |
 | Lab      | OPNsense, Suricata 8, FreeRADIUS, Unbound, OpenCanary                                          |
-| Look     | New: theme `network-defense`, Urbanist and Intel One Mono, a Terrace of the Elephants cover    |
+| Look     | New: theme `network-defense`, Noto Sans and Noto Sans Mono, a Terrace of the Elephants cover    |
 
 ## Risks
 
