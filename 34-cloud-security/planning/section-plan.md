@@ -1,6 +1,6 @@
 # Cloud Security — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 67 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,33 +25,40 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                                | Outline chapters  | Topics |
-| --- | ----------------------------------------------------- | ----------------- | ------ |
-| 1   | Shared Responsibility, IAM, Storage, and Networks     | 1, 2, 3, 4        | 16     |
-| 2   | Logging, Secrets, Misconfigurations, and Attack Paths | 5, 6, 7, 8        | 16     |
-| 3   | IaC, CSPM, Serverless, Response, and a Project        | 9, 10, 11, 12, 13 | 20     |
+| #   | Lesson                                         | Outline chapters  | Topics |
+| --- | ---------------------------------------------- | ----------------- | ------ |
+| 1   | Shared Responsibility and IAM                  | 1, 2              | 13     |
+| 2   | Storage, Networks, and Logging                 | 3, 4, 5           | 18     |
+| 3   | Secrets, Misconfigurations, and Attack Paths   | 6, 7, 8           | 14     |
+| 4   | IaC, CSPM, Serverless, Response, and a Project | 9, 10, 11, 12, 13 | 22     |
 
-### Lesson 1 — Shared Responsibility, IAM, Storage, and Networks (chapters 1, 2, 3, 4)
+### Lesson 1 — Shared Responsibility and IAM (chapters 1, 2)
 
-Book sections: 1 IaaS, PaaS, and SaaS; 2 The shared responsibility model; 3 Accounts, subscriptions, and projects; 4 Organisation structure and guardrails; 5 Users, roles, and policies; 6 Least privilege and policy analysis; 7 Federation and SSO; 8 Workload identities; 9 Buckets and blobs; 10 Public access controls; 11 Encryption and object lock; 12 Pre-signed URLs; 13 VPCs and subnets; 14 Security groups and NACLs; 15 Private endpoints; 16 Egress control.
+Book sections: 1 IaaS, PaaS, and SaaS; 2 Regions and availability zones; 3 The shared responsibility model; 4 Accounts, subscriptions, and projects; 5 Organisation structure and guardrails; 6 AWS, Azure, and Google Cloud compared; 7 Users, groups, and roles; 8 Policies and how they are evaluated; 9 Least privilege and IAM Access Analyzer; 10 Federation and SSO; 11 Workload identities; 12 Root accounts and break-glass access; 13 MFA everywhere.
 
-Steps: shared responsibility table; an AWS organisation with guardrails; IAM policies written and analysed; storage public access blocked and object lock; a VPC with private subnets and egress control.
+Steps: service models; regions; the shared responsibility table; an AWS organisation with guardrails; Azure and GCP equivalents; IAM users, groups, and roles; policy evaluation; IAM Access Analyzer; federation and SSO; workload identities; root and break-glass; MFA.
 
-### Lesson 2 — Logging, Secrets, Misconfigurations, and Attack Paths (chapters 5, 6, 7, 8)
+### Lesson 2 — Storage, Networks, and Logging (chapters 3, 4, 5)
 
-Book sections: 1 CloudTrail, Activity Log, and Audit Logs; 2 Flow logs; 3 GuardDuty, Defender for Cloud, and SCC; 4 Alerts that matter; 5 KMS and key policies; 6 Secrets Manager and Key Vault; 7 Rotation; 8 Keys in code and images; 9 Public storage; 10 Over-privileged roles; 11 Open management ports; 12 Missing logging; 13 How cloud breaches happen in public reports; 14 Leaked keys and what they allow; 15 Privilege escalation paths in IAM; 16 Detecting and blocking each path.
+Book sections: 1 Buckets and blobs; 2 Block Public Access; 3 Bucket policies; 4 Encryption; 5 Object lock and versioning; 6 Pre-signed URLs; 7 VPCs and subnets; 8 Security groups; 9 Network ACLs; 10 Private endpoints; 11 Egress control; 12 Web application firewalls; 13 CloudTrail, Activity Log, and Audit Logs; 14 Flow logs; 15 Config and resource history; 16 GuardDuty, Defender for Cloud, and SCC; 17 Alerts that matter; 18 Central log accounts.
 
-Steps: CloudTrail and flow logs on, GuardDuty findings from sample events; KMS key policies and Secrets Manager rotation; misconfigurations found with Prowler; breach patterns from public reports and a training scenario in the reader's sandbox, each with detection and fix.
+Steps: Block Public Access, bucket policies, encryption, object lock, and pre-signed URLs; a VPC with private subnets, security groups, NACLs, private endpoints, egress control, and a WAF; CloudTrail, flow logs, and Config on; GuardDuty findings from sample events; a central log account.
 
-### Lesson 3 — IaC, CSPM, Serverless, Response, and a Project (chapters 9, 10, 11, 12, 13)
+### Lesson 3 — Secrets, Misconfigurations, and Attack Paths (chapters 6, 7, 8)
 
-Book sections: 1 Terraform and OpenTofu; 2 Scanning IaC with Checkov and Trivy; 3 Policy as code; 4 State file security; 5 What CSPM does; 6 Prowler and ScoutSuite; 7 CIS cloud benchmarks; 8 Fixing at scale; 9 Functions and their permissions; 10 Event injection; 11 Dependencies in functions; 12 Monitoring functions; 13 Preparing accounts for response; 14 Containing a compromised key; 15 Collecting cloud evidence; 16 Recovery; 17 Baseline review; 18 Fixes as code; 19 Monitoring; 20 Report.
+Book sections: 1 KMS and key policies; 2 Secrets Manager and Key Vault; 3 Rotation; 4 Keys in code and images; 5 Public storage; 6 Over-privileged roles; 7 Open management ports; 8 Missing logging; 9 Unencrypted resources; 10 Exposed metadata services; 11 How cloud breaches happen in public reports; 12 Leaked keys and what they allow; 13 Privilege escalation paths in IAM; 14 Detecting and blocking each path.
 
-Steps: OpenTofu code scanned with Checkov; policy as code; CSPM with Prowler and ScoutSuite; a Lambda function's permissions and dependencies; a compromised key contained; the project: a sandbox account reviewed, fixed as code, monitored, and reported.
+Steps: KMS key policies and Secrets Manager rotation; keys found in code and images; misconfigurations found with Prowler; IMDSv2; breach patterns from public reports and a training scenario in the reader's sandbox, each with detection and fix.
+
+### Lesson 4 — IaC, CSPM, Serverless, Response, and a Project (chapters 9, 10, 11, 12, 13)
+
+Book sections: 1 Terraform and OpenTofu; 2 Scanning IaC with Checkov and Trivy; 3 Policy as code; 4 State file security; 5 Drift; 6 What CSPM does; 7 Prowler; 8 ScoutSuite; 9 CIS cloud benchmarks; 10 Fixing at scale; 11 Functions and their permissions; 12 Event injection; 13 Dependencies in functions; 14 Monitoring functions; 15 Preparing accounts for response; 16 Containing a compromised key; 17 Collecting cloud evidence; 18 Recovery; 19 Baseline review; 20 Fixes as code; 21 Monitoring; 22 Report.
+
+Steps: OpenTofu code scanned with Checkov and Trivy; policy as code; state security; drift; CSPM with Prowler and ScoutSuite against CIS; a Lambda function's permissions, inputs, and dependencies; a compromised key contained and evidence collected; the project: a sandbox account reviewed, fixed as code, monitored, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                    | Kept in                                |
 | ------- | -------------------------- | -------------------------------------- |
-| 32      | Pipelines and IaC scanning | 3                                      |
-| 3       | Kubernetes in the cloud    | Container and Kubernetes Security (35) |
+| 32      | Pipelines and IaC scanning | 4                                      |
+| 4       | Kubernetes in the cloud    | Container and Kubernetes Security (35) |

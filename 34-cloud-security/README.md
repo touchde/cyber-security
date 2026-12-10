@@ -5,7 +5,7 @@ Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, stor
 **Path:** Engineering
 **Before this course:** Secure Development and DevSecOps.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons; an AWS sandbox (or LocalStack) with Azure and GCP compared, least-privilege IAM, logging, breach paths each paired with detection and fix, IaC scanning, and CSPM. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 67 topics, merged into 4 lessons; an AWS sandbox (or LocalStack) with Azure and GCP compared, least-privilege IAM, logging, breach paths each paired with detection and fix, IaC scanning, and CSPM. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,8 +19,9 @@ Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, stor
 
 ## Lessons
 
-| #   | Lesson                                                | Outline chapters  | Topics | Status  |
-| --- | ----------------------------------------------------- | ----------------- | ------ | ------- |
-| 1   | Shared Responsibility, IAM, Storage, and Networks     | 1, 2, 3, 4        | 16     | Planned |
-| 2   | Logging, Secrets, Misconfigurations, and Attack Paths | 5, 6, 7, 8        | 16     | Planned |
-| 3   | IaC, CSPM, Serverless, Response, and a Project        | 9, 10, 11, 12, 13 | 20     | Planned |
+| #   | Lesson                                         | Outline chapters  | Topics | Status  |
+| --- | ---------------------------------------------- | ----------------- | ------ | ------- |
+| 1   | Shared Responsibility and IAM                  | 1, 2              | 13     | Planned |
+| 2   | Storage, Networks, and Logging                 | 3, 4, 5           | 18     | Planned |
+| 3   | Secrets, Misconfigurations, and Attack Paths   | 6, 7, 8           | 14     | Planned |
+| 4   | IaC, CSPM, Serverless, Response, and a Project | 9, 10, 11, 12, 13 | 22     | Planned |

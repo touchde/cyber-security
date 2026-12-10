@@ -7,37 +7,48 @@ Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, stor
 ## Chapter 1: Cloud Basics and Shared Responsibility
 
 1. IaaS, PaaS, and SaaS
-2. The shared responsibility model
-3. Accounts, subscriptions, and projects
-4. Organisation structure and guardrails
+2. Regions and availability zones
+3. The shared responsibility model
+4. Accounts, subscriptions, and projects
+5. Organisation structure and guardrails
+6. AWS, Azure, and Google Cloud compared
 
 ## Chapter 2: Cloud Identity and IAM
 
-1. Users, roles, and policies
-2. Least privilege and policy analysis
-3. Federation and SSO
-4. Workload identities
+1. Users, groups, and roles
+2. Policies and how they are evaluated
+3. Least privilege and IAM Access Analyzer
+4. Federation and SSO
+5. Workload identities
+6. Root accounts and break-glass access
+7. MFA everywhere
 
 ## Chapter 3: Storage Security
 
 1. Buckets and blobs
-2. Public access controls
-3. Encryption and object lock
-4. Pre-signed URLs
+2. Block Public Access
+3. Bucket policies
+4. Encryption
+5. Object lock and versioning
+6. Pre-signed URLs
 
 ## Chapter 4: Cloud Network Security
 
 1. VPCs and subnets
-2. Security groups and NACLs
-3. Private endpoints
-4. Egress control
+2. Security groups
+3. Network ACLs
+4. Private endpoints
+5. Egress control
+6. Web application firewalls
 
 ## Chapter 5: Logging and Monitoring
 
 1. CloudTrail, Activity Log, and Audit Logs
 2. Flow logs
-3. GuardDuty, Defender for Cloud, and SCC
-4. Alerts that matter
+3. Config and resource history
+4. GuardDuty, Defender for Cloud, and SCC
+5. Alerts that matter
+6. Central log accounts
 
 ## Chapter 6: Secrets and Key Management
 
@@ -52,6 +63,8 @@ Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, stor
 2. Over-privileged roles
 3. Open management ports
 4. Missing logging
+5. Unencrypted resources
+6. Exposed metadata services
 
 ## Chapter 8: Attacking Cloud Environments
 
@@ -66,13 +79,15 @@ Securing AWS, Azure, and Google Cloud accounts: shared responsibility, IAM, stor
 2. Scanning IaC with Checkov and Trivy
 3. Policy as code
 4. State file security
+5. Drift
 
 ## Chapter 10: Cloud Security Posture Management
 
 1. What CSPM does
-2. Prowler and ScoutSuite
-3. CIS cloud benchmarks
-4. Fixing at scale
+2. Prowler
+3. ScoutSuite
+4. CIS cloud benchmarks
+5. Fixing at scale
 
 ## Chapter 11: Serverless Security
 

@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                         |
 | --------- | ------- | --------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 34 (OpenTofu) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                    |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                    |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                   |
 | 3         | —       | The author's review                                                                           |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 13 lessons became 13 chapters with 52 topics (2026-12-10, for the author's review) |
-| Lessons  | 3 lessons (16, 16, 20 topics); book only                                                       |
-| Cloud    | AWS sandbox or LocalStack; Azure and GCP compared                                              |
-| Look     | New: theme `cloud-security`, Golos Text and Oxygen Mono, a Phnom Banan cover                   |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 13 chapters with 67 topics (2026-12-10, for the author's review) |
+| Lessons  | 4 lessons (13, 18, 14, 22 topics); book only                                                  |
+| Cloud    | AWS sandbox or LocalStack; Azure and GCP compared                                             |
+| Look     | New: theme `cloud-security`, Golos Text and Oxygen Mono, a Phnom Banan cover                  |
 
 ## Risks
 
