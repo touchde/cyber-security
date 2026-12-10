@@ -23,7 +23,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                        |
 | --------- | ------- | -------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 16 (configs) |
-| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                  |
 | 3         | —       | The author's review                                                                          |
 
@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                        |
 | -------- | --------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 13 chapters with 69 topics (2026-12-10, for the author's review) |
-| Lessons  | 5 lessons (15, 15, 13, 11, 15 topics); book only                                              |
+| Lessons  | 4 lessons (15, 15, 24, 15 topics); book only                                                  |
 | Lab      | GoPhish and Mailpit in a closed lab; no credential collection                                 |
 | Look     | New: theme `social-engineering`, Karla and Inconsolata, a lkhon khol cover                    |
 

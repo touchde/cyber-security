@@ -5,7 +5,7 @@ Attacks on people instead of computers and how organisations resist them: human 
 **Path:** Offensive
 **Before this course:** OSINT.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 69 topics, merged into 5 lessons; recognition and verification for phishing, BEC, phone scams, pretexts, and deepfakes, consent-based simulations in a closed lab, email authentication, physical security review, and culture. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 69 topics, merged into 4 lessons; recognition and verification for phishing, BEC, phone scams, pretexts, and deepfakes, consent-based simulations in a closed lab, email authentication, physical security review, and culture. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,10 +19,9 @@ Attacks on people instead of computers and how organisations resist them: human 
 
 ## Lessons
 
-| #   | Lesson                                    | Outline chapters | Topics | Status  |
-| --- | ----------------------------------------- | ---------------- | ------ | ------- |
-| 1   | People, Persuasion, and Phishing          | 1, 2, 3          | 15     | Planned |
-| 2   | Targeted Fraud, Phone Scams, and Pretexts | 4, 5, 6          | 15     | Planned |
-| 3   | Simulations and Email Authentication      | 7, 8             | 13     | Planned |
-| 4   | Physical Security, Badges, and Locks      | 9, 10            | 11     | Planned |
-| 5   | Deepfakes, Culture, and a Project         | 11, 12, 13       | 15     | Planned |
+| #   | Lesson                                                   | Outline chapters | Topics | Status  |
+| --- | -------------------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | People, Persuasion, and Phishing                         | 1, 2, 3          | 15     | Planned |
+| 2   | Targeted Fraud, Phone Scams, and Pretexts                | 4, 5, 6          | 15     | Planned |
+| 3   | Simulations, Email Authentication, and Physical Security | 7, 8, 9, 10      | 24     | Planned |
+| 4   | Deepfakes, Culture, and a Project                        | 11, 12, 13       | 15     | Planned |
