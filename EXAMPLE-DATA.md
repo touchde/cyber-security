@@ -62,3 +62,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 34 Cloud Security      | 59340 LocalStack                               | `cs-cloud-localstack`                                       |
 | 35 Containers          | 59350–59353 cluster services                   | `cs-k8s-*`                                                  |
 | 36 IAM                 | 59360–59362 Keycloak and apps                  | `cs-iam-*`                                                  |
+| 37 OT and ICS          | 59370–59374 simulated plant                    | `cs-ot-*`                                                   |
