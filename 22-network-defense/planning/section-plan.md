@@ -1,6 +1,6 @@
 # Network Defense and Security Architecture — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons.
+How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 70 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,34 +25,48 @@ How the 13 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                            | Outline chapters | Topics |
-| --- | ------------------------------------------------- | ---------------- | ------ |
-| 1   | Design, Firewalls, Segmentation, and IDS          | 1, 2, 3, 4       | 16     |
-| 2   | Remote Access, Zero Trust, DNS, Gateways, and NAC | 5, 6, 7, 8, 9    | 20     |
-| 3   | Devices, DDoS, Deception, and a Project           | 10, 11, 12, 13   | 16     |
+| #   | Lesson                                       | Outline chapters | Topics |
+| --- | -------------------------------------------- | ---------------- | ------ |
+| 1   | Design, Firewalls, and Segmentation          | 1, 2, 3          | 18     |
+| 2   | IDS, IPS, and Remote Access                  | 4, 5             | 12     |
+| 3   | Zero Trust, DNS, and Gateways                | 6, 7, 8          | 16     |
+| 4   | Access Control, Devices, DDoS, and Deception | 9, 10, 11, 12    | 19     |
+| 5   | Project: Design and Defend the Lab Network   | 13               | 5      |
 
-### Lesson 1 — Design, Firewalls, Segmentation, and IDS (chapters 1, 2, 3, 4)
+### Lesson 1 — Design, Firewalls, and Segmentation (chapters 1, 2, 3)
 
-Book sections: 1 Defence in depth for networks; 2 Zones and trust boundaries; 3 Reference architectures; 4 Documenting a network; 5 Rule design and ordering; 6 Stateful firewalls with nftables and OPNsense; 7 Application awareness and TLS inspection; 8 Reviewing and cleaning rule sets; 9 Why flat networks fail; 10 VLANs and trunks; 11 Micro-segmentation; 12 Testing segmentation; 13 Signature and anomaly detection; 14 Suricata in IDS and IPS mode; 15 Writing and tuning rules; 16 Where to place sensors.
+Book sections: 1 Defence in depth for networks; 2 Zones and trust boundaries; 3 North-south and east-west traffic; 4 Reference architectures; 5 Documenting a network; 6 Rule design and ordering; 7 Stateful firewalls with nftables; 8 OPNsense as a network firewall; 9 Application awareness; 10 TLS inspection trade-offs; 11 Logging firewall decisions; 12 Reviewing and cleaning rule sets; 13 Why flat networks fail; 14 VLANs and 802.1Q; 15 Trunks and native VLANs; 16 Inter-VLAN routing and filtering; 17 Micro-segmentation; 18 Testing segmentation.
 
-Steps (UTM and Multipass VMs; Kali for tests): the lab drawn as zones; OPNsense installed with four interfaces; rules written, ordered, and reviewed; VLANs on a Linux bridge; a flat network compared with a segmented one using connection tests; Suricata installed on a sensor, a rule written, tuned, and switched to IPS mode.
+Steps (UTM and Multipass VMs; Kali for tests): the lab drawn as zones with trust boundaries; north-south and east-west flows; OPNsense with four interfaces; rules written, ordered, logged, and reviewed; nftables equivalents; VLANs on a Linux bridge, trunks, and inter-VLAN filtering; a flat network compared with a segmented one using connection tests.
 
-### Lesson 2 — Remote Access, Zero Trust, DNS, Gateways, and NAC (chapters 5, 6, 7, 8, 9)
+### Lesson 2 — IDS, IPS, and Remote Access (chapters 4, 5)
 
-Book sections: 1 Remote access choices; 2 WireGuard and IPsec gateways; 3 Bastion hosts and jump boxes; 4 MFA for remote access; 5 Zero trust principles; 6 Identity-aware proxies; 7 Device posture; 8 A zero trust roadmap; 9 Protective DNS and filtering; 10 DNSSEC; 11 Monitoring DNS for tunnelling and malware; 12 Securing your own DNS servers; 13 Email filtering and sandboxing; 14 SPF, DKIM, and DMARC enforcement; 15 Web proxies and URL filtering; 16 TLS inspection trade-offs; 17 802.1X on wired networks; 18 RADIUS with FreeRADIUS; 19 Guest and IoT networks; 20 Posture checks.
+Book sections: 1 Signature and anomaly detection; 2 Where to place sensors; 3 Suricata in IDS mode; 4 Writing Suricata rules; 5 Tuning noisy rules; 6 Suricata in IPS mode; 7 Zeek alongside Suricata; 8 Remote access choices; 9 WireGuard gateways; 10 IPsec gateways in short; 11 Bastion hosts and jump boxes; 12 MFA for remote access.
 
-Steps: WireGuard gateway with MFA on a bastion; an identity-aware proxy (Pomerium or oauth2-proxy) in front of an internal app; protective DNS with Unbound, DNSSEC validation, and a DNS tunnel sample spotted; DMARC enforced in Mailpit; a web proxy with URL filtering; 802.1X with FreeRADIUS.
+Steps: sensor placement; Suricata in IDS mode with a rule written and tuned; IPS mode blocking test traffic such as the EICAR string over HTTP; Zeek logs beside Suricata alerts; a WireGuard gateway; IPsec named; a bastion with MFA.
 
-### Lesson 3 — Devices, DDoS, Deception, and a Project (chapters 10, 11, 12, 13)
+### Lesson 3 — Zero Trust, DNS, and Gateways (chapters 6, 7, 8)
 
-Book sections: 1 Management planes; 2 Secure protocols and AAA; 3 Firmware and configuration backups; 4 Device benchmarks; 5 Kinds of DDoS; 6 Rate limiting and SYN cookies; 7 Upstream and CDN protection; 8 A DDoS response plan; 9 Why deception works; 10 Low-interaction honeypots; 11 Canary tokens; 12 Alerting on deception; 13 Requirements; 14 The design; 15 Building and testing; 16 The design document.
+Book sections: 1 Zero trust principles; 2 NIST SP 800-207; 3 Identity-aware proxies; 4 Device posture; 5 Moving from VPN to zero trust; 6 A zero trust roadmap; 7 Protective DNS and filtering; 8 DNSSEC; 9 Encrypted DNS in organisations; 10 Monitoring DNS for tunnelling and malware; 11 Securing your own DNS servers; 12 Email filtering and sandboxing; 13 SPF, DKIM, and DMARC enforcement; 14 Web proxies and URL filtering; 15 Data leaving through gateways; 16 TLS inspection and privacy.
 
-Steps: a device's management plane locked down and its config backed up; SYN cookies and rate limits; a DDoS plan; OpenCanary and a canary token alerting; the project: requirements, a design, the build, tests, and a design document.
+Steps: zero trust principles and NIST SP 800-207; an identity-aware proxy (Pomerium or oauth2-proxy) in front of an internal app; device posture; a roadmap from VPN; protective DNS with Unbound, DNSSEC validation, encrypted DNS policy, and a tunnelling sample spotted; DMARC enforced in Mailpit; a web proxy with URL filtering.
+
+### Lesson 4 — Access Control, Devices, DDoS, and Deception (chapters 9, 10, 11, 12)
+
+Book sections: 1 802.1X on wired networks; 2 RADIUS with FreeRADIUS; 3 MAC authentication bypass and its risks; 4 Guest and IoT networks; 5 Posture checks; 6 Management planes; 7 Secure protocols and AAA; 8 Firmware updates; 9 Configuration backups; 10 Device benchmarks; 11 Kinds of DDoS; 12 Rate limiting and SYN cookies; 13 Upstream and CDN protection; 14 A DDoS response plan; 15 Why deception works; 16 Low-interaction honeypots; 17 OpenCanary; 18 Canary tokens; 19 Alerting on deception.
+
+Steps: 802.1X with FreeRADIUS and the MAC bypass risk; guest and IoT networks; a device's management plane locked down, AAA, firmware, and backups; SYN cookies and rate limits; a DDoS plan; OpenCanary and a canary token alerting.
+
+### Lesson 5 — Project: Design and Defend the Lab Network (chapter 13)
+
+Book sections: 1 Requirements; 2 The design; 3 Building it; 4 Testing every control; 5 The design document.
+
+Steps: the project: requirements, a design, the build, every control tested with harmless traffic, and a design document.
 
 ## Promises Between Lessons
 
 | Made in | Promise             | Kept in                             |
 | ------- | ------------------- | ----------------------------------- |
 | 04      | Firewalls on hosts  | 1                                   |
-| 1       | Suricata alerts     | Security Operations (SOC) (25)      |
-| 2       | Zero trust identity | Identity and Access Management (36) |
+| 2       | Suricata alerts     | Security Operations (SOC) (25)      |
+| 3       | Zero trust identity | Identity and Access Management (36) |

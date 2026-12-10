@@ -10,7 +10,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: a long terrace
 | Headings    | Defence green `#2F6B4F` on light pages                                                                                                                                                                                 |
 | Code panels | Dark wall `#1E1C18` with amber keywords, pale green strings, light blue types                                                                                                                                          |
 | Wire output | `console` blocks with a green left edge                                                                                                                                                                                |
-| Fonts       | **Noto Sans** (text) and **Noto Sans Mono** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
+| Fonts       | **Urbanist** (text) and **Intel One Mono** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
 | Book cover  | Terrace of the Elephants, Angkor Thom (copy `terrace-of-the-elephants` from the web-development repo with its credit)                                                                                                  |
 
 ## Diagrams
