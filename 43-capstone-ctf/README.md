@@ -1,27 +1,25 @@
 # Capstone and CTF Practice
 
-Bringing every course together: CTF challenges in each category, writing write-ups, and a final red team and blue team project.
+Bringing the programme together: how capture-the-flag events work, practice in each challenge category on legal practice platforms and course-made challenges, writing good write-ups, and two capstones in the reader's own lab: a scoped purple-team exercise and a blue-team investigation.
 
 **Path:** Specialized and Career
 **Before this course:** At least one full path.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; legal practice platforms and course-made challenges, methods for each category, write-ups, and two capstones in the reader's own lab. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | How CTFs Work | Planned |
-| 2 | Web Challenges | Planned |
-| 3 | Cryptography Challenges | Planned |
-| 4 | Forensics Challenges | Planned |
-| 5 | Reverse Engineering Challenges | Planned |
-| 6 | Pwn Challenges | Planned |
-| 7 | OSINT and Miscellaneous Challenges | Planned |
-| 8 | Writing Good Write-Ups | Planned |
-| 9 | Red Team Capstone | Planned |
-| 10 | Blue Team Capstone | Planned |
+| #   | Lesson                          | Outline chapters    | Topics | Status  |
+| --- | ------------------------------- | ------------------- | ------ | ------- |
+| 1   | CTFs and Challenge Categories   | 1, 2, 3, 4, 5, 6, 7 | 28     | Planned |
+| 2   | Write-Ups and the Two Capstones | 8, 9, 10            | 12     | Planned |
