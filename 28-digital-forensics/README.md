@@ -5,7 +5,7 @@ Collecting and reading evidence from disks, memory, Windows, Linux, and macOS sy
 **Path:** Defensive
 **Before this course:** Incident Response.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 4 lessons; public training images and the reader's own lab VMs, chain of custody, Volatility 3, super timelines, and a reproducible report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 79 topics, merged into 5 lessons; public training images and the reader's own lab VMs, chain of custody, Volatility 3, super timelines, and a reproducible report. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,9 +19,10 @@ Collecting and reading evidence from disks, memory, Windows, Linux, and macOS sy
 
 ## Lessons
 
-| #   | Lesson                                            | Outline chapters | Topics | Status  |
-| --- | ------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Principles, Acquisition, and File Systems         | 1, 2, 3          | 12     | Planned |
-| 2   | Windows, Linux, macOS, and Memory                 | 4, 5, 6, 7       | 16     | Planned |
-| 3   | Timelines, Browsers, Networks, Phones, and Clouds | 8, 9, 10, 11, 12 | 20     | Planned |
-| 4   | Reporting and a Lab Breach                        | 13, 14           | 8      | Planned |
+| #   | Lesson                                      | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Principles and Acquisition                  | 1, 2             | 14     | Planned |
+| 2   | File Systems and Windows Artifacts          | 3, 4             | 15     | Planned |
+| 3   | Linux, macOS, and Memory                    | 5, 6, 7          | 19     | Planned |
+| 4   | Timelines, Browsers, and Networks           | 8, 9, 10         | 14     | Planned |
+| 5   | Phones, Clouds, Reporting, and a Lab Breach | 11, 12, 13, 14   | 17     | Planned |

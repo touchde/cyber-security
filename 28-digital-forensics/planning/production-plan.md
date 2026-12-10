@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                          |
 | --------- | ------- | -------------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 28 (commands on stored images) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                     |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                     |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                                    |
 | 3         | —       | The author's review                                                                                            |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 14 lessons became 14 chapters with 56 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (12, 16, 20, 8 topics); book only                                                    |
-| Tools    | Sleuth Kit, Autopsy, Volatility 3, Plaso, Timesketch, ALEAPP                                   |
-| Look     | New: theme `digital-forensics`, Mulish and PT Mono, a National Museum cover                    |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 14 chapters with 79 topics (2026-12-10, for the author's review) |
+| Lessons  | 5 lessons (14, 15, 19, 14, 17 topics); book only                                              |
+| Tools    | Sleuth Kit, Autopsy, Volatility 3, Plaso, Timesketch, ALEAPP                                  |
+| Look     | New: theme `digital-forensics`, Mulish and PT Mono, a National Museum cover                   |
 
 ## Risks
 
