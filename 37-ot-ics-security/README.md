@@ -19,9 +19,9 @@ Security for factories, power, and water systems: what OT and ICS are, PLCs, SCA
 
 ## Lessons
 
-| #   | Lesson                                          | Outline chapters | Topics | Status  |
-| --- | ----------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | OT, Controllers, and Protocols                  | 1, 2, 3          | 17     | Planned |
-| 2   | Purdue, Incidents, and Risk                     | 4, 5, 6          | 15     | Planned |
-| 3   | Monitoring and Securing OT                      | 7, 8             | 11     | Planned |
-| 4   | IEC 62443, a Simulated Plant, and an Assessment | 9, 10, 11        | 15     | Planned |
+| #   | Lesson                                 | Outline chapters | Topics | Status  |
+| --- | -------------------------------------- | ---------------- | ------ | ------- |
+| 1   | OT, Controllers, and Protocols         | 1, 2, 3          | 17     | Planned |
+| 2   | Purdue, Incidents, and Risk            | 4, 5, 6          | 15     | Planned |
+| 3   | Monitoring, Securing OT, and IEC 62443 | 7, 8, 9          | 16     | Planned |
+| 4   | A Simulated Plant and an Assessment    | 10, 11           | 10     | Planned |

@@ -24,12 +24,12 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                          | Outline chapters | Topics |
-| --- | ----------------------------------------------- | ---------------- | ------ |
-| 1   | OT, Controllers, and Protocols                  | 1, 2, 3          | 17     |
-| 2   | Purdue, Incidents, and Risk                     | 4, 5, 6          | 15     |
-| 3   | Monitoring and Securing OT                      | 7, 8             | 11     |
-| 4   | IEC 62443, a Simulated Plant, and an Assessment | 9, 10, 11        | 15     |
+| #   | Lesson                                 | Outline chapters | Topics |
+| --- | -------------------------------------- | ---------------- | ------ |
+| 1   | OT, Controllers, and Protocols         | 1, 2, 3          | 17     |
+| 2   | Purdue, Incidents, and Risk            | 4, 5, 6          | 15     |
+| 3   | Monitoring, Securing OT, and IEC 62443 | 7, 8, 9          | 16     |
+| 4   | A Simulated Plant and an Assessment    | 10, 11           | 10     |
 
 ### Lesson 1 — OT, Controllers, and Protocols (chapters 1, 2, 3)
 
@@ -43,17 +43,17 @@ Book sections: 1 Levels 0 to 5; 2 The industrial DMZ; 3 Conduits and zones; 4 Wh
 
 Steps: the Purdue model drawn for a water plant with an industrial DMZ; cloud and IIoT; Stuxnet, Ukraine, TRITON, Colonial Pipeline, and water incidents from public reports; actors; ransomware; consequence-driven risk; vendor remote access.
 
-### Lesson 3 — Monitoring and Securing OT (chapters 7, 8)
+### Lesson 3 — Monitoring, Securing OT, and IEC 62443 (chapters 7, 8, 9)
 
-Book sections: 1 Passive monitoring; 2 Asset inventory in OT; 3 Zeek and Suricata industrial parsers; 4 Baselines and anomalies; 5 OT alerts in the SOC; 6 Segmentation and DMZs; 7 Secure remote access; 8 Patching in OT; 9 Backups for PLCs and HMIs; 10 Hardening engineering workstations; 11 Incident response in OT.
+Book sections: 1 Passive monitoring; 2 Asset inventory in OT; 3 Zeek and Suricata industrial parsers; 4 Baselines and anomalies; 5 OT alerts in the SOC; 6 Segmentation and DMZs; 7 Secure remote access; 8 Patching in OT; 9 Backups for PLCs and HMIs; 10 Hardening engineering workstations; 11 Incident response in OT; 12 The standard's parts; 13 Security levels; 14 Zones and conduits; 15 Foundational requirements; 16 Using 62443 in projects.
 
-Steps: passive monitoring; an OT asset inventory; Zeek parsing Modbus in the lab; a baseline and an anomaly; OT alerts in the SOC; segmentation; secure remote access; patching constraints; PLC and HMI backups; engineering workstations; OT incident response.
+Steps: passive monitoring; an OT asset inventory; Zeek parsing Modbus in the lab; a baseline and an anomaly; OT alerts in the SOC; segmentation; secure remote access; patching constraints; PLC and HMI backups; engineering workstations; OT incident response. IEC 62443 parts, security levels, zones, conduits, and requirements.
 
-### Lesson 4 — IEC 62443, a Simulated Plant, and an Assessment (chapters 9, 10, 11)
+### Lesson 4 — A Simulated Plant and an Assessment (chapters 10, 11)
 
-Book sections: 1 The standard's parts; 2 Security levels; 3 Zones and conduits; 4 Foundational requirements; 5 Using 62443 in projects; 6 OpenPLC; 7 A simulated water tank; 8 An HMI with FUXA or ScadaBR; 9 Modbus traffic in the lab; 10 Keeping the lab safe; 11 Scope and safety; 12 Inventory; 13 Monitoring; 14 Risks and controls; 15 Report.
+Book sections: 1 OpenPLC; 2 A simulated water tank; 3 An HMI with FUXA or ScadaBR; 4 Modbus traffic in the lab; 5 Keeping the lab safe; 6 Scope and safety; 7 Inventory; 8 Monitoring; 9 Risks and controls; 10 Report.
 
-Steps: IEC 62443 parts, security levels, zones, conduits, and requirements; the simulated plant built with OpenPLC, a tank, and an HMI; safety rules; the project: a safety-first assessment with inventory, monitoring, risks, controls, and a report.
+Steps: the simulated plant built with OpenPLC, a tank, and an HMI; Modbus traffic captured; safety rules; the project: a safety-first assessment with inventory, monitoring, risks, controls, and a report.
 
 ## Promises Between Lessons
 
