@@ -1,32 +1,26 @@
 # Applied Cryptography
 
-What cryptography can and cannot protect: hashes, symmetric and asymmetric encryption, signatures, PKI, TLS, and the common mistakes.
+What cryptography can and cannot protect: encoding against encryption, hashes and password hashing, symmetric ciphers and their modes, asymmetric encryption, signatures, key exchange, certificates and PKI, TLS step by step, randomness, the mistakes that break real systems, and post-quantum cryptography.
 
 **Path:** Foundations
 **Before this course:** Building a Home Lab.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 15 lessons became 15 chapters with 60 topics, merged into 3 lessons; well-known libraries only, weaknesses broken and fixed on lab containers, TLS read on the wire, and post-quantum key exchange. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | What Cryptography Protects | Planned |
-| 2 | Encoding Is Not Encryption | Planned |
-| 3 | Hash Functions | Planned |
-| 4 | Password Hashing | Planned |
-| 5 | Symmetric Encryption | Planned |
-| 6 | Block Cipher Modes | Planned |
-| 7 | Asymmetric Encryption | Planned |
-| 8 | Digital Signatures | Planned |
-| 9 | Key Exchange | Planned |
-| 10 | Certificates and PKI | Planned |
-| 11 | TLS Step by Step | Planned |
-| 12 | Random Numbers | Planned |
-| 13 | Common Cryptography Mistakes | Planned |
-| 14 | Breaking Weak Cryptography | Planned |
-| 15 | Post-Quantum Cryptography | Planned |
+| #   | Lesson                                                    | Outline chapters       | Topics | Status  |
+| --- | --------------------------------------------------------- | ---------------------- | ------ | ------- |
+| 1   | Goals, Encoding, Hashes, and Passwords                    | 1, 2, 3, 4             | 16     | Planned |
+| 2   | Ciphers, Modes, Public Keys, Signatures, and Key Exchange | 5, 6, 7, 8, 9          | 20     | Planned |
+| 3   | PKI, TLS, Randomness, Mistakes, Attacks, and Post-Quantum | 10, 11, 12, 13, 14, 15 | 24     | Planned |

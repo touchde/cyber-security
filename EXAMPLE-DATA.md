@@ -43,3 +43,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 05 Windows and AD | none (VMs only)                            | VMs `win-1` (UTM), `dc-1` (Multipass)                       |
 | 07 Python         | 59070–59079 lab services                   | `cs-py-*`                                                   |
 | 08 Home Lab       | 59080–59082 Wazuh, 59083–59089 web targets | `kali`, `win-1`, `dc-1`, targets; `cs-lab-*`                |
+| 09 Cryptography   | 59090–59094 challenge services             | `cs-crypto-*`                                               |
