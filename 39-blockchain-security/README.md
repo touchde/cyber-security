@@ -5,7 +5,7 @@ Security for crypto and Web3: how blockchains and wallets work, smart contracts,
 **Path:** Specialized and Career
 **Before this course:** Applied Cryptography, and Web Application Security.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons; a local chain with Foundry, vulnerable and fixed contract pairs proved by tests, audits with Slither, DeFi and scam lessons from post-mortems, and on-chain tracing. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 11 chapters with 58 topics, merged into 4 lessons; a local chain with Foundry, vulnerable and fixed contract pairs proved by tests, audits with Slither, DeFi and scam lessons from post-mortems, and on-chain tracing. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,8 +19,9 @@ Security for crypto and Web3: how blockchains and wallets work, smart contracts,
 
 ## Lessons
 
-| #   | Lesson                                      | Outline chapters | Topics | Status  |
-| --- | ------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Blockchains, Wallets, Solidity, and the EVM | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Bugs, Reentrancy, and Auditing              | 5, 6, 7          | 12     | Planned |
-| 3   | DeFi, Scams, Tracing, and an Audit          | 8, 9, 10, 11     | 16     | Planned |
+| #   | Lesson                             | Outline chapters | Topics | Status  |
+| --- | ---------------------------------- | ---------------- | ------ | ------- |
+| 1   | Blockchains, Wallets, and Keys     | 1, 2             | 12     | Planned |
+| 2   | Solidity and the EVM               | 3, 4             | 10     | Planned |
+| 3   | Bugs, Reentrancy, and Auditing     | 5, 6, 7          | 18     | Planned |
+| 4   | DeFi, Scams, Tracing, and an Audit | 8, 9, 10, 11     | 18     | Planned |
