@@ -1,28 +1,26 @@
 # Blockchain and Smart Contract Security
 
-Security for crypto and Web3: how blockchains and wallets work, Solidity bugs, famous hacks, auditing contracts, and wallet scams.
+Security for crypto and Web3: how blockchains and wallets work, smart contracts, Solidity and the EVM, common contract bugs and what public incidents taught, auditing a contract, DeFi risks, wallet and seed-phrase scams, and tracing stolen funds.
 
 **Path:** Specialized and Career
 **Before this course:** Applied Cryptography, and Web Application Security.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons; a local chain with Foundry, vulnerable and fixed contract pairs proved by tests, audits with Slither, DeFi and scam lessons from post-mortems, and on-chain tracing. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | How Blockchains Work | Planned |
-| 2 | Wallets, Keys, and Seed Phrases | Planned |
-| 3 | Smart Contracts and Solidity | Planned |
-| 4 | The EVM and Gas | Planned |
-| 5 | Common Smart Contract Bugs | Planned |
-| 6 | Reentrancy and the Famous Hacks | Planned |
-| 7 | Auditing a Smart Contract | Planned |
-| 8 | DeFi Attacks | Planned |
-| 9 | Wallet and Seed-Phrase Scams | Planned |
-| 10 | Tracing Stolen Funds | Planned |
-| 11 | Practical Project: Audit a Vulnerable Contract | Planned |
+| #   | Lesson                                      | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Blockchains, Wallets, Solidity, and the EVM | 1, 2, 3, 4       | 16     | Planned |
+| 2   | Bugs, Reentrancy, and Auditing              | 5, 6, 7          | 12     | Planned |
+| 3   | DeFi, Scams, Tracing, and an Audit          | 8, 9, 10, 11     | 16     | Planned |
