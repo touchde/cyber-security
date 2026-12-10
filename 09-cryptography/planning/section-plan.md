@@ -21,8 +21,8 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 | Networking and HTTPS basics        | Networking for Security (04)                               |
 | Password attacks in depth          | Network Penetration Testing (13)                           |
 | Crypto in web apps (JWT, sessions) | Web Application Security (11)                              |
-| Secrets and key management         | Secure Development and DevSecOps (32), Cloud Security (31) |
-| Blockchain cryptography            | Blockchain and Smart Contract Security (40)                |
+| Secrets and key management         | Secure Development and DevSecOps (32), Cloud Security (34) |
+| Blockchain cryptography            | Blockchain and Smart Contract Security (39)                |
 
 ## Lessons
 

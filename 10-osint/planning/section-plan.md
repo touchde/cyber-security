@@ -19,10 +19,10 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | Topic                     | Taught in full in                                       |
 | ------------------------- | ------------------------------------------------------- |
 | DNS and certificates      | Networking for Security (04), Applied Cryptography (09) |
-| Phishing from OSINT       | Social Engineering and Phishing (16)                    |
+| Phishing from OSINT       | Social Engineering and Physical Security (16)           |
 | Scanning what OSINT finds | Network Penetration Testing (13)                        |
-| Threat intelligence       | Threat Intelligence (27)                                |
-| The dark web              | Dark Web and Cybercrime Investigation (39)              |
+| Threat intelligence       | Cyber Threat Intelligence (30)                          |
+| The dark web              | Anonymity, Privacy, and the Dark Web (31)               |
 
 ## Lessons
 
@@ -52,9 +52,9 @@ Steps: staff roles and email patterns of the fictional company; Wappalyzer and h
 
 ## Promises Between Lessons
 
-| Made in | Promise                     | Kept in                              |
-| ------- | --------------------------- | ------------------------------------ |
-| 04      | DNS records                 | 1                                    |
-| 3       | Email patterns for phishing | Social Engineering and Phishing (16) |
-| 3       | Exposed services            | Network Penetration Testing (13)     |
-| 3       | Intelligence reports        | Threat Intelligence (27)             |
+| Made in | Promise                     | Kept in                                       |
+| ------- | --------------------------- | --------------------------------------------- |
+| 04      | DNS records                 | 1                                             |
+| 3       | Email patterns for phishing | Social Engineering and Physical Security (16) |
+| 3       | Exposed services            | Network Penetration Testing (13)              |
+| 3       | Intelligence reports        | Cyber Threat Intelligence (30)                |

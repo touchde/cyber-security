@@ -16,13 +16,13 @@ How the 22 outline chapters become lessons, so every topic has a place. Planned 
 
 **Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
 
-| Topic                        | Taught in full in                     |
-| ---------------------------- | ------------------------------------- |
-| HTTP and TLS                 | Networking for Security (04)          |
-| Mobile back ends             | Mobile App Penetration Testing (12)   |
-| Network testing              | Network Penetration Testing (13)      |
-| Secure coding, SAST and DAST | Secure Development and DevSecOps (32) |
-| Bug bounty work              | Bug Bounty Hunting (34)               |
+| Topic                        | Taught in full in                                      |
+| ---------------------------- | ------------------------------------------------------ |
+| HTTP and TLS                 | Networking for Security (04)                           |
+| Mobile back ends             | Mobile App Penetration Testing (12)                    |
+| Network testing              | Network Penetration Testing (13)                       |
+| Secure coding, SAST and DAST | Secure Development and DevSecOps (32)                  |
+| Bug bounty work              | Security Careers and Certifications (42), bug bounties |
 
 ## Lessons
 
@@ -59,8 +59,8 @@ Steps: a logic flaw and a race condition in a lab shop and their fixes; headers 
 
 ## Promises Between Lessons
 
-| Made in | Promise             | Kept in                               |
-| ------- | ------------------- | ------------------------------------- |
-| 04      | HTTP and TLS        | 1                                     |
-| 2       | Secure coding fixes | Secure Development and DevSecOps (32) |
-| 4       | Reports             | Bug Bounty Hunting (34)               |
+| Made in | Promise             | Kept in                                                |
+| ------- | ------------------- | ------------------------------------------------------ |
+| 04      | HTTP and TLS        | 1                                                      |
+| 2       | Secure coding fixes | Secure Development and DevSecOps (32)                  |
+| 4       | Reports             | Security Careers and Certifications (42), bug bounties |

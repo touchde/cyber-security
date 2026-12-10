@@ -22,7 +22,7 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | Network scanning in depth (Nmap) | Network Penetration Testing (13)        |
 | Cryptography beyond hashes       | Applied Cryptography (09)               |
 | Exploit writing with pwntools    | Binary Exploitation (18)                |
-| Log analysis at scale            | Security Operations (25)                |
+| Log analysis at scale            | Security Operations (SOC) (25)          |
 | Secure coding                    | Secure Development and DevSecOps (32)   |
 
 ## Lessons

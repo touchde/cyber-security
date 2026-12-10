@@ -20,7 +20,7 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 | ------------------------ | ----------------------------------------------------------------------- |
 | Linux and Windows basics | Linux for Security (03), Windows and Active Directory Fundamentals (05) |
 | Using the attack tools   | Offensive courses 10–21                                                 |
-| SIEM work and alerts     | Security Operations (25)                                                |
+| SIEM work and alerts     | Security Operations (SOC) (25)                                          |
 | Detection rules          | Detection Engineering and Threat Hunting (26)                           |
 | CTF practice in depth    | Capstone and CTF Practice (43)                                          |
 
@@ -45,8 +45,8 @@ Steps: Juice Shop, DVWA, WebGoat, and crAPI in Docker on the lab network (`~/lab
 
 ## Promises Between Lessons
 
-| Made in | Promise                        | Kept in                  |
-| ------- | ------------------------------ | ------------------------ |
-| 01–07   | Labs described per course      | 1–2                      |
-| 2       | Wazuh in the lab               | Security Operations (25) |
-| 2       | The lab for every later course | Courses 09–43            |
+| Made in | Promise                        | Kept in                        |
+| ------- | ------------------------------ | ------------------------------ |
+| 01–07   | Labs described per course      | 1–2                            |
+| 2       | Wazuh in the lab               | Security Operations (SOC) (25) |
+| 2       | The lab for every later course | Courses 09–43                  |
