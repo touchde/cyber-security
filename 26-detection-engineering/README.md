@@ -5,7 +5,7 @@ Writing, testing, and tuning detections as code, and hunting for attackers that 
 **Path:** Defensive
 **Before this course:** Security Operations.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons; Sigma detections as code, tested with safe Atomic Red Team tests in snapshotted VMs, hunts on endpoint, network, and cloud data, and honest ATT&CK coverage. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 12 chapters with 59 topics, merged into 4 lessons; Sigma detections as code, tested with safe Atomic Red Team tests in snapshotted VMs, hunts on endpoint, network, and cloud data, and honest ATT&CK coverage. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,6 +21,7 @@ Writing, testing, and tuning detections as code, and hunting for attackers that 
 
 | #   | Lesson                                             | Outline chapters | Topics | Status  |
 | --- | -------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Detection as Code, Data, and Sigma                 | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Testing, Tuning, and Hunting                       | 5, 6, 7, 8       | 16     | Planned |
-| 3   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 16     | Planned |
+| 1   | Detection as Code and Data Sources                 | 1, 2, 3          | 15     | Planned |
+| 2   | Sigma, Testing, and Tuning                         | 4, 5, 6          | 17     | Planned |
+| 3   | Hunting on Endpoints                               | 7, 8             | 10     | Planned |
+| 4   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 17     | Planned |

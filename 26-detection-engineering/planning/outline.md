@@ -14,44 +14,53 @@ Writing, testing, and tuning detections as code, and hunting for attackers that 
 ## Chapter 2: Detection as Code
 
 1. Rules in Git
-2. Reviews and pull requests
-3. CI for detections
-4. Deploying to a SIEM
+2. Rule metadata and documentation
+3. Reviews and pull requests
+4. CI for detections
+5. Deploying to a SIEM
+6. Versioning and rollback
 
 ## Chapter 3: Data Sources and Coverage
 
 1. What each source can show
-2. Data quality and gaps
-3. ATT&CK data sources
+2. ATT&CK data sources and components
+3. Data quality and gaps
 4. Choosing what to collect
+5. Cost and retention trade-offs
 
 ## Chapter 4: Writing Sigma Rules
 
 1. Sigma's format
-2. Selections, conditions, and modifiers
-3. Converting with sigma-cli and pySigma
-4. Sigma rule quality
+2. Log sources
+3. Selections and conditions
+4. Modifiers
+5. Converting with sigma-cli and pySigma
+6. Correlation rules
+7. Rule quality and the SigmaHQ conventions
 
 ## Chapter 5: Testing Detections With Atomic Red Team
 
 1. What Atomic Red Team is
 2. Choosing safe tests
-3. Running a test and finding its events
-4. Automating detection tests
+3. Running a test after a snapshot
+4. Finding its events
+5. Automating detection tests
 
 ## Chapter 6: Tuning and False Positives
 
 1. Why false positives matter
 2. Exclusions done carefully
 3. Thresholds and baselines
-4. Retiring rules
+4. Allow lists that age
+5. Retiring rules
 
 ## Chapter 7: Hypothesis-Driven Threat Hunting
 
 1. What hunting is
 2. Hypotheses from intelligence and ATT&CK
 3. The PEAK and TaHiTI models
-4. From hunt to detection
+4. Recording a hunt
+5. From hunt to detection
 
 ## Chapter 8: Hunting on Endpoints
 
@@ -59,13 +68,15 @@ Writing, testing, and tuning detections as code, and hunting for attackers that 
 2. Persistence locations
 3. Living-off-the-land binaries
 4. Stacking and rare values
+5. Velociraptor hunts
 
 ## Chapter 9: Hunting on the Network
 
 1. Beaconing
 2. Unusual DNS
-3. Data leaving the network
+3. Long connections and data leaving
 4. Zeek and RITA
+5. JA4 fingerprints
 
 ## Chapter 10: Hunting in the Cloud
 

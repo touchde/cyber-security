@@ -1,6 +1,6 @@
 # Detection Engineering and Threat Hunting — Lesson Plan
 
-How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons.
+How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 12 chapters with 59 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -27,32 +27,39 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                             | Outline chapters | Topics |
 | --- | -------------------------------------------------- | ---------------- | ------ |
-| 1   | Detection as Code, Data, and Sigma                 | 1, 2, 3, 4       | 16     |
-| 2   | Testing, Tuning, and Hunting                       | 5, 6, 7, 8       | 16     |
-| 3   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 16     |
+| 1   | Detection as Code and Data Sources                 | 1, 2, 3          | 15     |
+| 2   | Sigma, Testing, and Tuning                         | 4, 5, 6          | 17     |
+| 3   | Hunting on Endpoints                               | 7, 8             | 10     |
+| 4   | Network and Cloud Hunting, Coverage, and a Project | 9, 10, 11, 12    | 17     |
 
-### Lesson 1 — Detection as Code, Data, and Sigma (chapters 1, 2, 3, 4)
+### Lesson 1 — Detection as Code and Data Sources (chapters 1, 2, 3)
 
-Book sections: 1 From alerts to engineering; 2 The detection lifecycle; 3 Good detections: precise, explained, tested; 4 Who writes detections; 5 Rules in Git; 6 Reviews and pull requests; 7 CI for detections; 8 Deploying to a SIEM; 9 What each source can show; 10 Data quality and gaps; 11 ATT&CK data sources; 12 Choosing what to collect; 13 Sigma's format; 14 Selections, conditions, and modifiers; 15 Converting with sigma-cli and pySigma; 16 Sigma rule quality.
+Book sections: 1 From alerts to engineering; 2 The detection lifecycle; 3 Good detections: precise, explained, tested; 4 Who writes detections; 5 Rules in Git; 6 Rule metadata and documentation; 7 Reviews and pull requests; 8 CI for detections; 9 Deploying to a SIEM; 10 Versioning and rollback; 11 What each source can show; 12 ATT&CK data sources and components; 13 Data quality and gaps; 14 Choosing what to collect; 15 Cost and retention trade-offs.
 
-Steps: the detection lifecycle; a rules repository with review and a CI check; data sources mapped; Sigma rules written for process creation and logon events, converted with sigma-cli, deployed to the SIEM.
+Steps: the detection lifecycle; a rules repository with metadata, review, and a CI check; deploying to the SIEM and rolling back; data sources mapped to ATT&CK components; gaps, collection choices, and cost.
 
-### Lesson 2 — Testing, Tuning, and Hunting (chapters 5, 6, 7, 8)
+### Lesson 2 — Sigma, Testing, and Tuning (chapters 4, 5, 6)
 
-Book sections: 1 What Atomic Red Team is; 2 Choosing safe tests; 3 Running a test and finding its events; 4 Automating detection tests; 5 Why false positives matter; 6 Exclusions done carefully; 7 Thresholds and baselines; 8 Retiring rules; 9 What hunting is; 10 Hypotheses from intelligence and ATT&CK; 11 The PEAK and TaHiTI models; 12 From hunt to detection; 13 Process trees; 14 Persistence locations; 15 Living-off-the-land binaries; 16 Stacking and rare values.
+Book sections: 1 Sigma's format; 2 Log sources; 3 Selections and conditions; 4 Modifiers; 5 Converting with sigma-cli and pySigma; 6 Correlation rules; 7 Rule quality and the SigmaHQ conventions; 8 What Atomic Red Team is; 9 Choosing safe tests; 10 Running a test after a snapshot; 11 Finding its events; 12 Automating detection tests; 13 Why false positives matter; 14 Exclusions done carefully; 15 Thresholds and baselines; 16 Allow lists that age; 17 Retiring rules.
 
-Steps: Atomic Red Team installed in `win-1`, a safe test run after a snapshot, its events found, the rule firing; tests automated; a noisy rule tuned with careful exclusions; a hypothesis written from ATT&CK; endpoint hunts on process trees, persistence, LOLBins, and stacking with Velociraptor.
+Steps: Sigma rules for process creation and logon events with log sources, selections, and modifiers; conversion with sigma-cli; a correlation rule; SigmaHQ conventions; Atomic Red Team in `win-1`, a safe test after a snapshot, its events found, the rule firing, tests automated; a noisy rule tuned with careful exclusions and thresholds; retiring rules.
 
-### Lesson 3 — Network and Cloud Hunting, Coverage, and a Project (chapters 9, 10, 11, 12)
+### Lesson 3 — Hunting on Endpoints (chapters 7, 8)
 
-Book sections: 1 Beaconing; 2 Unusual DNS; 3 Data leaving the network; 4 Zeek and RITA; 5 Cloud audit logs; 6 Identity anomalies; 7 Unusual API calls; 8 Cloud detection rules; 9 Coverage maps; 10 DeTT&CT and Navigator layers; 11 Coverage is not protection; 12 Planning the next detections; 13 Choosing techniques; 14 Writing rules; 15 Testing and tuning; 16 Coverage report.
+Book sections: 1 What hunting is; 2 Hypotheses from intelligence and ATT&CK; 3 The PEAK and TaHiTI models; 4 Recording a hunt; 5 From hunt to detection; 6 Process trees; 7 Persistence locations; 8 Living-off-the-land binaries; 9 Stacking and rare values; 10 Velociraptor hunts.
 
-Steps: beaconing and unusual DNS in Zeek logs with RITA; cloud audit log hunts; coverage layers in Navigator and DeTT&CT; the project: a detection set written, tested, tuned, and reported.
+Steps: hunting defined; a hypothesis from ATT&CK; PEAK and TaHiTI; a hunt recorded; process trees, persistence, LOLBins, and stacking with Velociraptor; a hunt turned into a detection.
+
+### Lesson 4 — Network and Cloud Hunting, Coverage, and a Project (chapters 9, 10, 11, 12)
+
+Book sections: 1 Beaconing; 2 Unusual DNS; 3 Long connections and data leaving; 4 Zeek and RITA; 5 JA4 fingerprints; 6 Cloud audit logs; 7 Identity anomalies; 8 Unusual API calls; 9 Cloud detection rules; 10 Coverage maps; 11 DeTT&CT and Navigator layers; 12 Coverage is not protection; 13 Planning the next detections; 14 Choosing techniques; 15 Writing rules; 16 Testing and tuning; 17 Coverage report.
+
+Steps: beaconing and unusual DNS in Zeek logs with RITA; long connections; JA4; cloud audit log hunts; coverage layers in Navigator and DeTT&CT; the project: a detection set written, tested, tuned, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                 | Kept in             |
 | ------- | ----------------------- | ------------------- |
 | 25      | SIEM and alerts         | 1                   |
-| 2       | Hunts become detections | 1                   |
-| 3       | Cloud logs              | Cloud Security (34) |
+| 3       | Hunts become detections | 2                   |
+| 4       | Cloud logs              | Cloud Security (34) |

@@ -65,7 +65,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [23. Endpoint and System Hardening](23-endpoint-hardening/)                       | Defensive              |       4 | 📝 expanded |      ⬜       |
 | [24. Vulnerability Management](24-vulnerability-management/)                      | Defensive              |       4 | 📝 expanded |      ⬜       |
 | [25. Security Operations (SOC)](25-security-operations/)                          | Defensive              |       4 | 📝 expanded |      ⬜       |
-| [26. Detection Engineering and Threat Hunting](26-detection-engineering/)         | Defensive              |       3 | 📝 expanded |      ⬜       |
+| [26. Detection Engineering and Threat Hunting](26-detection-engineering/)         | Defensive              |       4 | 📝 expanded |      ⬜       |
 | [27. Incident Response](27-incident-response/)                                    | Defensive              |       3 | 📝 expanded |      ⬜       |
 | [28. Digital Forensics](28-digital-forensics/)                                    | Defensive              |       4 | 📝 expanded |      ⬜       |
 | [29. Malware Analysis](29-malware-analysis/)                                      | Defensive              |       4 | 📝 expanded |      ⬜       |
