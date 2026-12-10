@@ -98,9 +98,9 @@ Why do this immediately, and often?
 
 - **Mistakes become free.** This course has you run powerful commands. If you ever break your VM, delete the wrong files, misconfigure something, lock yourself out, you simply **restore the snapshot** and you are back to clean in seconds, instead of reinstalling.
 - **You can experiment boldly.** Snapshots are what let you try things without fear, which is how you learn fastest.
-- **It is a real security practice.** Analysts snapshot a VM before detonating malware, then restore it afterward (Malware Analysis, course 29). You are building the habit now.
+- **Malware analysts work the same way.** They snapshot a VM, run the sample, then restore the snapshot so nothing the sample changed survives (Malware Analysis, course 30).
 
-Get into the rhythm: **snapshot before anything risky, and whenever your VM is in a known-good state.** It is the single habit that makes learning Linux (and later, handling malware) safe.
+**Take a snapshot before anything risky, and whenever your VM is in a known-good state.**
 
 ## 7. The First Update
 
