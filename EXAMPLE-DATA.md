@@ -56,3 +56,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 28 Forensics           | 59280 Timesketch                               | `cs-for-*`                                                  |
 | 29 Malware Analysis    | none (isolated VM)                             | analysis VM without network                                 |
 | 30 Threat Intelligence | 59300 MISP                                     | `cs-cti-misp`                                               |
+| 31 Dark Web            | none (onion service only)                      | `cs-dark-onion`                                             |

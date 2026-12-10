@@ -1,31 +1,27 @@
 # Anonymity, Privacy, and the Dark Web
 
-How Tor, onion services, and other anonymity networks work; how criminal markets, forums, and ransomware leak sites operate; and how defenders and investigators monitor them safely and legally.
+How Tor, onion services, and other anonymity networks work, what VPNs and proxies hide, how privacy fails, how criminal markets, forums, and ransomware leak sites operate as seen in public research and court cases, how defenders monitor them, and the law and safety around all of it.
 
 **Path:** Defensive
 **Before this course:** Cyber Threat Intelligence.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 4 lessons; how anonymity networks work, safe use, criminal ecosystems taught only from public research and court records, defender monitoring, and the reader's own onion service. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | Surface, Deep, and Dark Web | Planned |
-| 2 | How Tor Works | Planned |
-| 3 | Onion Services | Planned |
-| 4 | I2P and Other Anonymity Networks | Planned |
-| 5 | Using Tor Safely | Planned |
-| 6 | VPNs, Proxies, and What They Hide | Planned |
-| 7 | Operational Security and Anonymity Mistakes | Planned |
-| 8 | How Criminal Markets and Forums Work | Planned |
-| 9 | Ransomware Leak Sites and Extortion | Planned |
-| 10 | Cryptocurrency and Blockchain Tracing | Planned |
-| 11 | Dark Web Monitoring for Defenders | Planned |
-| 12 | How Investigators Unmask Criminals | Planned |
-| 13 | Law, Ethics, and Staying Safe | Planned |
-| 14 | Practical Project: Run an Onion Service in the Lab | Planned |
+| #   | Lesson                                                      | Outline chapters | Topics | Status  |
+| --- | ----------------------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Layers, Tor, Onion Services, and Other Networks             | 1, 2, 3, 4       | 16     | Planned |
+| 2   | Safe Use, VPNs, and OPSEC                                   | 5, 6, 7          | 12     | Planned |
+| 3   | Markets, Extortion, Tracing, Monitoring, and Investigations | 8, 9, 10, 11, 12 | 20     | Planned |
+| 4   | Law, Ethics, and an Onion Service                           | 13, 14           | 8      | Planned |

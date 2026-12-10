@@ -70,7 +70,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [28. Digital Forensics](28-digital-forensics/)                                    | Defensive              |               4 | 📝 expanded |      ⬜       |
 | [29. Malware Analysis](29-malware-analysis/)                                      | Defensive              |               4 | 📝 expanded |      ⬜       |
 | [30. Cyber Threat Intelligence](30-threat-intelligence/)                          | Defensive              |               2 | 📝 expanded |      ⬜       |
-| [31. Anonymity, Privacy, and the Dark Web](31-dark-web/)                          | Defensive              |              14 |     ⬜      |      ⬜       |
+| [31. Anonymity, Privacy, and the Dark Web](31-dark-web/)                          | Defensive              |               4 | 📝 expanded |      ⬜       |
 | [32. Secure Development and DevSecOps](32-secure-development/)                    | Engineering            |              15 |     ⬜      |      ⬜       |
 | [33. Data Security and Backups](33-data-security/)                                | Engineering            |              11 |     ⬜      |      ⬜       |
 | [34. Cloud Security](34-cloud-security/)                                          | Engineering            |              13 |     ⬜      |      ⬜       |
