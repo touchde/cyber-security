@@ -5,7 +5,7 @@ Bringing the programme together: how capture-the-flag events work, practice in e
 **Path:** Specialized and Career
 **Before this course:** At least one full path.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; legal practice platforms and course-made challenges, methods for each category, write-ups, and two capstones in the reader's own lab. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 47 topics, merged into 3 lessons; legal practice platforms and course-made challenges, methods for each category, write-ups, and two capstones in the reader's own lab. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,7 +19,8 @@ Bringing the programme together: how capture-the-flag events work, practice in e
 
 ## Lessons
 
-| #   | Lesson                          | Outline chapters    | Topics | Status  |
-| --- | ------------------------------- | ------------------- | ------ | ------- |
-| 1   | CTFs and Challenge Categories   | 1, 2, 3, 4, 5, 6, 7 | 28     | Planned |
-| 2   | Write-Ups and the Two Capstones | 8, 9, 10            | 12     | Planned |
+| #   | Lesson                                          | Outline chapters | Topics | Status  |
+| --- | ----------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | CTFs, Web, and Cryptography Challenges          | 1, 2, 3          | 15     | Planned |
+| 2   | Forensics, Reversing, Pwn, and OSINT Challenges | 4, 5, 6, 7       | 17     | Planned |
+| 3   | Write-Ups and the Two Capstones                 | 8, 9, 10         | 15     | Planned |

@@ -6,10 +6,12 @@ Bringing the programme together: how capture-the-flag events work, practice in e
 
 ## Chapter 1: How CTFs Work
 
-1. Jeopardy and attack-defence formats
-2. Platforms and events
-3. Teams and roles
-4. Rules and fair play
+1. Jeopardy format
+2. Attack-defence format
+3. Platforms and events
+4. Teams and roles
+5. Rules and fair play
+6. Tools and note-taking
 
 ## Chapter 2: Web Challenges
 
@@ -22,15 +24,17 @@ Bringing the programme together: how capture-the-flag events work, practice in e
 
 1. What crypto challenges test
 2. A method for crypto challenges
-3. Practice platforms
-4. Linking back to Applied Cryptography
+3. CyberChef and Python helpers
+4. Practice platforms
+5. Linking back to Applied Cryptography
 
 ## Chapter 4: Forensics Challenges
 
 1. What forensics challenges test
 2. A method for forensics challenges
-3. Practice platforms
-4. Linking back to Digital Forensics
+3. File, memory, and capture puzzles
+4. Practice platforms
+5. Linking back to Digital Forensics
 
 ## Chapter 5: Reverse Engineering Challenges
 
@@ -49,27 +53,30 @@ Bringing the programme together: how capture-the-flag events work, practice in e
 ## Chapter 7: OSINT and Miscellaneous Challenges
 
 1. OSINT challenges and their ethics
-2. Steganography and puzzles
-3. Programming challenges
+2. Steganography
+3. Programming and puzzle challenges
 4. Practice platforms
 
 ## Chapter 8: Writing Good Write-Ups
 
 1. Structure of a write-up
 2. Showing reasoning, not only answers
-3. When write-ups may be published
-4. Building a write-up collection
+3. Screenshots and code
+4. When write-ups may be published
+5. Building a write-up collection
 
 ## Chapter 9: Red Team Capstone
 
 1. Scope, rules, and a written plan for the lab
-2. Emulating a public threat profile with the defenders
-3. Purple-team reporting
-4. Fixes and retests
+2. Choosing a public ATT&CK profile
+3. Running the exercise with the defenders watching
+4. Purple-team reporting
+5. Fixes and retests
 
 ## Chapter 10: Blue Team Capstone
 
 1. The scenario and evidence
 2. Detection and triage
-3. Investigation and response
-4. The final report
+3. Investigation
+4. Response and recovery
+5. The final report

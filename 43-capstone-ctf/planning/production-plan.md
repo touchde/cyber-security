@@ -23,18 +23,18 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                   |
 | --------- | ------- | ------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 43 (challenge checkers) |
-| 1         | 1–2     | **English book, all lessons**, each checked (0 errors) and overlap-checked                              |
+| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                              |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                             |
 | 3         | —       | The author's review                                                                                     |
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 10 lessons became 10 chapters with 40 topics (2026-12-10, for the author's review) |
-| Lessons  | 2 lessons (28, 12 topics); book only                                                           |
-| Practice | Legal platforms and course-made challenges                                                     |
-| Look     | New: theme `capstone-ctf`, Syne and Kode Mono, a tug-of-war cover                              |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 10 chapters with 47 topics (2026-12-10, for the author's review) |
+| Lessons  | 3 lessons (15, 17, 15 topics); book only                                                      |
+| Practice | Legal platforms and course-made challenges                                                    |
+| Look     | New: theme `capstone-ctf`, Syne and Kode Mono, a tug-of-war cover                             |
 
 ## Risks
 

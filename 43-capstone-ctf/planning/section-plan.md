@@ -1,6 +1,6 @@
 # Capstone and CTF Practice — Lesson Plan
 
-How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons.
+How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 47 topics, merged into 3 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -24,22 +24,29 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                          | Outline chapters    | Topics |
-| --- | ------------------------------- | ------------------- | ------ |
-| 1   | CTFs and Challenge Categories   | 1, 2, 3, 4, 5, 6, 7 | 28     |
-| 2   | Write-Ups and the Two Capstones | 8, 9, 10            | 12     |
+| #   | Lesson                                          | Outline chapters | Topics |
+| --- | ----------------------------------------------- | ---------------- | ------ |
+| 1   | CTFs, Web, and Cryptography Challenges          | 1, 2, 3          | 15     |
+| 2   | Forensics, Reversing, Pwn, and OSINT Challenges | 4, 5, 6, 7       | 17     |
+| 3   | Write-Ups and the Two Capstones                 | 8, 9, 10         | 15     |
 
-### Lesson 1 — CTFs and Challenge Categories (chapters 1, 2, 3, 4, 5, 6, 7)
+### Lesson 1 — CTFs, Web, and Cryptography Challenges (chapters 1, 2, 3)
 
-Book sections: 1 Jeopardy and attack-defence formats; 2 Platforms and events; 3 Teams and roles; 4 Rules and fair play; 5 What web challenges test; 6 A method for web challenges; 7 Practice platforms; 8 Linking back to Web Application Security; 9 What crypto challenges test; 10 A method for crypto challenges; 11 Practice platforms; 12 Linking back to Applied Cryptography; 13 What forensics challenges test; 14 A method for forensics challenges; 15 Practice platforms; 16 Linking back to Digital Forensics; 17 What reversing challenges test; 18 A method for reversing challenges; 19 Practice platforms; 20 Linking back to Reverse Engineering; 21 What pwn challenges test; 22 A method for pwn challenges; 23 Practice platforms; 24 Linking back to Binary Exploitation; 25 OSINT challenges and their ethics; 26 Steganography and puzzles; 27 Programming challenges; 28 Practice platforms.
+Book sections: 1 Jeopardy format; 2 Attack-defence format; 3 Platforms and events; 4 Teams and roles; 5 Rules and fair play; 6 Tools and note-taking; 7 What web challenges test; 8 A method for web challenges; 9 Practice platforms; 10 Linking back to Web Application Security; 11 What crypto challenges test; 12 A method for crypto challenges; 13 CyberChef and Python helpers; 14 Practice platforms; 15 Linking back to Applied Cryptography.
 
-Steps: CTF formats and rules; for each category, what it tests, a solving method, a course-made warm-up challenge, practice platforms, and the course to revisit.
+Steps: CTF formats, platforms, teams, rules, tools, and notes; for web and crypto challenges: what each tests, a solving method, a course-made warm-up challenge, CyberChef and Python helpers, practice platforms, and the course to revisit.
 
-### Lesson 2 — Write-Ups and the Two Capstones (chapters 8, 9, 10)
+### Lesson 2 — Forensics, Reversing, Pwn, and OSINT Challenges (chapters 4, 5, 6, 7)
 
-Book sections: 1 Structure of a write-up; 2 Showing reasoning, not only answers; 3 When write-ups may be published; 4 Building a write-up collection; 5 Scope, rules, and a written plan for the lab; 6 Emulating a public threat profile with the defenders; 7 Purple-team reporting; 8 Fixes and retests; 9 The scenario and evidence; 10 Detection and triage; 11 Investigation and response; 12 The final report.
+Book sections: 1 What forensics challenges test; 2 A method for forensics challenges; 3 File, memory, and capture puzzles; 4 Practice platforms; 5 Linking back to Digital Forensics; 6 What reversing challenges test; 7 A method for reversing challenges; 8 Practice platforms; 9 Linking back to Reverse Engineering; 10 What pwn challenges test; 11 A method for pwn challenges; 12 Practice platforms; 13 Linking back to Binary Exploitation; 14 OSINT challenges and their ethics; 15 Steganography; 16 Programming and puzzle challenges; 17 Practice platforms.
 
-Steps: a write-up template and publishing rules; the purple-team capstone planned with a scope document, run with defenders in the lab SOC, and reported with fixes; the blue-team capstone investigated from a prepared evidence set to a final report.
+Steps: the same for forensics, reversing, pwn, and OSINT and miscellaneous challenges, each with a course-made warm-up, practice platforms, and the course to revisit; OSINT ethics restated.
+
+### Lesson 3 — Write-Ups and the Two Capstones (chapters 8, 9, 10)
+
+Book sections: 1 Structure of a write-up; 2 Showing reasoning, not only answers; 3 Screenshots and code; 4 When write-ups may be published; 5 Building a write-up collection; 6 Scope, rules, and a written plan for the lab; 7 Choosing a public ATT&CK profile; 8 Running the exercise with the defenders watching; 9 Purple-team reporting; 10 Fixes and retests; 11 The scenario and evidence; 12 Detection and triage; 13 Investigation; 14 Response and recovery; 15 The final report.
+
+Steps: a write-up template, screenshots and code, and publishing rules; the purple-team capstone planned with a scope document and a public ATT&CK profile, run with defenders watching in the lab SOC, and reported with fixes and retests; the blue-team capstone investigated from a prepared evidence set to a final report.
 
 ## Promises Between Lessons
 
