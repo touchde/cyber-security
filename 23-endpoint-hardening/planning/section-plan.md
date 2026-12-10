@@ -1,6 +1,6 @@
 # Endpoint and System Hardening — Lesson Plan
 
-How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons.
+How the 12 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 12 chapters with 65 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -27,32 +27,39 @@ How the 12 outline chapters become lessons, so every topic has a place. Planned 
 
 | #   | Lesson                                                   | Outline chapters | Topics |
 | --- | -------------------------------------------------------- | ---------------- | ------ |
-| 1   | Why Harden, Attack Surface, Baselines, and Windows       | 1, 2, 3, 4       | 16     |
-| 2   | Linux, macOS, Allow-Listing, and EDR                     | 5, 6, 7, 8       | 16     |
-| 3   | Patching, Configuration as Code, Auditing, and a Project | 9, 10, 11, 12    | 16     |
+| 1   | Why Harden, Attack Surface, and Baselines                | 1, 2, 3          | 15     |
+| 2   | Hardening Windows and Linux                              | 4, 5             | 14     |
+| 3   | macOS, Allow-Listing, and EDR                            | 6, 7, 8          | 17     |
+| 4   | Patching, Configuration as Code, Auditing, and a Project | 9, 10, 11, 12    | 19     |
 
-### Lesson 1 — Why Harden, Attack Surface, Baselines, and Windows (chapters 1, 2, 3, 4)
+### Lesson 1 — Why Harden, Attack Surface, and Baselines (chapters 1, 2, 3)
 
-Book sections: 1 Default settings and attackers; 2 Hardening in the incident record; 3 Usability against security; 4 A hardening programme; 5 Services, ports, and software; 6 Removing what is not needed; 7 Least privilege on endpoints; 8 Measuring attack surface; 9 CIS Benchmarks and levels; 10 Microsoft and Apple baselines; 11 STIGs in short; 12 Choosing and adapting a baseline; 13 Local policy and Group Policy; 14 Credential protection: LSA protection and Credential Guard; 15 Attack surface reduction rules; 16 PowerShell and logging settings.
+Book sections: 1 Default settings and attackers; 2 Hardening in incident reports; 3 Usability against security; 4 A hardening programme; 5 Services and open ports; 6 Installed software and features; 7 Removing what is not needed; 8 Least privilege and local admin rights; 9 Browser and Office settings; 10 Measuring attack surface; 11 CIS Benchmarks and their levels; 12 Microsoft security baselines; 13 Apple and mSCP baselines; 14 DISA STIGs in short; 15 Choosing and adapting a baseline.
 
-Steps: incidents that came from default settings; services and open ports listed on each platform and trimmed; CIS Benchmark levels read; a Windows baseline applied with Group Policy, LSA protection, Credential Guard where supported, ASR rules in audit then block mode, PowerShell logging.
+Steps: incidents caused by default settings; services, ports, software, and features listed on each platform and trimmed; local admin rights removed; browser and Office settings; CIS levels read; Microsoft, Apple mSCP, and STIG baselines compared; a baseline chosen and adapted.
 
-### Lesson 2 — Linux, macOS, Allow-Listing, and EDR (chapters 5, 6, 7, 8)
+### Lesson 2 — Hardening Windows and Linux (chapters 4, 5)
 
-Book sections: 1 Accounts, SSH, and sudo; 2 Kernel settings with sysctl; 3 AppArmor and SELinux; 4 Auditing with auditd; 5 FileVault, Gatekeeper, and SIP; 6 Firewall and sharing settings; 7 Configuration profiles; 8 Logs on macOS; 9 Why allow-listing works; 10 App Control for Business and AppLocker; 11 fapolicyd on Linux; 12 Rolling out without breaking work; 13 What EDR sees; 14 Microsoft Defender policy; 15 Open-source agents: Wazuh and osquery; 16 Tamper protection and exclusions.
+Book sections: 1 Local policy and Group Policy; 2 Account and password policy; 3 LSA protection and Credential Guard; 4 Attack surface reduction rules; 5 SMB, LLMNR, and legacy protocols; 6 PowerShell logging and constrained language; 7 BitLocker; 8 Accounts and sudo; 9 SSH hardening; 10 Kernel settings with sysctl; 11 AppArmor and SELinux; 12 File permissions and mount options; 13 auditd rules; 14 Automatic updates.
 
-Steps: SSH and sudo hardened on Ubuntu, sysctl settings, an AppArmor profile, auditd rules; macOS FileVault, Gatekeeper, SIP, and a configuration profile; App Control for Business on `win-1` and fapolicyd on Linux rolled out in audit mode first; Defender policy, Wazuh agents, osquery, and tamper protection.
+Steps: a Windows baseline with Group Policy on `win-1`; password policy; LSA protection and Credential Guard where supported; ASR rules in audit then block mode; SMB signing and LLMNR off; PowerShell logging; BitLocker; on Ubuntu: sudo, SSH, sysctl, an AppArmor profile, mount options, auditd rules, and unattended upgrades.
 
-### Lesson 3 — Patching, Configuration as Code, Auditing, and a Project (chapters 9, 10, 11, 12)
+### Lesson 3 — macOS, Allow-Listing, and EDR (chapters 6, 7, 8)
 
-Book sections: 1 Patch cycles and urgency; 2 Windows Update for Business and WSUS; 3 Unattended upgrades on Linux; 4 Third-party software; 5 Why configuration as code; 6 Ansible for hardening; 7 Drift detection; 8 Reviewing changes; 9 Lynis and OpenSCAP; 10 CIS-CAT and policy reports; 11 osquery checks across machines; 12 Reporting compliance; 13 The fleet and the baseline; 14 Automating hardening; 15 Auditing; 16 The report.
+Book sections: 1 FileVault; 2 Gatekeeper and notarisation; 3 System Integrity Protection; 4 Firewall and sharing settings; 5 Configuration profiles; 6 Logs on macOS; 7 Why allow-listing works; 8 App Control for Business; 9 AppLocker; 10 fapolicyd on Linux; 11 Audit mode and rollout; 12 What EDR sees; 13 Microsoft Defender policy; 14 Wazuh agents; 15 osquery; 16 Tamper protection; 17 Exclusions done carefully.
 
-Steps: unattended upgrades and Windows Update rings; third-party updates; an Ansible role that hardens Ubuntu and checks drift; Lynis and OpenSCAP scores before and after; osquery checks across the fleet; the project: a fleet hardened from code, audited, and reported.
+Steps: FileVault, Gatekeeper, SIP, firewall, and a configuration profile in a macOS VM (read-only checks on the Mac); App Control for Business, AppLocker, and fapolicyd rolled out in audit mode first; Defender policy, Wazuh agents, osquery, tamper protection, and careful exclusions.
+
+### Lesson 4 — Patching, Configuration as Code, Auditing, and a Project (chapters 9, 10, 11, 12)
+
+Book sections: 1 Patch cycles and urgency; 2 Windows Update for Business and WSUS; 3 Unattended upgrades on Linux; 4 macOS updates; 5 Third-party software; 6 Measuring patch status; 7 Why configuration as code; 8 Ansible roles for hardening; 9 Drift detection; 10 Reviewing changes in Git; 11 Lynis; 12 OpenSCAP; 13 CIS-CAT Lite; 14 osquery checks across machines; 15 Reporting compliance; 16 The fleet and the baseline; 17 Automating hardening; 18 Auditing; 19 The report.
+
+Steps: Windows Update rings, unattended upgrades, macOS updates, and third-party updates; patch status measured; an Ansible role that hardens Ubuntu and checks drift; Lynis, OpenSCAP, and CIS-CAT scores before and after; osquery checks; the project: a fleet hardened from code, audited, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                      | Kept in                        |
 | ------- | ---------------------------- | ------------------------------ |
 | 22      | Network controls             | 1                              |
-| 3       | Scanning for missing patches | Vulnerability Management (24)  |
-| 2       | EDR alerts                   | Security Operations (SOC) (25) |
+| 4       | Scanning for missing patches | Vulnerability Management (24)  |
+| 3       | EDR alerts                   | Security Operations (SOC) (25) |

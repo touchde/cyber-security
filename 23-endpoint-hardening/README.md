@@ -5,7 +5,7 @@ Making Windows, Linux, and macOS machines hard to attack and keeping them that w
 **Path:** Defensive
 **Before this course:** Network Defense.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons; Windows, Linux, and macOS hardened against baselines, measured before and after, and automated with Ansible. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 12 chapters with 65 topics, merged into 4 lessons; Windows, Linux, and macOS hardened against baselines, measured before and after, and automated with Ansible. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,6 +21,7 @@ Making Windows, Linux, and macOS machines hard to attack and keeping them that w
 
 | #   | Lesson                                                   | Outline chapters | Topics | Status  |
 | --- | -------------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Why Harden, Attack Surface, Baselines, and Windows       | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Linux, macOS, Allow-Listing, and EDR                     | 5, 6, 7, 8       | 16     | Planned |
-| 3   | Patching, Configuration as Code, Auditing, and a Project | 9, 10, 11, 12    | 16     | Planned |
+| 1   | Why Harden, Attack Surface, and Baselines                | 1, 2, 3          | 15     | Planned |
+| 2   | Hardening Windows and Linux                              | 4, 5             | 14     | Planned |
+| 3   | macOS, Allow-Listing, and EDR                            | 6, 7, 8          | 17     | Planned |
+| 4   | Patching, Configuration as Code, Auditing, and a Project | 9, 10, 11, 12    | 19     | Planned |
