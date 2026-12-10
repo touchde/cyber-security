@@ -6,45 +6,52 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 
 ## Chapter 1: Surface, Deep, and Dark Web
 
-1. Three layers of the web
-2. Why anonymity networks exist
-3. Legitimate uses: journalists, activists, privacy
-4. Myths and media
+1. The surface web
+2. The deep web
+3. Darknets and the dark web
+4. Why anonymity networks exist
+5. Legitimate uses: journalists, activists, privacy
+6. Myths and media
 
 ## Chapter 2: How Tor Works
 
 1. Onion routing
-2. Relays, guards, and exits
-3. Directory authorities and consensus
-4. Tor's threat model
+2. Relays: guards, middles, and exits
+3. Circuits and streams
+4. Directory authorities and consensus
+5. Bridges and pluggable transports
+6. Tor's threat model and its limits
 
 ## Chapter 3: Onion Services
 
 1. How onion addresses work
-2. Introduction and rendezvous
+2. Introduction points and rendezvous
 3. Client authorisation
-4. Who runs onion services and why
+4. Onion-Location and legitimate sites
+5. Who runs onion services and why
 
 ## Chapter 4: I2P and Other Anonymity Networks
 
-1. I2P
+1. I2P and garlic routing
 2. Freenet/Hyphanet
 3. Mixnets: Nym and Loopix
 4. Comparing networks
 
 ## Chapter 5: Using Tor Safely
 
-1. Tor Browser and its settings
+1. Tor Browser and its security levels
 2. Tails
-3. What Tor does not protect
-4. Safe habits
+3. Whonix
+4. What Tor does not protect
+5. Safe habits
 
 ## Chapter 6: VPNs, Proxies, and What They Hide
 
 1. What a VPN hides and from whom
 2. Proxies and SOCKS
-3. Choosing a VPN
+3. Choosing a VPN: logs, jurisdiction, audits
 4. VPNs against Tor
+5. DNS and WebRTC leaks
 
 ## Chapter 7: Operational Security and Anonymity Mistakes
 
@@ -52,13 +59,15 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 2. Mistakes from public court cases
 3. Browser fingerprinting
 4. Metadata leaks
+5. Writing style and time zones
 
 ## Chapter 8: How Criminal Markets and Forums Work
 
 1. Market models in public research
-2. Escrow, reputation, and exit scams
-3. Forums and access brokers
-4. What takedowns show
+2. Escrow and reputation
+3. Exit scams
+4. Forums and access brokers
+5. What takedowns show
 
 ## Chapter 9: Ransomware Leak Sites and Extortion
 
@@ -70,9 +79,10 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 ## Chapter 10: Cryptocurrency and Blockchain Tracing
 
 1. Bitcoin's public ledger
-2. Clustering and heuristics
-3. Mixers, privacy coins, and sanctions
-4. Tracing in public cases
+2. Clustering heuristics
+3. Mixers and privacy coins
+4. Sanctions
+5. Tracing in public cases
 
 ## Chapter 11: Dark Web Monitoring for Defenders
 
@@ -99,5 +109,6 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 
 1. Planning the service
 2. Running it with Tor
-3. Client authorisation and hardening
-4. Monitoring and write-up
+3. Client authorisation
+4. Hardening
+5. Monitoring and write-up

@@ -1,6 +1,6 @@
 # Anonymity, Privacy, and the Dark Web — Lesson Plan
 
-How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 4 lessons.
+How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 67 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,36 +25,36 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                                      | Outline chapters | Topics |
-| --- | ----------------------------------------------------------- | ---------------- | ------ |
-| 1   | Layers, Tor, Onion Services, and Other Networks             | 1, 2, 3, 4       | 16     |
-| 2   | Safe Use, VPNs, and OPSEC                                   | 5, 6, 7          | 12     |
-| 3   | Markets, Extortion, Tracing, Monitoring, and Investigations | 8, 9, 10, 11, 12 | 20     |
-| 4   | Law, Ethics, and an Onion Service                           | 13, 14           | 8      |
+| #   | Lesson                                      | Outline chapters | Topics |
+| --- | ------------------------------------------- | ---------------- | ------ |
+| 1   | Layers, Tor, and Onion Services             | 1, 2, 3          | 17     |
+| 2   | Other Networks, Safe Use, VPNs, and OPSEC   | 4, 5, 6, 7       | 19     |
+| 3   | Markets, Extortion, Tracing, and Monitoring | 8, 9, 10, 11     | 18     |
+| 4   | Investigations, Law, and an Onion Service   | 12, 13, 14       | 13     |
 
-### Lesson 1 — Layers, Tor, Onion Services, and Other Networks (chapters 1, 2, 3, 4)
+### Lesson 1 — Layers, Tor, and Onion Services (chapters 1, 2, 3)
 
-Book sections: 1 Three layers of the web; 2 Why anonymity networks exist; 3 Legitimate uses: journalists, activists, privacy; 4 Myths and media; 5 Onion routing; 6 Relays, guards, and exits; 7 Directory authorities and consensus; 8 Tor's threat model; 9 How onion addresses work; 10 Introduction and rendezvous; 11 Client authorisation; 12 Who runs onion services and why; 13 I2P; 14 Freenet/Hyphanet; 15 Mixnets: Nym and Loopix; 16 Comparing networks.
+Book sections: 1 The surface web; 2 The deep web; 3 Darknets and the dark web; 4 Why anonymity networks exist; 5 Legitimate uses: journalists, activists, privacy; 6 Myths and media; 7 Onion routing; 8 Relays: guards, middles, and exits; 9 Circuits and streams; 10 Directory authorities and consensus; 11 Bridges and pluggable transports; 12 Tor's threat model and its limits; 13 How onion addresses work; 14 Introduction points and rendezvous; 15 Client authorisation; 16 Onion-Location and legitimate sites; 17 Who runs onion services and why.
 
-Steps: the three layers drawn; Tor installed and a circuit inspected in Tor Browser; relays and consensus read from public metrics; onion address structure; I2P and mixnets compared in a table.
+Steps: the layers drawn; legitimate uses; myths; Tor installed and a circuit inspected in Tor Browser; relays and consensus read from public metrics; bridges; Tor's threat model; onion address structure; introduction and rendezvous; client authorisation; Onion-Location on legitimate sites.
 
-### Lesson 2 — Safe Use, VPNs, and OPSEC (chapters 5, 6, 7)
+### Lesson 2 — Other Networks, Safe Use, VPNs, and OPSEC (chapters 4, 5, 6, 7)
 
-Book sections: 1 Tor Browser and its settings; 2 Tails; 3 What Tor does not protect; 4 Safe habits; 5 What a VPN hides and from whom; 6 Proxies and SOCKS; 7 Choosing a VPN; 8 VPNs against Tor; 9 OPSEC basics; 10 Mistakes from public court cases; 11 Browser fingerprinting; 12 Metadata leaks.
+Book sections: 1 I2P and garlic routing; 2 Freenet/Hyphanet; 3 Mixnets: Nym and Loopix; 4 Comparing networks; 5 Tor Browser and its security levels; 6 Tails; 7 Whonix; 8 What Tor does not protect; 9 Safe habits; 10 What a VPN hides and from whom; 11 Proxies and SOCKS; 12 Choosing a VPN: logs, jurisdiction, audits; 13 VPNs against Tor; 14 DNS and WebRTC leaks; 15 OPSEC basics; 16 Mistakes from public court cases; 17 Browser fingerprinting; 18 Metadata leaks; 19 Writing style and time zones.
 
-Steps: Tor Browser security levels; Tails booted in UTM; what Tor does not protect; a VPN's view drawn; fingerprinting checked with EFF's Cover Your Tracks; OPSEC failures from public court cases.
+Steps: I2P, Hyphanet, and mixnets compared; Tor Browser security levels; Tails booted in UTM; Whonix named; what Tor does not protect; a VPN's view drawn; proxies; choosing a VPN; DNS and WebRTC leaks checked; fingerprinting with EFF's Cover Your Tracks; OPSEC failures from public court cases.
 
-### Lesson 3 — Markets, Extortion, Tracing, Monitoring, and Investigations (chapters 8, 9, 10, 11, 12)
+### Lesson 3 — Markets, Extortion, Tracing, and Monitoring (chapters 8, 9, 10, 11)
 
-Book sections: 1 Market models in public research; 2 Escrow, reputation, and exit scams; 3 Forums and access brokers; 4 What takedowns show; 5 Double and triple extortion; 6 Leak sites as seen in research; 7 Affiliates and ransomware-as-a-service; 8 What victims should and should not do; 9 Bitcoin's public ledger; 10 Clustering and heuristics; 11 Mixers, privacy coins, and sanctions; 12 Tracing in public cases; 13 What organisations monitor for; 14 Commercial and open-source monitoring; 15 Leaked credentials and data; 16 Acting on findings; 17 Case studies from court records; 18 Mistakes that identified people; 19 Cooperation between agencies; 20 Lessons for defenders.
+Book sections: 1 Market models in public research; 2 Escrow and reputation; 3 Exit scams; 4 Forums and access brokers; 5 What takedowns show; 6 Double and triple extortion; 7 Leak sites as seen in research; 8 Affiliates and ransomware-as-a-service; 9 What victims should and should not do; 10 Bitcoin's public ledger; 11 Clustering heuristics; 12 Mixers and privacy coins; 13 Sanctions; 14 Tracing in public cases; 15 What organisations monitor for; 16 Commercial and open-source monitoring; 17 Leaked credentials and data; 18 Acting on findings.
 
-Steps: market and forum models from academic research; extortion models from public reports; a public case traced on a block explorer; a dark web monitoring plan for Acme Co.; investigation case studies from court records.
+Steps: market and forum models from academic research; escrow, reputation, and exit scams; access brokers; takedowns; extortion and RaaS from public reports; victim guidance; a public case traced on a block explorer; mixers, privacy coins, and sanctions; a monitoring plan for Acme Co.
 
-### Lesson 4 — Law, Ethics, and an Onion Service (chapters 13, 14)
+### Lesson 4 — Investigations, Law, and an Onion Service (chapters 12, 13, 14)
 
-Book sections: 1 Laws on access and content; 2 Research ethics; 3 Personal safety and wellbeing; 4 Rules for this course; 5 Planning the service; 6 Running it with Tor; 7 Client authorisation and hardening; 8 Monitoring and write-up.
+Book sections: 1 Case studies from court records; 2 Mistakes that identified people; 3 Cooperation between agencies; 4 Lessons for defenders; 5 Laws on access and content; 6 Research ethics; 7 Personal safety and wellbeing; 8 Rules for this course; 9 Planning the service; 10 Running it with Tor; 11 Client authorisation; 12 Hardening; 13 Monitoring and write-up.
 
-Steps: laws and ethics; the project: the reader's own onion service built in Docker, client authorisation, hardening, and monitoring.
+Steps: investigation case studies from court records; laws, ethics, and wellbeing; the project: the reader's own onion service in Docker with client authorisation, hardening, and monitoring.
 
 ## Promises Between Lessons
 

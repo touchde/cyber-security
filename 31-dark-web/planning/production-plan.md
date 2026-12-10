@@ -29,12 +29,12 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 ## Decisions
 
-| Decision | Answer                                                                                         |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 14 lessons became 14 chapters with 56 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (16, 12, 20, 8 topics); book only                                                    |
-| Rule     | No visits to criminal sites; only the reader's own onion service                               |
-| Look     | New: theme `dark-web`, Geist and Iosevka, the Tor logo, a Kampong Phluk cover                  |
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 14 chapters with 67 topics (2026-12-10, for the author's review) |
+| Lessons  | 4 lessons (17, 19, 18, 13 topics); book only                                                  |
+| Rule     | No visits to criminal sites; only the reader's own onion service                              |
+| Look     | New: theme `dark-web`, Geist and Iosevka, the Tor logo, a Kampong Phluk cover                 |
 
 ## Risks
 

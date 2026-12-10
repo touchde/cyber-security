@@ -5,7 +5,7 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 **Path:** Defensive
 **Before this course:** Cyber Threat Intelligence.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 4 lessons; how anonymity networks work, safe use, criminal ecosystems taught only from public research and court records, defender monitoring, and the reader's own onion service. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 67 topics, merged into 4 lessons; how anonymity networks work, safe use, criminal ecosystems taught only from public research and court records, defender monitoring, and the reader's own onion service. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,9 +19,9 @@ How Tor, onion services, and other anonymity networks work, what VPNs and proxie
 
 ## Lessons
 
-| #   | Lesson                                                      | Outline chapters | Topics | Status  |
-| --- | ----------------------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Layers, Tor, Onion Services, and Other Networks             | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Safe Use, VPNs, and OPSEC                                   | 5, 6, 7          | 12     | Planned |
-| 3   | Markets, Extortion, Tracing, Monitoring, and Investigations | 8, 9, 10, 11, 12 | 20     | Planned |
-| 4   | Law, Ethics, and an Onion Service                           | 13, 14           | 8      | Planned |
+| #   | Lesson                                      | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Layers, Tor, and Onion Services             | 1, 2, 3          | 17     | Planned |
+| 2   | Other Networks, Safe Use, VPNs, and OPSEC   | 4, 5, 6, 7       | 19     | Planned |
+| 3   | Markets, Extortion, Tracing, and Monitoring | 8, 9, 10, 11     | 18     | Planned |
+| 4   | Investigations, Law, and an Onion Service   | 12, 13, 14       | 13     | Planned |
