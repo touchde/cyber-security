@@ -25,7 +25,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                             |
 | --------- | ------- | ----------------------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 06 (ShellCheck, PSScriptAnalyzer) |
-| 1         | 1–2     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                        |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                        |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                                       |
 | 3         | —       | The author's review                                                                                               |
 
@@ -33,8 +33,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                                                                     |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Outline  | The draft's 11 lessons became 11 chapters with 44 topics (2026-12-10, for the author's review)                                             |
-| Lessons  | 2 lessons (20, 24 topics); book only                                                                                                       |
+| Outline  | The draft's 0 lessons became 11 chapters with 65 topics (2026-12-10, for the author's review)                                              |
+| Lessons  | 4 lessons (17, 13, 13, 22 topics); book only                                                                                               |
 | Tools    | Bash 5, PowerShell 7.7, ShellCheck, PSScriptAnalyzer, jq                                                                                   |
 | Look     | New: theme `scripting-bash-powershell`, Rubik and Ubuntu Mono, the Bash and PowerShell logos, a Central Market cover (see the book design) |
 

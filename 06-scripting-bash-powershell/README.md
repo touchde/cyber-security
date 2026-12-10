@@ -5,7 +5,7 @@ Automating security work in the two shells every analyst meets: Bash on Linux an
 **Path:** Foundations
 **Before this course:** Linux, and Windows and Active Directory Fundamentals.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 2 lessons; security tasks scripted in Bash and PowerShell, from failed logins to a signed daily check. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 11 chapters with 65 topics, merged into 4 lessons; security tasks scripted in Bash and PowerShell, from failed logins to a signed daily check. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,7 +19,9 @@ Automating security work in the two shells every analyst meets: Bash on Linux an
 
 ## Lessons
 
-| #   | Lesson                             | Outline chapters   | Topics | Status  |
-| --- | ---------------------------------- | ------------------ | ------ | ------- |
-| 1   | Bash for Security Work             | 1, 2, 3, 4, 5      | 20     | Planned |
-| 2   | PowerShell, Logs, and Safe Scripts | 6, 7, 8, 9, 10, 11 | 24     | Planned |
+| #   | Lesson                                      | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Why Script, and Bash Basics                 | 1, 2, 3          | 17     | Planned |
+| 2   | Bash Text Processing and Scheduling         | 4, 5             | 13     | Planned |
+| 3   | PowerShell Objects and Scripts              | 6, 7             | 13     | Planned |
+| 4   | Remoting, Logs, Safe Scripts, and a Project | 8, 9, 10, 11     | 22     | Planned |

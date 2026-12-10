@@ -1,6 +1,6 @@
 # Scripting With Bash and PowerShell — Lesson Plan
 
-How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 2 lessons.
+How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 65 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -26,28 +26,42 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                             | Outline chapters   | Topics |
-| --- | ---------------------------------- | ------------------ | ------ |
-| 1   | Bash for Security Work             | 1, 2, 3, 4, 5      | 20     |
-| 2   | PowerShell, Logs, and Safe Scripts | 6, 7, 8, 9, 10, 11 | 24     |
+| #   | Lesson                                      | Outline chapters | Topics |
+| --- | ------------------------------------------- | ---------------- | ------ |
+| 1   | Why Script, and Bash Basics                 | 1, 2, 3          | 17     |
+| 2   | Bash Text Processing and Scheduling         | 4, 5             | 13     |
+| 3   | PowerShell Objects and Scripts              | 6, 7             | 13     |
+| 4   | Remoting, Logs, Safe Scripts, and a Project | 8, 9, 10, 11     | 22     |
 
-### Lesson 1 — Bash for Security Work (chapters 1, 2, 3, 4, 5)
+### Lesson 1 — Why Script, and Bash Basics (chapters 1, 2, 3)
 
-Book sections: 1 Repetitive security tasks; 2 Bash or PowerShell; 3 Reading scripts before running them; 4 A script's shape: input, work, output; 5 Shebang and running scripts; 6 Variables and quoting; 7 Arguments and reading input; 8 Exit codes; 9 if and test; 10 case; 11 for and while loops; 12 Safe defaults: set -euo pipefail; 13 Functions; 14 grep, sed, and awk in scripts; 15 jq for JSON; 16 ShellCheck; 17 cron syntax; 18 systemd timers; 19 Logging from scheduled scripts; 20 cron as a persistence trick.
+Book sections: 1 Repetitive security tasks worth automating; 2 Bash or PowerShell: when to use which; 3 Reading a script before running it; 4 A script's shape: input, work, output, exit code; 5 Shebang lines and running scripts; 6 Variables and assignment; 7 Quoting: single, double, and none; 8 Command substitution; 9 Arguments: $1, $@, and shift; 10 Reading input with read; 11 Exit codes and $?; 12 if, test, and [[]]; 13 String, number, and file tests; 14 case statements; 15 for loops; 16 while and until loops; 17 Safe defaults: set -euo pipefail.
 
-Steps (in the VM `ubuntu` unless noted): a dangerous one-liner from the internet read line by line; Bash and PowerShell side by side; `~/lab/scripts/failed-logins.sh` grown topic by topic: shebang and `chmod +x`, variables and a quoting bug, arguments and `read`, exit codes; `if`, `test`, and `case` on a log line's type; loops over users and log files; `set -euo pipefail` catching a silent failure; functions; `grep`, `sed`, and `awk` extracting IP addresses; `jq` on a JSON alert; ShellCheck finding bugs; a cron job and a systemd timer running the script, with logging; a planted cron job found as persistence.
+Steps (in the VM `ubuntu` unless noted): a one-liner from the internet read line by line; Bash and PowerShell side by side; `~/lab/scripts/failed-logins.sh` grown topic by topic: shebang and `chmod +x`, variables, a quoting bug, command substitution, arguments and `shift`, `read`, exit codes; `[[ ]]` tests on files and strings; `case` on a log line's type; loops over users and logs; `set -euo pipefail` catching a silent failure.
 
-### Lesson 2 — PowerShell, Logs, and Safe Scripts (chapters 6, 7, 8, 9, 10, 11)
+### Lesson 2 — Bash Text Processing and Scheduling (chapters 4, 5)
 
-Book sections: 1 Objects, properties, and methods; 2 Filtering and sorting; 3 Formatting and exporting; 4 Working with CSV and JSON; 5 Scripts and parameters; 6 Advanced functions; 7 Errors: try, catch, and ErrorAction; 8 Modules; 9 WinRM and SSH remoting; 10 Invoke-Command on many machines; 11 Just Enough Administration; 12 Remoting as a lateral movement path; 13 Linux logs with journalctl and Bash; 14 Windows logs with Get-WinEvent; 15 Counting and summarising events; 16 Reports from logs; 17 Execution policy and what it is not; 18 Signing PowerShell scripts; 19 Script logging and AMSI; 20 Secrets out of scripts; 21 The checks to automate; 22 The Linux script; 23 The Windows script; 24 Scheduling and reports.
+Book sections: 1 Functions and local variables; 2 Arrays; 3 grep in scripts; 4 sed for edits; 5 awk for columns; 6 jq for JSON; 7 Here documents and temporary files; 8 ShellCheck; 9 cron syntax; 10 User and system crontabs; 11 systemd timers; 12 Logging from scheduled scripts; 13 cron and timers as persistence: how to find them.
 
-Steps (on the Mac with `pwsh` and in `win-1`): objects with `Get-Member`; `Where-Object` and `Sort-Object` on processes; `Export-Csv` and `ConvertTo-Json`; `~/lab/scripts/Get-LocalAdmins.ps1` with parameters, an advanced function with `[CmdletBinding()]`, `try`/`catch`, and a module; remoting over SSH to `win-1` and `Invoke-Command` on two machines; a JEA endpoint allowing only two commands; remoting events defenders watch; `journalctl` summaries in Bash and `Get-WinEvent` summaries of 4625 in PowerShell; a combined report; execution policy bypassed in one line and why it is not security; a script signed with a lab certificate; script block logging and AMSI shown in events; secrets from environment variables and SecretManagement; the project: daily checks scripted for Linux and Windows, scheduled, and writing one report.
+Steps: functions with `local`; arrays of IP addresses; `grep`, `sed`, and `awk` extracting fields; `jq` on a JSON alert; here documents and `mktemp`; ShellCheck finding bugs; crontab entries and a systemd timer running the script with logging; a planted cron job found.
+
+### Lesson 3 — PowerShell Objects and Scripts (chapters 6, 7)
+
+Book sections: 1 Objects, properties, and methods; 2 Filtering with Where-Object; 3 Sorting and grouping; 4 Calculated properties; 5 Formatting output; 6 CSV and JSON in and out; 7 Scripts and param blocks; 8 Parameter validation; 9 Advanced functions and CmdletBinding; 10 Errors: try, catch, and ErrorAction; 11 Writing output, verbose, and warnings; 12 Modules; 13 Pester tests in short.
+
+Steps (on the Mac with `pwsh` and in `win-1`): `Get-Member` on processes; filtering, sorting, grouping, and calculated properties; `Export-Csv` and `ConvertTo-Json`; `~/lab/scripts/Get-LocalAdmins.ps1` with a param block and validation; an advanced function; `try`/`catch`; verbose output; a module; a Pester test.
+
+### Lesson 4 — Remoting, Logs, Safe Scripts, and a Project (chapters 8, 9, 10, 11)
+
+Book sections: 1 WinRM and SSH remoting; 2 Enter-PSSession and Invoke-Command; 3 Running on many machines; 4 Just Enough Administration; 5 Remoting events defenders watch; 6 Linux logs with journalctl; 7 auth.log and failed logins in Bash; 8 Windows logs with Get-WinEvent; 9 Filtering by ID and time; 10 Counting and summarising events; 11 A combined report; 12 Execution policy and what it is not; 13 Signing PowerShell scripts; 14 Script block and transcription logging; 15 AMSI; 16 Secrets out of scripts: environment and SecretManagement; 17 Safe file and input handling; 18 Choosing the checks; 19 The Linux script; 20 The Windows script; 21 Scheduling both; 22 The daily report.
+
+Steps: SSH remoting to `win-1`, `Invoke-Command` on two machines, a JEA endpoint, and the events it writes; `journalctl` and `auth.log` summaries in Bash; `Get-WinEvent` summaries of 4625; a combined report; execution policy bypassed in one line and why it is not security; a script signed with a lab certificate; logging and AMSI events; secrets from the environment and SecretManagement; the project: daily checks scripted, scheduled, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                             | Kept in                                       |
 | ------- | ----------------------------------- | --------------------------------------------- |
-| 03      | Commands typed by hand              | 1                                             |
-| 05      | Event IDs that matter               | 2                                             |
-| 2       | Remoting as a lateral movement path | Red Teaming and Adversary Emulation (21)      |
-| 2       | Script logging                      | Detection Engineering and Threat Hunting (26) |
+| 03      | Commands typed by hand              | 1–2                                           |
+| 05      | Event IDs that matter               | 4                                             |
+| 4       | Remoting as a lateral movement path | Red Teaming and Adversary Emulation (21)      |
+| 4       | Script logging                      | Detection Engineering and Threat Hunting (26) |
