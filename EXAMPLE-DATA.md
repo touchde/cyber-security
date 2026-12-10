@@ -50,3 +50,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 22 Network Defense    | 59220–59224 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
 | 23 Hardening          | 59230–59232 Wazuh and reports                  | fleet VMs; `cs-hard-*`                                      |
 | 24 Vulnerability Mgmt | 59240–59243 OpenVAS, DefectDojo                | `cs-vm-*`                                                   |
+| 25 SOC                | 59250–59256 SIEM, cases, SOAR                  | `cs-soc-*`                                                  |
