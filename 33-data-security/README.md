@@ -5,7 +5,7 @@ Protecting the data itself: finding and classifying it, encryption at rest, key 
 **Path:** Engineering
 **Before this course:** Secure Development and DevSecOps.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 2 lessons; a synthetic clinic dataset classified, encrypted, tokenised, backed up immutably, recovered, and deleted provably. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 11 chapters with 56 topics, merged into 4 lessons; a synthetic clinic dataset classified, encrypted, tokenised, backed up immutably, recovered, and deleted provably. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,7 +19,9 @@ Protecting the data itself: finding and classifying it, encryption at rest, key 
 
 ## Lessons
 
-| #   | Lesson                                                                   | Outline chapters      | Topics | Status  |
-| --- | ------------------------------------------------------------------------ | --------------------- | ------ | ------- |
-| 1   | Data, Classification, Encryption, and Keys                               | 1, 2, 3, 4            | 16     | Planned |
-| 2   | DLP, Tokenisation, Databases, Backups, Recovery, Deletion, and a Project | 5, 6, 7, 8, 9, 10, 11 | 28     | Planned |
+| #   | Lesson                               | Outline chapters | Topics | Status  |
+| --- | ------------------------------------ | ---------------- | ------ | ------- |
+| 1   | Data, Classification, and Encryption | 1, 2, 3          | 15     | Planned |
+| 2   | Keys, DLP, and Tokenisation          | 4, 5, 6          | 16     | Planned |
+| 3   | Databases, Backups, and Recovery     | 7, 8, 9          | 15     | Planned |
+| 4   | Deletion and a Project               | 10, 11           | 10     | Planned |

@@ -13,52 +13,62 @@ Protecting the data itself: finding and classifying it, encryption at rest, key 
 
 ## Chapter 2: Finding and Classifying Data
 
-1. Data inventories
+1. Data inventories and maps
 2. Classification levels
 3. Discovery tools
-4. Labelling and ownership
+4. Labelling
+5. Owners and custodians
+6. Data minimisation
 
 ## Chapter 3: Encryption at Rest
 
 1. Full-disk encryption: BitLocker, FileVault, LUKS
-2. File and database encryption
-3. Cloud storage encryption
-4. What encryption at rest does not stop
+2. File and folder encryption
+3. Database encryption: TDE and column encryption
+4. Cloud storage encryption
+5. What encryption at rest does not stop
 
 ## Chapter 4: Key Management and HSMs
 
-1. Key lifecycle
+1. The key lifecycle
 2. KMS services
 3. HSMs and SoftHSM
 4. Envelope encryption
+5. Key rotation
+6. Separation of duties for keys
 
 ## Chapter 5: Data Loss Prevention
 
-1. DLP channels
-2. Rules and fingerprints
-3. Open-source DLP checks
+1. DLP channels: email, web, endpoint, cloud
+2. Rules, patterns, and fingerprints
+3. A small DLP scanner
 4. Handling DLP alerts
+5. Privacy and DLP
 
 ## Chapter 6: Tokenization and Masking
 
 1. Tokenisation
-2. Static and dynamic masking
-3. Pseudonymisation
-4. Test data without real data
+2. Format-preserving encryption
+3. Static and dynamic masking
+4. Pseudonymisation and anonymisation
+5. Test data without real data
 
 ## Chapter 7: Database Security
 
 1. Accounts and roles
 2. Row-level security
 3. Auditing queries
-4. Backups and replicas
+4. Network access to databases
+5. Backups and replicas
 
 ## Chapter 8: Backups That Survive Ransomware
 
 1. The 3-2-1-1-0 rule
-2. Immutable and offline backups
-3. Restic and object lock
-4. Protecting backup credentials
+2. Immutable backups and object lock
+3. Offline and air-gapped copies
+4. restic in practice
+5. Protecting backup credentials
+6. Backing up SaaS data
 
 ## Chapter 9: Testing Your Recovery
 
@@ -70,13 +80,15 @@ Protecting the data itself: finding and classifying it, encryption at rest, key 
 ## Chapter 10: Secure Data Deletion
 
 1. Why deletion is hard
-2. SSDs, crypto-erase, and NIST SP 800-88
-3. Retention schedules
-4. Proving deletion
+2. SSDs and crypto-erase
+3. NIST SP 800-88
+4. Retention schedules
+5. Proving deletion
 
 ## Chapter 11: Practical Project: Protect and Recover a Dataset
 
 1. Classify
 2. Protect
 3. Back up
-4. Recover and report
+4. Recover
+5. Report

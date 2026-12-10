@@ -1,6 +1,6 @@
 # Data Security and Backups — Lesson Plan
 
-How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 2 lessons.
+How the 11 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 11 chapters with 56 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -24,26 +24,40 @@ How the 11 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                                                   | Outline chapters      | Topics |
-| --- | ------------------------------------------------------------------------ | --------------------- | ------ |
-| 1   | Data, Classification, Encryption, and Keys                               | 1, 2, 3, 4            | 16     |
-| 2   | DLP, Tokenisation, Databases, Backups, Recovery, Deletion, and a Project | 5, 6, 7, 8, 9, 10, 11 | 28     |
+| #   | Lesson                               | Outline chapters | Topics |
+| --- | ------------------------------------ | ---------------- | ------ |
+| 1   | Data, Classification, and Encryption | 1, 2, 3          | 15     |
+| 2   | Keys, DLP, and Tokenisation          | 4, 5, 6          | 16     |
+| 3   | Databases, Backups, and Recovery     | 7, 8, 9          | 15     |
+| 4   | Deletion and a Project               | 10, 11           | 10     |
 
-### Lesson 1 — Data, Classification, Encryption, and Keys (chapters 1, 2, 3, 4)
+### Lesson 1 — Data, Classification, and Encryption (chapters 1, 2, 3)
 
-Book sections: 1 What attackers want; 2 Personal, financial, and health data; 3 Data protection laws in short; 4 Data security as a programme; 5 Data inventories; 6 Classification levels; 7 Discovery tools; 8 Labelling and ownership; 9 Full-disk encryption: BitLocker, FileVault, LUKS; 10 File and database encryption; 11 Cloud storage encryption; 12 What encryption at rest does not stop; 13 Key lifecycle; 14 KMS services; 15 HSMs and SoftHSM; 16 Envelope encryption.
+Book sections: 1 What attackers want; 2 Personal, financial, and health data; 3 Data protection laws in short; 4 Data security as a programme; 5 Data inventories and maps; 6 Classification levels; 7 Discovery tools; 8 Labelling; 9 Owners and custodians; 10 Data minimisation; 11 Full-disk encryption: BitLocker, FileVault, LUKS; 12 File and folder encryption; 13 Database encryption: TDE and column encryption; 14 Cloud storage encryption; 15 What encryption at rest does not stop.
 
-Steps: synthetic records generated; a data inventory and classification; LUKS on a VM, pgcrypto columns, and cloud encryption explained; Vault transit for envelope encryption and SoftHSM.
+Steps: what attackers want; synthetic Angkor Dental Clinic records generated; laws in short; a data map, classification, labels, owners, and minimisation; LUKS on a VM, FileVault checked, pgcrypto columns, cloud encryption explained, and its limits.
 
-### Lesson 2 — DLP, Tokenisation, Databases, Backups, Recovery, Deletion, and a Project (chapters 5, 6, 7, 8, 9, 10, 11)
+### Lesson 2 — Keys, DLP, and Tokenisation (chapters 4, 5, 6)
 
-Book sections: 1 DLP channels; 2 Rules and fingerprints; 3 Open-source DLP checks; 4 Handling DLP alerts; 5 Tokenisation; 6 Static and dynamic masking; 7 Pseudonymisation; 8 Test data without real data; 9 Accounts and roles; 10 Row-level security; 11 Auditing queries; 12 Backups and replicas; 13 The 3-2-1-1-0 rule; 14 Immutable and offline backups; 15 Restic and object lock; 16 Protecting backup credentials; 17 RPO and RTO; 18 Restore tests; 19 Disaster recovery exercises; 20 Documenting recovery; 21 Why deletion is hard; 22 SSDs, crypto-erase, and NIST SP 800-88; 23 Retention schedules; 24 Proving deletion; 25 Classify; 26 Protect; 27 Back up; 28 Recover and report.
+Book sections: 1 The key lifecycle; 2 KMS services; 3 HSMs and SoftHSM; 4 Envelope encryption; 5 Key rotation; 6 Separation of duties for keys; 7 DLP channels: email, web, endpoint, cloud; 8 Rules, patterns, and fingerprints; 9 A small DLP scanner; 10 Handling DLP alerts; 11 Privacy and DLP; 12 Tokenisation; 13 Format-preserving encryption; 14 Static and dynamic masking; 15 Pseudonymisation and anonymisation; 16 Test data without real data.
 
-Steps: a DLP scanner finding card and ID patterns; tokenisation and masking for a test database; row-level security and query auditing; restic to MinIO with object lock; a restore test against RPO and RTO; crypto-erase and retention; the project: the dataset classified, protected, backed up, deleted on schedule, and recovered.
+Steps: the key lifecycle; Vault transit and envelope encryption; SoftHSM; rotation; separation of duties; DLP channels; a Python DLP scanner finding card and ID patterns; alert handling and privacy; tokenisation, format-preserving encryption, masking, and pseudonymised test data.
+
+### Lesson 3 — Databases, Backups, and Recovery (chapters 7, 8, 9)
+
+Book sections: 1 Accounts and roles; 2 Row-level security; 3 Auditing queries; 4 Network access to databases; 5 Backups and replicas; 6 The 3-2-1-1-0 rule; 7 Immutable backups and object lock; 8 Offline and air-gapped copies; 9 restic in practice; 10 Protecting backup credentials; 11 Backing up SaaS data; 12 RPO and RTO; 13 Restore tests; 14 Disaster recovery exercises; 15 Documenting recovery.
+
+Steps: roles, row-level security, and query auditing in PostgreSQL; network access; replicas; restic to MinIO with object lock; offline copies; backup credentials protected; SaaS backups; RPO and RTO; a restore test; a DR exercise documented.
+
+### Lesson 4 — Deletion and a Project (chapters 10, 11)
+
+Book sections: 1 Why deletion is hard; 2 SSDs and crypto-erase; 3 NIST SP 800-88; 4 Retention schedules; 5 Proving deletion; 6 Classify; 7 Protect; 8 Back up; 9 Recover; 10 Report.
+
+Steps: crypto-erase and NIST SP 800-88; retention schedules; proving deletion; the project: the dataset classified, protected, backed up, recovered, and reported.
 
 ## Promises Between Lessons
 
 | Made in | Promise                | Kept in                |
 | ------- | ---------------------- | ---------------------- |
 | 09      | Encryption primitives  | 1                      |
-| 2       | Backups for ransomware | Incident Response (27) |
+| 3       | Backups for ransomware | Incident Response (27) |
