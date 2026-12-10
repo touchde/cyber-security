@@ -1,27 +1,25 @@
 # Cyber Threat Intelligence
 
-Turning information about attackers into decisions: the intelligence cycle, indicators and TTPs, MISP, and reports.
+Turning information about attackers into decisions: the intelligence lifecycle, indicators and TTPs, OSINT for defenders, threat actors and campaigns, ATT&CK for intelligence, STIX, TAXII, and MISP, reports, and using intelligence in detection.
 
 **Path:** Defensive
 **Before this course:** Security Operations.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; public sources only, the lifecycle from requirements, MISP and STIX sharing, careful attribution, and intelligence fed into detections. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | What Threat Intelligence Is | Planned |
-| 2 | The Intelligence Lifecycle | Planned |
-| 3 | Indicators, TTPs, and the Pyramid of Pain | Planned |
-| 4 | OSINT for Defenders | Planned |
-| 5 | Threat Actors and Campaigns | Planned |
-| 6 | MITRE ATT&CK for Intelligence | Planned |
-| 7 | STIX, TAXII, and MISP | Planned |
-| 8 | Writing Intelligence Reports | Planned |
-| 9 | Using Intelligence in Detection | Planned |
-| 10 | Practical Project: Profile a Threat Actor | Planned |
+| #   | Lesson                                                     | Outline chapters  | Topics | Status  |
+| --- | ---------------------------------------------------------- | ----------------- | ------ | ------- |
+| 1   | Intelligence, the Lifecycle, Indicators, and Sources       | 1, 2, 3, 4        | 16     | Planned |
+| 2   | Actors, ATT&CK, Sharing, Reports, Detection, and a Project | 5, 6, 7, 8, 9, 10 | 24     | Planned |
