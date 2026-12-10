@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: the tug-of-war
 | Code panels | Dark `#17171C` with gold keywords, pale green strings, light blue types                                                                                                                                  |
 | Wire output | `console` blocks with a blue left edge                                                                                                                                                                   |
 | Fonts       | **Syne** (text) and **Kode Mono** (code), SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | Tugging rituals and games (`assets/photos/tugging-mcfa.jpg`; check its credit)                                                                                                                        |
+| Book cover  | Tugging rituals and games (`assets/photos/tugging-commons.jpg`; check its credit)                                                                                                                        |
 
 ## Diagrams
 

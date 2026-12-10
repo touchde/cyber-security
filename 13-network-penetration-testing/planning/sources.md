@@ -1,15 +1,11 @@
 # Sources (Network Penetration Testing)
 
-Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
+Planning references; verify current documentation and versions again when each lesson begins. Prefer primary standards and vendor documentation.
 
-| Tool or library      | Version                    |
-| -------------------- | -------------------------- |
-| Nmap                 | check when lesson 1 starts |
-| Metasploit Framework | check when lesson 2 starts |
-| Greenbone            | check when lesson 2 starts |
+- Nmap Reference Guide — https://nmap.org/book/man.html
+- Metasploit Documentation — https://docs.metasploit.com/
+- OWASP Web Security Testing Guide — https://owasp.org/www-project-web-security-testing-guide/
+- NIST SP 800-115, Technical Guide to Information Security Testing and Assessment — https://csrc.nist.gov/pubs/sp/800/115/final
+- PTES Technical Guidelines — http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines
 
-- **PTES**: http://www.pentest-standard.org/
-- **NIST SP 800-115**: https://csrc.nist.gov/pubs/sp/800/115/final
-- **Nmap reference guide**: https://nmap.org/book/man.html
-- **Metasploit documentation**: https://docs.metasploit.com/
-- **Greenbone**: https://greenbone.github.io/docs/
+- Shared project rules and lab data: [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md), [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md), [`GLOSSARY.md`](../../GLOSSARY.md).

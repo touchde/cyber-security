@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: brick towers i
 | Code panels | Forest dark `#161D18` with gold keywords, pale green strings, light blue types                                                                                                                                             |
 | Wire output | `console` blocks with a gold left edge                                                                                                                                                                                     |
 | Fonts       | **Instrument Sans** (text) and **Victor Mono** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | Sambor Prei Kuk (`assets/photos/sambor-prei-kuk-mcfa.jpg`; check its credit)                                                                                                                                            |
+| Book cover  | Sambor Prei Kuk (`assets/photos/sambor-prei-kuk-commons.jpg`; check its credit)                                                                                                                                            |
 
 ## Diagrams
 

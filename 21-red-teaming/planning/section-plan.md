@@ -1,66 +1,61 @@
 # Red Teaming and Adversary Emulation — Lesson Plan
 
-How the 13 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 13 chapters with 61 topics, merged into 4 lessons.
+The 13 outline chapters contain 65 distinct topics, grouped into 4 book lessons. Planned on 2026-12-10 for author review.
 
-**Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
+**Book only:** English `en/book.md` and course lab materials. No slides, scripts, or Khmer at this stage.
 
-**Who it is for:** someone who finished Active Directory Attack and Defense (14). The learner leaves able to explain what a red team proves; plan an engagement with authorisation, deconfliction, and stop rules; build a threat-informed emulation plan from ATT&CK; explain how common behaviours look in telemetry and which controls stop them; run Caldera and Atomic Red Team safely in an isolated lab; run purple-team sessions that improve detections; and report results to leaders.
-
-**Decisions (2026-12-10):**
-
-- **Emulation, not intrusion:** MITRE Caldera 5.3 and Atomic Red Team run only in the isolated lab (`cs-red-*` on 59210–59219) against the reader's own VMs, with the course 25 SOC watching.
-- **Public threat profiles:** emulation plans from MITRE's Center for Threat-Informed Defense and ATT&CK group pages.
-- **Every behaviour paired with detection:** each simulated behaviour is shown in the SIEM and EDR, then tuned in a purple-team session tracked in VECTR.
-- **No public infrastructure:** nothing in the course is reachable from the internet.
-- **No storyline and no characters:** each lesson stands alone; examples use the made-up organisations in `EXAMPLE-DATA.md`.
-
-**Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
-
-| Topic               | Taught in full in                             |
-| ------------------- | --------------------------------------------- |
-| Network testing     | Network Penetration Testing (13)              |
-| Active Directory    | Active Directory Attack and Defense (14)      |
-| The SOC             | Security Operations (SOC) (25)                |
-| Detections          | Detection Engineering and Threat Hunting (26) |
-| Threat intelligence | Cyber Threat Intelligence (30)                |
+**Scope:** Every hands-on exercise is limited to the isolated course lab, synthetic data, and authorized systems. Each lesson pairs observations with detection, mitigation, cleanup, and reporting.
 
 ## Lessons
 
-| #   | Lesson                                   | Outline chapters | Topics |
-| --- | ---------------------------------------- | ---------------- | ------ |
-| 1   | Red Teams, Planning, and Emulation Plans | 1, 2, 3          | 16     |
-| 2   | Behaviours and the Lab Platform          | 4, 5, 6, 7, 8    | 20     |
-| 3   | Safety, Detection, and Purple Teaming    | 9, 10, 11        | 14     |
-| 4   | Reporting and a Project                  | 12, 13           | 11     |
+| # | Lesson | Outline chapters | Topics |
+|---:|---|---|---:|
+| 1 | Authorization, Planning, and ATT&CK | 1–3 | 15 |
+| 2 | Safe Emulation and Lab Infrastructure | 4–6 | 15 |
+| 3 | Behavior Detection and Purple Teaming | 7–10 | 20 |
+| 4 | Measurement and Executive Reporting | 11–13 | 15 |
 
-### Lesson 1 — Red Teams, Planning, and Emulation Plans (chapters 1, 2, 3)
+### Lesson 1 — Authorization, Planning, and ATT&CK
 
-Book sections: 1 What a red team is for; 2 Red team against penetration test; 3 Purple teams; 4 Stakeholders and the white team; 5 Measuring what a red team proves; 6 Written authorisation; 7 Objectives and exclusions; 8 Safety contacts, stop words, and deconfliction; 9 Schedules and change windows; 10 Data handling; 11 Rules-of-engagement templates; 12 Choosing a threat profile from intelligence; 13 Selecting ATT&CK techniques; 14 Emulation plan formats: MITRE CTID plans; 15 Prerequisites and safety review; 16 Limits of ATT&CK mapping.
+This lesson covers:
+- **Chapter 1: Red Team, Pentest, and Purple Team** (4 topics): engagement purpose, assurance versus emulation, stakeholder roles — measurement goals, limits of ATT&CK mapping — lessons learned.
+- **Chapter 2: Planning an Engagement** (5 topics): written authorization, objectives and exclusions, safety contacts and stop words, schedule and change windows, data handling — deconfliction.
+- **Chapter 3: Threat-Informed Emulation Plans** (6 topics): intelligence confidence, ATT&CK technique selection, behavior mapping, emulation plan format, test prerequisites, safety review.
 
-Steps: red team, pentest, and purple team compared; the white team; what success measures; a rules-of-engagement template filled in for the lab with stop words and deconfliction; a threat profile chosen from a public CTID emulation plan; techniques selected in ATT&CK Navigator; prerequisites and safety review.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 2 — Behaviours and the Lab Platform (chapters 4, 5, 6, 7, 8)
+### Lesson 2 — Safe Emulation and Lab Infrastructure
 
-Book sections: 1 Common initial-access behaviours in public reports; 2 Simulating delivery safely; 3 Telemetry it leaves; 4 Preventive controls; 5 What C2 is; 6 How C2 traffic is detected on networks; 7 Caldera as an emulation platform; 8 Framework risk review; 9 A non-routable lab topology; 10 Caldera server and agents in the lab; 11 Logging and shutdown; 12 Verifying nothing is reachable from outside; 13 Persistence categories in ATT&CK; 14 Telemetry from startup items, services, and tasks; 15 Benign simulations with Atomic Red Team; 16 Clean-up and recovery; 17 Remote service and authentication signals; 18 Segmentation and least privilege as controls; 19 Simulated movement in the lab; 20 Event correlation.
+This lesson covers:
+- **Chapter 4: Initial Access** (4 topics): initial-access behaviors at high level, safe Atomic tests — delivery simulation boundaries, endpoint and email telemetry, prevention controls — stop conditions.
+- **Chapter 5: Command and Control Frameworks** (5 topics): C2 concepts and network indicators, framework risk review, lab-only simulators, egress monitoring — containment, no public infrastructure.
+- **Chapter 6: Building C2 Infrastructure in the Lab** (6 topics): non-routable topology, simulator configuration, synthetic identities, allowlisted endpoints, logging and shutdown, verify no external reachability.
 
-Steps: initial-access behaviours from public reports and their telemetry; C2 concepts and how network sensors detect them; Caldera installed in the lab with agents on lab VMs; the lab verified as unreachable from outside; persistence and lateral-movement behaviours simulated with safe Atomic tests, each seen in the SIEM and EDR, then cleaned up.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 3 — Safety, Detection, and Purple Teaming (chapters 9, 10, 11)
+### Lesson 3 — Behavior Detection and Purple Teaming
 
-Book sections: 1 Safety logging against stealth; 2 Operator accountability; 3 Data minimisation; 4 Abort and recovery procedures; 5 Endpoint and network data sources; 6 Behaviour analytics; 7 Triage of red team activity; 8 Coverage gaps; 9 Measuring detection precision and recall; 10 Shared objectives; 11 Test cards and VECTR; 12 Running a purple-team session; 13 Detection tuning together; 14 Showing improvement over time.
+This lesson covers:
+- **Chapter 7: Persistence** (4 topics): persistence behavior categories, startup and service telemetry — benign simulator events, endpoint protections — cleanup and recovery, no stealth implementation.
+- **Chapter 8: Lateral Movement** (5 topics): authentication and remote service signals, segmentation controls, synthetic test paths, event correlation — least privilege, isolate and remediate.
+- **Chapter 9: Operational Security** (5 topics): safety logging versus stealth, data minimization — access control, operator accountability, deconfliction, abort and recovery procedure.
+- **Chapter 10: How Defenses Detect Red Teams** (6 topics): endpoint and network data sources, behavior analytics, alert triage, ATT&CK coverage gaps, measure precision and recall, feedback loop.
 
-Steps: safety logging and accountability; abort procedures; data sources and analytics that reveal red team activity; triage; coverage gaps; precision and recall; a purple-team session with test cards in VECTR, detections tuned with defenders, and improvement shown.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 4 — Reporting and a Project (chapters 12, 13)
+### Lesson 4 — Measurement and Executive Reporting
 
-Book sections: 1 Objectives and scope recap; 2 Business impact; 3 Control gaps and measured outcomes; 4 Prioritised actions; 5 Honest limitations; 6 Authorisation and test plan; 7 A bounded behaviour set; 8 Running safe simulations; 9 Collecting defensive evidence; 10 Debrief and remediation; 11 Final report.
+This lesson covers:
+- **Chapter 11: Purple Teaming** (5 topics): shared objectives — test cards, defender participation, repeatable procedures, detection tuning, evidence of improvement.
+- **Chapter 12: Reporting to Leaders** (4 topics): objective and scope recap, business impact — control gaps, measured outcomes — prioritized actions, transparent limitations.
+- **Chapter 13: Practical Project: Emulate a Threat Actor in the Lab** (6 topics): authorization and test plan, bounded behavior set, safe simulations, collect defensive evidence, debrief and remediation, final report.
 
-Steps: a leadership report with objectives, impact, gaps, outcomes, actions, and limitations; the project: a public threat profile emulated in the lab with defenders, evidence collected, and a final report.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-## Promises Between Lessons
+## Cross-Course Boundaries
 
-| Made in | Promise          | Kept in                                       |
-| ------- | ---------------- | --------------------------------------------- |
-| 14      | AD behaviours    | 2                                             |
-| 3       | Detection tuning | Detection Engineering and Threat Hunting (26) |
-| 1       | Threat profiles  | Cyber Threat Intelligence (30)                |
+| Topic | Full treatment |
+|---|---|
+| Foundational networking, operating systems, and scripting | Courses 02–07 |
+| Detection, incident response, and remediation operations | Courses 22–30 |
+| Course-specific deeper material | See the course README prerequisites and related courses |

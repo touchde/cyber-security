@@ -11,7 +11,7 @@ Follows the shared [style guide](../../STYLE-GUIDE.md). The look: the checked kr
 | Code panels | Ink `#151A28` with red keywords, pale green strings, light blue types                                                                                                                                                       |
 | Wire output | `console` blocks with a red left edge                                                                                                                                                                                       |
 | Fonts       | **Red Hat Text** (text) and **Monaspace Xenon** (code), both SIL Open Font License, in `assets/fonts/`; the pair is used by no other course in this repository; check that 87-character code lines fit when lesson 1 starts |
-| Book cover  | A krama (`assets/photos/krama-mcfa.jpg`; check its credit)                                                                                                                                                               |
+| Book cover  | A krama (`assets/photos/krama-commons.jpg`; check its credit)                                                                                                                                                               |
 
 ## Diagrams
 

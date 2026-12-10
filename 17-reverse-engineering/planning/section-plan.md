@@ -1,73 +1,62 @@
 # Reverse Engineering — Lesson Plan
 
-How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 80 topics, merged into 5 lessons.
+The 14 outline chapters contain 74 distinct topics, grouped into 4 book lessons. Planned on 2026-12-10 for author review.
 
-**Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
+**Book only:** English `en/book.md` and course lab materials. No slides, scripts, or Khmer at this stage.
 
-**Who it is for:** someone who finished Python for Security (07) and How Computers Work (02). The learner leaves able to explain how a binary is built; read ELF and PE files; read x86-64 and AArch64 assembly and calling conventions; analyse a program in Ghidra and step through it in a debugger; recognise C constructs in assembly; triage an unknown file; solve training crackmes; decompile .NET and Java; and recognise packing and anti-debugging, writing up evidence-based findings.
-
-**Decisions (2026-12-10):**
-
-- **Course-made targets only:** small C, .NET, and Java programs written for the course and compiled on the Mac and in an Ubuntu VM, plus public training crackmes; never commercial software whose licence forbids reversing.
-- **Tools:** Ghidra 12.2, radare2 6.2, GDB with pwndbg, LLDB on the Mac, x64dbg in a Windows VM, dnSpyEx and ILSpy, JADX and CFR, `readelf`, `objdump`, and `file`.
-- **Two architectures:** x86-64 programs built in an Ubuntu VM (emulated on Apple Silicon) and AArch64 programs built natively on the Mac, so readers see both.
-- **Legal frame:** a dated summary of when reversing is allowed (interoperability, security research, licence terms).
-- **No storyline and no characters:** each lesson stands alone; examples use the made-up organisations in `EXAMPLE-DATA.md`.
-
-**Topics that other courses teach in full** get one short topic or mention here and a pointer by name:
-
-| Topic                           | Taught in full in                   |
-| ------------------------------- | ----------------------------------- |
-| How CPUs and memory work        | How Computers Work (02)             |
-| Exploiting what reversing finds | Binary Exploitation (18)            |
-| Reversing malware               | Malware Analysis (29)               |
-| Firmware                        | IoT and Hardware Hacking (20)       |
-| Mobile apps                     | Mobile App Penetration Testing (12) |
+**Scope:** Every hands-on exercise is limited to the isolated course lab, synthetic data, and authorized systems. Each lesson pairs observations with detection, mitigation, cleanup, and reporting.
 
 ## Lessons
 
-| #   | Lesson                                       | Outline chapters | Topics |
-| --- | -------------------------------------------- | ---------------- | ------ |
-| 1   | Purpose, Compilation, and Executable Formats | 1, 2, 3          | 17     |
-| 2   | x86-64, Calling Conventions, and ARM         | 4, 5, 6          | 17     |
-| 3   | Ghidra and Debuggers                         | 7, 8             | 14     |
-| 4   | C in Assembly, Triage, and Crackmes          | 9, 10, 11        | 16     |
-| 5   | Managed Code, Anti-Reversing, and a Project  | 12, 13, 14       | 16     |
+| # | Lesson | Outline chapters | Topics |
+|---:|---|---|---:|
+| 1 | Binaries, Formats, and Assembly | 1–3 | 15 |
+| 2 | Static Analysis and Debugging | 4–6 | 17 |
+| 3 | Triage, Managed Code, and Anti-Analysis | 7–10 | 20 |
+| 4 | Evidence-Based Reverse-Engineering Project | 11–14 | 22 |
 
-### Lesson 1 — Purpose, Compilation, and Executable Formats (chapters 1, 2, 3)
+### Lesson 1 — Binaries, Formats, and Assembly
 
-Book sections: 1 What reverse engineering is for: interoperability, security review, malware defence; 2 Legal and licence boundaries; 3 Authorised analysis questions; 4 Static and dynamic methods; 5 An isolated workspace, provenance, and hashes; 6 Preprocessing, compilation, and assembly; 7 Object files and linking; 8 Static and dynamic libraries; 9 Symbols and debug data; 10 Optimisation effects; 11 ELF headers, sections, and segments; 12 PE headers and sections; 13 Imports and exports; 14 Relocations; 15 Permissions and the entry point; 16 Mach-O in short; 17 Metadata and signatures.
+This lesson covers:
+- **Chapter 1: Purpose, Scope, and Safe Analysis** (4 topics): authorized analysis questions, static and dynamic methods, provenance and hashes — isolated workspace, legal and license boundaries — reproducibility.
+- **Chapter 2: From Source Code to a Binary** (5 topics): preprocessing and compilation, object files and linking, symbols and debug data, optimization effects, architecture and ABI — reproducible builds.
+- **Chapter 3: Executable Formats: ELF and PE** (6 topics): headers and sections, segments and mappings, imports and exports, relocations, permissions and entry point, metadata and signatures.
 
-Steps (Mac terminal and an Ubuntu VM): uses of reversing and the legal frame; an isolated workspace with hashes; a C program compiled step by step with `clang -E`, `-S`, and `-c`, linked statically and dynamically; symbols stripped and kept; `-O0` against `-O2`; `readelf` and `objdump` on the ELF; a PE built with `x86_64-w64-mingw32-gcc` read with `objdump`; Mach-O with `otool`; imports, relocations, and signatures.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 2 — x86-64, Calling Conventions, and ARM (chapters 4, 5, 6)
+### Lesson 2 — Static Analysis and Debugging
 
-Book sections: 1 Registers and their sizes; 2 Moves and arithmetic; 3 Comparisons, flags, and branches; 4 Stack operations; 5 Addressing modes; 6 Instruction encoding; 7 Disassembly limits; 8 Stack frames; 9 Arguments and return values; 10 Caller- and callee-saved registers; 11 System V and Windows ABI differences; 12 Unwind data; 13 AArch64 registers; 14 The load/store model; 15 Branches and condition flags; 16 The AArch64 calling convention; 17 Comparing compiler output on the Mac.
+This lesson covers:
+- **Chapter 4: Reading x86-64 Instructions** (6 topics): register classes, moves and arithmetic, branches and comparisons, stack operations, instruction encoding, disassembly limits.
+- **Chapter 5: Stacks, Registers, and Calling Conventions** (6 topics): arguments and return values, stack frames, callee/caller-saved registers, System V and Windows ABI differences, unwind data, debugger inspection.
+- **Chapter 6: ARM Assembly Basics** (5 topics): AArch64 registers — load/store model, branches and condition flags, calling convention, ARM64 disassembly, compare compiler output.
 
-Steps: registers, moves, arithmetic, flags, branches, the stack, and addressing modes read in `objdump -d` output of course programs; encoding bytes; where linear disassembly fails; a function's frame and arguments traced under System V and Windows conventions; the same program built for AArch64 on the Mac and compared.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 3 — Ghidra and Debuggers (chapters 7, 8)
+### Lesson 3 — Triage, Managed Code, and Anti-Analysis
 
-Book sections: 1 Projects and language setup; 2 Auto-analysis; 3 Functions and cross-references; 4 Data types and structures; 5 The decompiler and its confidence; 6 Renaming, comments, and bookmarks; 7 Scripting Ghidra with Python; 8 radare2 and Binary Ninja compared; 9 Breakpoints and watchpoints; 10 Registers and memory views; 11 Stepping and call stacks; 12 GDB with pwndbg or GEF; 13 LLDB on the Mac; 14 x64dbg on Windows.
+This lesson covers:
+- **Chapter 7: Static Analysis in Ghidra** (6 topics): project and language setup, auto-analysis, functions and cross-references, data types and structures, decompiler confidence, annotations and exports.
+- **Chapter 8: Debugging With GDB and x64dbg** (5 topics): breakpoints and watchpoints, registers and memory views, stepping and call stacks, symbols and source mapping, reproducible snapshots — safe target selection.
+- **Chapter 9: Recognizing C Code in Assembly** (5 topics): loops and control flow, switch tables — arrays and pointers, structures and fields, library calls, compiler optimization patterns.
+- **Chapter 10: Quick Triage: Strings and Imports** (4 topics): file identification — hashes and metadata, strings and encodings, imports and API clusters, section anomalies — triage confidence.
 
-Steps: a Ghidra project; auto-analysis; functions and cross-references; a structure defined; decompiler output checked against source; renames and comments; a Ghidra Python script; radare2 and Binary Ninja compared; GDB with pwndbg setting breakpoints and watchpoints and walking the call stack; LLDB on the Mac; x64dbg in a Windows VM.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 4 — C in Assembly, Triage, and Crackmes (chapters 9, 10, 11)
+### Lesson 4 — Evidence-Based Reverse-Engineering Project
 
-Book sections: 1 Conditions and loops; 2 Switch tables; 3 Arrays and pointers; 4 Structures and fields; 5 Library calls; 6 Optimisation patterns; 7 File identification; 8 Hashes and metadata; 9 Strings and encodings; 10 Imports and API clusters; 11 Section anomalies and entropy; 12 How crackmes are built; 13 Tracing input validation; 14 Static against dynamic evidence; 15 Documenting the solution logic; 16 Patching as a defensive demonstration.
+This lesson covers:
+- **Chapter 11: Solving Purpose-Built Training Crackmes** (6 topics): program behavior and input validation, compare and branch tracing, static versus dynamic evidence, synthetic key checks, document solution logic, patch as a defensive demonstration.
+- **Chapter 12: Reversing .NET and Java** (5 topics): metadata and intermediate language, Java bytecode — decompiler output, reflection and obfuscation, signed artifacts, managed runtime debugging.
+- **Chapter 13: Anti-Reversing Tricks** (5 topics): packing and obfuscation concepts, debugger detection signals — integrity checks, analyst environment effects, legitimate software protection trade-offs, defensive detection.
+- **Chapter 14: Practical Project: Analyze a Synthetic License Check** (6 topics): scope and hash the sample, map input flow, test synthetic cases, cite static and runtime evidence, explain limitations, produce analysis report.
 
-Steps: loops, switch tables, arrays, structures, and library calls recognised in optimised builds; `file`, hashes, `strings`, imports, and entropy on unknown course files; a training crackme's validation traced statically and dynamically, the logic documented, and a patch shown as a defensive demonstration.
+Practice: perform only the corresponding bounded lab exercise, retain reproducible evidence, explain its significance, apply or propose a control, and clean up. The lesson stands alone; it repeats any prerequisite concepts it needs.
 
-### Lesson 5 — Managed Code, Anti-Reversing, and a Project (chapters 12, 13, 14)
+## Cross-Course Boundaries
 
-Book sections: 1 .NET metadata and IL; 2 dnSpyEx and ILSpy; 3 Java bytecode; 4 JADX and CFR; 5 Reflection and obfuscation; 6 Debugging managed code; 7 Packing; 8 Obfuscation; 9 Debugger detection; 10 Integrity checks; 11 Legitimate software protection trade-offs; 12 Scope and hash the sample; 13 Map the input flow; 14 Test with synthetic cases; 15 Cite static and runtime evidence; 16 Write the analysis report.
-
-Steps: a .NET program in dnSpyEx and ILSpy; a Java program in JADX and CFR; reflection and obfuscation; managed debugging; a course program packed with UPX and an anti-debug check recognised; protection trade-offs; the project: a synthetic licence check analysed with evidence and a report.
-
-## Promises Between Lessons
-
-| Made in | Promise               | Kept in                  |
-| ------- | --------------------- | ------------------------ |
-| 02      | CPU and memory basics | 1–2                      |
-| 3       | Ghidra                | Malware Analysis (29)    |
-| 4       | Crackmes              | Binary Exploitation (18) |
+| Topic | Full treatment |
+|---|---|
+| Foundational networking, operating systems, and scripting | Courses 02–07 |
+| Detection, incident response, and remediation operations | Courses 22–30 |
+| Course-specific deeper material | See the course README prerequisites and related courses |

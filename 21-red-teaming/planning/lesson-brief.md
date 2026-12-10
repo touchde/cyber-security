@@ -1,37 +1,27 @@
 # Lesson Brief (Red Teaming and Adversary Emulation)
 
-The standard instructions for writing a lesson of this course.
-
-**Read first:**
+## Read First
 
 1. [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md).
-2. The teaching style in the [production plan](production-plan.md#teaching-style).
-3. [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md): the isolated lab, the course 25 SOC, Caldera and VECTR on 59210–59219. No storyline and no characters; each lesson stands alone.
-4. [`GLOSSARY.md`](../../GLOSSARY.md).
-5. The lesson's topics in the [lesson plan](section-plan.md) and [`outline.md`](outline.md).
-6. The `write-course-lesson` skill (book only for this course: skip its slides and script steps).
-7. The readable-pages rule in `CLAUDE.md` (short paragraphs, bullets, nothing wider than the page).
+2. [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md) for the approved lab, names, ports, and synthetic data.
+3. [`GLOSSARY.md`](../../GLOSSARY.md).
+4. [`outline.md`](outline.md) and [`section-plan.md`](section-plan.md).
+5. [`production-plan.md`](production-plan.md) for lab and safety limits.
+6. The `write-course-lesson` skill, using its book-only workflow.
 
-## Writing the English
+## Deliverable
 
-Produce `examples/` and `en/book.md` in `21-red-teaming/sections/<lesson>/` (no slides, scripts, or Khmer).
+For each lesson, create one English `en/book.md` and only the lab artifacts required for the book. No slides, video scripts, or Khmer in this planning phase.
 
-**Examples:** rules-of-engagement and emulation-plan templates, Caldera adversary profiles for the lab, test cards, and report templates in `~/lab/redteam/`.
+## Writing Requirements
 
-**Output:** ```console blocks; Caldera, SIEM, and VECTR screenshots.
+- Standalone lesson; no storyline and no dependency on earlier lessons.
+- State authorization and lab scope near the start of every hands-on attack topic. Use only owned/authorized systems and synthetic data.
+- Explain commands with their execution location and show only verified output from the stated environment. Never invent output.
+- Pair each finding with detection, mitigation, cleanup, and responsible reporting.
+- Do not provide deployable payloads, real credentials, or instructions for public targets. Use training samples and lab-only simulations.
+- Keep paragraphs short and pages readable; use diagrams where they clarify systems, boundaries, or flows.
 
-**Changing values in output:** addresses, ports, IDs, hashes, times, and keys change per run: keep them as printed or use documentation values, and say so. Every password, token, and personal detail is made up.
+## Before Review
 
-**Ethics and framing:** every attack topic says near the top that it is tried only on systems the reader owns or has written permission to test (the lab from Building a Home Lab, 08); every secret and personal detail is made up; no lesson is a ready-to-use weapon; each attack is paired with how to detect and stop it. Name the later course that goes deeper.
-
-**Followable from the book alone (the author's rule for hands-on books):** every file is shown with its path in the reader's lab folder (`~/lab/...` on the Mac or in a VM), and every command says where it runs (the Mac's terminal, the Kali VM `dara@kali:~$`, a target VM `dara@ubuntu:~$`, a container). Each topic is do, see, explain: the reader makes the change, runs it, sees the real result, and only then reads why. Never show a file before the step that creates it; never explain a tool before the lesson that uses it. Never name `examples/` or its numbered scripts in the book.
-
-## Before You Finish
-
-```sh
-python3 tools/check_lesson.py 21-red-teaming/sections/<lesson>
-python3 tools/check_overlap.py 21-red-teaming/sections/<lesson>
-python3 tools/build_lessons.py red-teaming <lesson>
-```
-
-The checker must report 0 errors (its language for this course is added to `COURSE_LANGUAGE` in `tools/check_lesson.py` when lesson 1 starts), the overlap check must be clean, and the book must build. Then render one page with long output and look at it.
+Run the course-specific lesson checker, overlap checker, and book build after lessons exist. Record platform/tool versions and lab assumptions; stop and ask the author if isolation or hardware prerequisites are unavailable.

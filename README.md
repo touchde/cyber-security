@@ -53,10 +53,10 @@ The developer side of mobile security is in the mobile-development repository (c
 | [11. Web Application Security](11-web-application-security/)                      | Offensive              |       6 | 📝 expanded |      ⬜       |
 | [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |       5 | 📝 expanded |      ⬜       |
 | [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |       4 | 📝 expanded |      ⬜       |
-| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |       5 | 📝 expanded |      ⬜       |
+| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |       4 | 📝 expanded |      ⬜       |
-| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |       5 | 📝 expanded |      ⬜       |
+| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |       4 | 📝 expanded |      ⬜       |
@@ -83,7 +83,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |       4 | 📝 expanded |      ⬜       |
 | [42. Security Careers and Certifications](42-career-certifications/)              | Specialized and Career |       3 | 📝 expanded |      ⬜       |
 | [43. Capstone and CTF Practice](43-capstone-ctf/)                                 | Specialized and Career |       3 | 📝 expanded |      ⬜       |
-| **Total: 43 courses**                                                             |                        | **200** |             |               |
+| **Total: 43 courses**                                                             |                        | **198** |             |               |
 
 ## Current Work
 

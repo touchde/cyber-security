@@ -1,44 +1,37 @@
 # Active Directory Attack and Defense — Production Plan
 
-How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
+An English, book-only course: one chapter per lesson and a full-book build after review. The author reviews the plans before lesson writing starts.
 
-**The learner:** finished Windows and Active Directory (05). **Prerequisites:** The lab domain, `win-1`, the course 25 SIEM; an x86 Windows Server VM for AD CS.
+**Learner outcome:** The learner can explain common domain attack paths in an owned lab, recognize their telemetry, and prioritize hardening actions.
 
 ## Teaching Style
 
-- **Lab domain only.**
-- **Condition, event, fix.**
-- **Paths, not single flaws.**
-- **Tiering and recovery as the goal.**
+- Begin each lesson with scope, assumptions, and the lab boundary.
+- Explain the concept, demonstrate only against a controlled target, then interpret observable evidence.
+- Pair every offensive finding with detection, mitigation, cleanup, and a clear report.
+- Use synthetic names, accounts, keys, and data; no storyline or recurring characters.
+- Every command identifies where it runs (Mac, Kali VM, target VM, or container).
 
-## What Is Different in This Course
+## Lab and Tooling
 
-| Topic                | What it means for the lessons                      |
-| -------------------- | -------------------------------------------------- |
-| **Checker language** | added when lesson 1 starts: PowerShell and queries |
-| **VMs**              | `dc-1`, `win-1`, an x86 Windows Server             |
+- **Lab:** Isolated AD domain ad.acme.example; Windows Server requires x86 host or authorized short-lived lab; Samba AD for concepts; synthetic accounts only.
+- **Tools:** BloodHound CE, Impacket for lab protocol demonstrations, Sysmon, Windows event logs, PingCastle assessment.
+- **Ports and names:** 59140–59149; containers use `cs-<short>-*`. Never touch unrelated containers or VMs.
+- **Capacity and dependencies:** plan for the machine/hardware listed in `EXAMPLE-DATA.md`; document a no-hardware or theory fallback where possible.
+
+## Scope Boundaries
+
+Only course-owned or explicitly authorized targets. Use offline challenge programs or synthetic data when a real-world technique would create unnecessary risk. No stealth, evasion, persistence, credential theft, public scanning, or deployable payloads outside a clearly isolated teaching simulation. Stop if lab isolation cannot be established.
 
 ## Milestones
 
-| Milestone | Lessons | Notes                                                                                                       |
-| --------- | ------- | ----------------------------------------------------------------------------------------------------------- |
-| 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 14 (PowerShell and queries) |
-| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                  |
-| 2         | —       | The full English book (`--book`), with `book/` front matter                                                 |
-| 3         | —       | The author's review                                                                                         |
+| Milestone | Work | Gate |
+|---|---|---|
+| 0 | Review outline, lesson grouping, sources, lab requirements, and safety boundaries | Author review before lessons |
+| 1 | Write English lessons and lab materials | Lesson checker, overlap check, reproducible evidence |
+| 2 | Build full book and front matter | Build succeeds and pages are readable |
+| 3 | Author review | Resolve requested changes before translation |
 
-## Decisions
+## Decisions to Verify at Lesson Start
 
-| Decision | Answer                                                                                        |
-| -------- | --------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 0 lessons became 15 chapters with 88 topics (2026-12-10, for the author's review) |
-| Lessons  | 5 lessons (16, 17, 17, 18, 20 topics); book only                                              |
-| Tools    | BloodHound CE, PingCastle, Locksmith, PSPKIAudit                                              |
-| Look     | New: theme `active-directory-security`, Onest and Spline Sans Mono, a Koh Ker cover           |
-
-## Risks
-
-| Risk                              | What we do                             |
-| --------------------------------- | -------------------------------------- |
-| Samba lacks some Windows features | x86 Windows Server VM; ask the author  |
-| Misuse                            | Lab domain and synthetic accounts only |
+Tool versions, platform support, hardware availability, lab isolation, and source links are rechecked before hands-on writing. The book must remain independently followable; never assume output from a prior lesson.

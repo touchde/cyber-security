@@ -1,44 +1,37 @@
 # Reverse Engineering — Production Plan
 
-How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
+An English, book-only course: one chapter per lesson and a full-book build after review. The author reviews the plans before lesson writing starts.
 
-**The learner:** finished Python for Security (07) and How Computers Work (02). **Prerequisites:** Xcode command-line tools, an Ubuntu VM, Ghidra, a Windows VM for x64dbg.
+**Learner outcome:** The learner can inspect a program they are authorized to analyze, describe its behavior from evidence, and communicate limitations.
 
 ## Teaching Style
 
-- **Source beside binary.** Every listing is compared with the code that made it.
-- **Two architectures.**
-- **Evidence, not guesses.** Findings cite static and runtime evidence.
-- **Course-made targets.**
+- Begin each lesson with scope, assumptions, and the lab boundary.
+- Explain the concept, demonstrate only against a controlled target, then interpret observable evidence.
+- Pair every offensive finding with detection, mitigation, cleanup, and a clear report.
+- Use synthetic names, accounts, keys, and data; no storyline or recurring characters.
+- Every command identifies where it runs (Mac, Kali VM, target VM, or container).
 
-## What Is Different in This Course
+## Lab and Tooling
 
-| Topic                | What it means for the lessons                    |
-| -------------------- | ------------------------------------------------ |
-| **Checker language** | added when lesson 1 starts: C builds and objdump |
-| **VMs**              | Ubuntu, Windows                                  |
+- **Lab:** Analyze self-built programs, open training crackmes, and benign samples; no commercial software bypass or real license circumvention.
+- **Tools:** Ghidra, GDB, LLDB, file, readelf, objdump, strings, Detect It Easy; current versions verified when lessons begin.
+- **Ports and names:** 59170–59179; containers use `cs-<short>-*`. Never touch unrelated containers or VMs.
+- **Capacity and dependencies:** plan for the machine/hardware listed in `EXAMPLE-DATA.md`; document a no-hardware or theory fallback where possible.
+
+## Scope Boundaries
+
+Only course-owned or explicitly authorized targets. Use offline challenge programs or synthetic data when a real-world technique would create unnecessary risk. No stealth, evasion, persistence, credential theft, public scanning, or deployable payloads outside a clearly isolated teaching simulation. Stop if lab isolation cannot be established.
 
 ## Milestones
 
-| Milestone | Lessons | Notes                                                                                                     |
-| --------- | ------- | --------------------------------------------------------------------------------------------------------- |
-| 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 17 (C builds and objdump) |
-| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                                |
-| 2         | —       | The full English book (`--book`), with `book/` front matter                                               |
-| 3         | —       | The author's review                                                                                       |
+| Milestone | Work | Gate |
+|---|---|---|
+| 0 | Review outline, lesson grouping, sources, lab requirements, and safety boundaries | Author review before lessons |
+| 1 | Write English lessons and lab materials | Lesson checker, overlap check, reproducible evidence |
+| 2 | Build full book and front matter | Build succeeds and pages are readable |
+| 3 | Author review | Resolve requested changes before translation |
 
-## Decisions
+## Decisions to Verify at Lesson Start
 
-| Decision | Answer                                                                                        |
-| -------- | --------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 0 lessons became 14 chapters with 80 topics (2026-12-10, for the author's review) |
-| Lessons  | 5 lessons (17, 17, 14, 16, 16 topics); book only                                              |
-| Tools    | Ghidra 12.2, radare2, GDB, LLDB, x64dbg, dnSpyEx, JADX                                        |
-| Look     | New: theme `reverse-engineering`, Archivo and Chivo Mono, a Prasat Kravan cover               |
-
-## Risks
-
-| Risk                        | What we do               |
-| --------------------------- | ------------------------ |
-| Licence limits on reversing | Course-made targets only |
-| Emulated x86-64 is slow     | Small programs           |
+Tool versions, platform support, hardware availability, lab isolation, and source links are rechecked before hands-on writing. The book must remain independently followable; never assume output from a prior lesson.
