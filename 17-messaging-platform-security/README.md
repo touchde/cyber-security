@@ -5,7 +5,7 @@ Attack-first security testing for messaging platforms, with Telegram as the prim
 **Path:** Offensive
 **Before this course:** Foundations (01–09); Social Engineering (16). Mobile App Penetration Testing (12) recommended.
 
-**Status:** planning drafted for author review: 14 chapters, 76 topics, four book-only lessons. No lessons written.
+**Status:** planning drafted for author review: 14 chapters, 86 topics, four book-only lessons. No lessons written.
 
 ## Planning
 
@@ -21,7 +21,7 @@ Attack-first security testing for messaging platforms, with Telegram as the prim
 
 |   # | Lesson                                         | Chapters | Topics | Status  |
 | --: | ---------------------------------------------- | -------: | -----: | ------- |
-|   1 | Account Attacks and Recovery Paths             |      1–5 |     25 | Planned |
-|   2 | Telegram Bots and Mini App Attacks             |      6–9 |     24 | Planned |
-|   3 | Content, Communities, and Platform Comparisons |    10–12 |     16 | Planned |
+|   1 | Account Attacks and Recovery Paths             |      1–5 |     29 | Planned |
+|   2 | Telegram Bots and Mini App Attacks             |      6–9 |     28 | Planned |
+|   3 | Content, Communities, and Platform Comparisons |    10–12 |     18 | Planned |
 |   4 | Authorized Assessment, Then Defense            |    13–14 |     11 | Planned |

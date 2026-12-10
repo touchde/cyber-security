@@ -6,7 +6,7 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. Stop for author review 
 
 | ID | Status | Task | Done when |
 |---|---|---|---|
-| 0.1 | ✅ | Draft outline (14 chapters, 76 topics) and four-lesson grouping | Attack paths precede protection and recovery |
+| 0.1 | ✅ | Draft outline (14 chapters, 86 topics) and four-lesson grouping | Attack paths precede protection and recovery |
 | 0.2 | ✅ | Define local mock, Telegram test bot, and approved platform test assets | No provider or third-party targets |
 | 0.3 | ✅ | Reserve ports 59170–59179 and `cs-msg-*` namespace | Added to shared example data |
 | 0.4 | ⬜ | Author review of all plans | Requested changes resolved; stop |
