@@ -53,3 +53,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 25 SOC                | 59250–59256 SIEM, cases, SOAR                  | `cs-soc-*`                                                  |
 | 26 Detection          | 59260–59263 Velociraptor, RITA                 | `cs-det-*`                                                  |
 | 27 Incident Response  | 59270–59272 Velociraptor, cases                | `cs-ir-*`                                                   |
+| 28 Forensics          | 59280 Timesketch                               | `cs-for-*`                                                  |
