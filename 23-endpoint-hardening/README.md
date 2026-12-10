@@ -1,29 +1,26 @@
 # Endpoint and System Hardening
 
-Making Windows, Linux, and macOS machines hard to attack, and keeping them that way: baselines, patching, and EDR policy.
+Making Windows, Linux, and macOS machines hard to attack and keeping them that way: attack surface reduction, CIS Benchmarks and baselines, per-platform hardening, application allow-listing, EDR and antivirus policy, patching, configuration as code, and auditing.
 
 **Path:** Defensive
 **Before this course:** Network Defense.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 12 lessons became 12 chapters with 48 topics, merged into 3 lessons; Windows, Linux, and macOS hardened against baselines, measured before and after, and automated with Ansible. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | Why Hardening Matters | Planned |
-| 2 | Attack Surface Reduction | Planned |
-| 3 | CIS Benchmarks and Baselines | Planned |
-| 4 | Hardening Windows | Planned |
-| 5 | Hardening Linux | Planned |
-| 6 | Hardening macOS | Planned |
-| 7 | Application Allow-Listing | Planned |
-| 8 | EDR and Antivirus Policy | Planned |
-| 9 | Patch Management | Planned |
-| 10 | Secure Configuration as Code | Planned |
-| 11 | Measuring and Auditing Hardening | Planned |
-| 12 | Practical Project: Harden a Fleet of Machines | Planned |
+| #   | Lesson                                                   | Outline chapters | Topics | Status  |
+| --- | -------------------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Why Harden, Attack Surface, Baselines, and Windows       | 1, 2, 3, 4       | 16     | Planned |
+| 2   | Linux, macOS, Allow-Listing, and EDR                     | 5, 6, 7, 8       | 16     | Planned |
+| 3   | Patching, Configuration as Code, Auditing, and a Project | 9, 10, 11, 12    | 16     | Planned |

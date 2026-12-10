@@ -48,3 +48,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 11 Web Security    | 59110–59116 lab web apps                       | `cs-web-*`                                                  |
 | 12 Mobile Testing  | 59120 MobSF                                    | `cs-mob-mobsf`; Android emulator                            |
 | 22 Network Defense | 59220–59224 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
+| 23 Hardening       | 59230–59232 Wazuh and reports                  | fleet VMs; `cs-hard-*`                                      |
