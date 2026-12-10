@@ -43,7 +43,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [01. Security Fundamentals](01-security-fundamentals/)                            | Foundations            |      12 |     ✅      | ✅ All 12, en |
 | [02. How Computers Work](02-computer-fundamentals/)                               | Foundations            |      12 |     ✅      | ✅ All 12, en |
 | [03. Linux for Security](03-linux/)                                               | Foundations            |      13 |     ✅      | ✅ All 13, en |
-| [04. Networking for Security](04-networking/)                                     | Foundations            |       3 | 📝 expanded |      ⬜       |
+| [04. Networking for Security](04-networking/)                                     | Foundations            |       5 | 📝 expanded |      ⬜       |
 | [05. Windows and Active Directory Fundamentals](05-windows-active-directory/)     | Foundations            |       3 | 📝 expanded |      ⬜       |
 | [06. Scripting With Bash and PowerShell](06-scripting-bash-powershell/)           | Foundations            |       2 | 📝 expanded |      ⬜       |
 | [07. Python for Security](07-python-for-security/)                                | Foundations            |       3 | 📝 expanded |      ⬜       |
