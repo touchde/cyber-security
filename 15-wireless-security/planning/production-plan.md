@@ -1,37 +1,44 @@
 # Wireless and Radio Security — Production Plan
 
-An English, book-only course: one chapter per lesson and a full-book build after review. The author reviews the plans before lesson writing starts.
+How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
 
-**Learner outcome:** The learner can assess a controlled wireless setup, interpret only lab-generated captures, and recommend proportionate controls.
+**The learner:** finished Network Penetration Testing (13). **Prerequisites:** A course access point, a monitor-mode USB adapter, an RTL-SDR, the Kali VM.
 
 ## Teaching Style
 
-- Begin each lesson with scope, assumptions, and the lab boundary.
-- Explain the concept, demonstrate only against a controlled target, then interpret observable evidence.
-- Pair every offensive finding with detection, mitigation, cleanup, and a clear report.
-- Use synthetic names, accounts, keys, and data; no storyline or recurring characters.
-- Every command identifies where it runs (Mac, Kali VM, target VM, or container).
+- **Own equipment only.**
+- **Understand, then defend.**
+- **Receive, never transmit (SDR).**
+- **Captures filtered to the lab.**
 
-## Lab and Tooling
+## What Is Different in This Course
 
-- **Lab:** Own access point in shielded/controlled setting; monitor-mode adapter and RTL-SDR are author-supplied; no capturing third-party traffic.
-- **Tools:** hostapd, Wireshark, Kismet, aircrack-ng only with course-generated captures, btmon, Proxmark3 emulator/cards, GNU Radio receive-only exercises.
-- **Ports and names:** 59150–59159; containers use `cs-<short>-*`. Never touch unrelated containers or VMs.
-- **Capacity and dependencies:** plan for the machine/hardware listed in `EXAMPLE-DATA.md`; document a no-hardware or theory fallback where possible.
-
-## Scope Boundaries
-
-Only course-owned or explicitly authorized targets. Use offline challenge programs or synthetic data when a real-world technique would create unnecessary risk. No stealth, evasion, persistence, credential theft, public scanning, or deployable payloads outside a clearly isolated teaching simulation. Stop if lab isolation cannot be established.
+| Topic                | What it means for the lessons       |
+| -------------------- | ----------------------------------- |
+| **Checker language** | added when lesson 1 starts: configs |
+| **Hardware**         | author-approved                     |
 
 ## Milestones
 
-| Milestone | Work | Gate |
-|---|---|---|
-| 0 | Review outline, lesson grouping, sources, lab requirements, and safety boundaries | Author review before lessons |
-| 1 | Write English lessons and lab materials | Lesson checker, overlap check, reproducible evidence |
-| 2 | Build full book and front matter | Build succeeds and pages are readable |
-| 3 | Author review | Resolve requested changes before translation |
+| Milestone | Lessons | Notes                                                                                        |
+| --------- | ------- | -------------------------------------------------------------------------------------------- |
+| 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 15 (configs) |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
+| 2         | —       | The full English book (`--book`), with `book/` front matter                                  |
+| 3         | —       | The author's review                                                                          |
 
-## Decisions to Verify at Lesson Start
+## Decisions
 
-Tool versions, platform support, hardware availability, lab isolation, and source links are rechecked before hands-on writing. The book must remain independently followable; never assume output from a prior lesson.
+| Decision | Answer                                                                                        |
+| -------- | --------------------------------------------------------------------------------------------- |
+| Outline  | The draft's 0 lessons became 14 chapters with 98 topics (2026-12-10, for the author's review) |
+| Lessons  | 5 lessons (20, 19, 21, 18, 20 topics); book only                                              |
+| Hardware | An access point, a monitor-mode adapter, an RTL-SDR                                           |
+| Look     | New: theme `wireless-security`, Urbanist and Intel One Mono, a Phnom Krom cover               |
+
+## Risks
+
+| Risk                       | What we do                 |
+| -------------------------- | -------------------------- |
+| Capturing others' traffic  | Filter to the lab BSSID    |
+| Adapter passthrough in UTM | Check when lesson 2 starts |

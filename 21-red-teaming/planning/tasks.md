@@ -1,28 +1,29 @@
 # Red Teaming and Adversary Emulation — Task Breakdown
 
-Status: ⬜ not started · 🔄 in progress · ✅ done. Stop for author review before lesson writing.
+Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for the author's review before going on.
 
-## Milestone 0 — Planning
+## Milestone 0 — Get Ready
 
-| ID | Status | Task | Done when |
-|---|---|---|---|
-| 0.1 | ✅ | Draft outline (13 chapters, 65 topics) and group into 4 lessons | Every draft lesson is represented |
-| 0.2 | ✅ | Draft production plan, lesson brief, book design, and sources | Lab and safety boundaries are explicit |
-| 0.3 | ✅ | Reserve course ports and `cs-*` lab namespace | Added to shared example data |
-| 0.4 | ⬜ | Author review of all plans | Requested changes resolved; stop |
-| 0.5 | ⬜ | Confirm required hardware/platform and choose course theme/logo | Author decision recorded |
+| ID  | Status | Task                                                                                                                                                                      |
+| --- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.1 | ✅     | Outline (13 chapters, 82 topics), 4 lessons; planning files (2026-12-10)                                                                                                  |
+| 0.2 | ⬜     | **The author's review of the outline and plans. Stop**                                                                                                                    |
+| 0.3 | ✅     | Ports 59210–59219 in `EXAMPLE-DATA.md` (already listed)                                                                                                                   |
+| 0.4 | ⬜     | The look: theme `red-teaming` in `tools/course_themes.py`, Chivo and Monaspace Krypton, the MITRE ATT&CK logo if allowed or a Material Symbols mark (`swords`), the cover |
+| 0.5 | ⬜     | Checker: add `21-red-teaming` to `COURSE_LANGUAGE` in `tools/check_lesson.py` (templates checked; Caldera profiles validated)                                             |
 
-## Milestone 1 — English Book
+## Milestone 1 — English
 
-| ID | Status | Task | Done when |
-|---|---|---|---|
-| 1.1 | ⬜ | Write lesson 1: Red Team, Pentest, and Purple Team Roles — Authorization, Objectives, and Engagement Planning and 1 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.2 | ⬜ | Write lesson 2: Initial-Access Scenarios as Safe Simulations — Command-and-Control Concepts and Detection and 1 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.3 | ⬜ | Write lesson 3: Persistence Behaviors: Detection-Oriented Review — Lateral-Movement Signals in Synthetic Telemetry and 2 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.4 | ⬜ | Write lesson 4: Purple-Team Test Design and Measurement — Executive Reporting and Remediation and 1 related chapters | Checker clean, overlap clean, lab steps reproducible |
-| 1.5 | ⬜ | Build the full book and review rendered pages | Build succeeds; pages readable |
-| 1.6 | ⬜ | Author review | Requested changes resolved; stop |
+| ID  | Status | Task                                                                           | Done when               |
+| --- | ------ | ------------------------------------------------------------------------------ | ----------------------- |
+| 1.1 | ⬜     | Lesson 1: Red Teams, Planning, and Emulation Plans (1, 2, 3)                   | 0 errors, overlap clean |
+| 1.2 | ⬜     | Lesson 2: Initial Access, C2, and the Lab Platform (4, 5, 6)                   | same                    |
+| 1.3 | ⬜     | Lesson 3: Persistence, Lateral Movement, and Safety (7, 8, 9)                  | same                    |
+| 1.4 | ⬜     | Lesson 4: Detection, Purple Teaming, Reporting, and a Project (10, 11, 12, 13) | same                    |
+| 1.5 | ⬜     | The full English book, with `book/` front matter                               | built                   |
+| 1.6 | ⬜     | **The author's review. Stop**                                                  | changes made            |
 
-## Milestone 2 — Later Work
+## Notes
 
-Translation and any non-book formats start only after the author approves the English book.
+- Lessons hold 17–24 topics.
+- Snapshots before every simulation.

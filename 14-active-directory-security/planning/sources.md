@@ -1,11 +1,16 @@
 # Sources (Active Directory Attack and Defense)
 
-Planning references; verify current documentation and versions again when each lesson begins. Prefer primary standards and vendor documentation.
+Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
 
-- Microsoft Active Directory Domain Services documentation — https://learn.microsoft.com/windows-server/identity/ad-ds/
-- Microsoft Defender for Identity security assessments — https://learn.microsoft.com/defender-for-identity/
-- MITRE ATT&CK Enterprise — https://attack.mitre.org/matrices/enterprise/
-- BloodHound documentation — https://bloodhound.specterops.io/
-- CERT-EU Kerberos and Active Directory hardening guidance — https://cert.europa.eu/
+| Tool or library | Version                    |
+| --------------- | -------------------------- |
+| BloodHound CE   | check when lesson 2 starts |
+| PingCastle      | check when lesson 5 starts |
+| Locksmith       | check when lesson 4 starts |
 
-- Shared project rules and lab data: [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md), [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md), [`GLOSSARY.md`](../../GLOSSARY.md).
+- **Microsoft AD DS security best practices**: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory
+- **Microsoft enterprise access model**: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-access-model
+- **MITRE ATT&CK**: https://attack.mitre.org/
+- **BloodHound CE**: https://bloodhound.specterops.io/
+- **PingCastle**: https://www.pingcastle.com/
+- **Locksmith**: https://github.com/jakehildreth/Locksmith

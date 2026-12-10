@@ -1,133 +1,140 @@
 # ACTIVE DIRECTORY ATTACK AND DEFENSE — TABLE OF CONTENTS
 
-A course outline for the author’s review. Practical work is bounded to owned or explicitly authorized training labs.
+How Active Directory is structured, where it commonly fails, and how to detect and fix those failures, in an isolated lab domain: architecture, safe enumeration, attack-path graphs, Kerberos and NTLM risks, credential reuse, delegation, certificate services, replication rights, hybrid identity, detection, and tiered administration and recovery.
 
-**Before this course:** See the course README and complete its prerequisites. Every lab uses synthetic data and records defensive observations.
+**Before this course:** Network Penetration Testing.
 
 ## Chapter 1: Why Attackers Target Active Directory
 
-1. identity as control plane — domain assets and trust
-2. common failure patterns — business impact
-3. attack-path versus isolated flaw
-4. defensive objectives
+1. Identity as the control plane
+2. Common failure patterns and business impact
+3. Attack paths against isolated flaws
+4. Defensive objectives
+5. Domain assets and trust
 
 ## Chapter 2: Domain Architecture and Trust Boundaries
 
-1. forests, domains, and OUs
-2. users, groups, and computers
-3. domain controllers and replication
-4. authentication flow
-5. trusts and administrative tiers — lab topology
+1. Forests, domains, and OUs
+2. Users, groups, and computers
+3. Group Policy
+4. Domain controllers and replication
+5. Kerberos and NTLM authentication flow
+6. Trusts and administrative tiers
+7. The lab domain
 
 ## Chapter 3: Safe Domain Enumeration
 
 1. LDAP object types
-2. users, groups, and computers
-3. SPNs and service accounts
-4. ACL relationships
-5. minimum-privilege collection
-6. audit logging and scope
+2. SPNs and service accounts
+3. ACL relationships
+4. Minimum-privilege collection
+5. Audit logging and scope
+6. Users, groups, and computers in LDAP
 
 ## Chapter 4: Attack-Path Graphs and BloodHound
 
-1. graph nodes and edges
-2. shortest path versus realistic path
-3. privilege edge meaning
-4. data collection scope
-5. validate graph findings
-6. remove stale exposures
+1. Graph nodes and edges
+2. Shortest path against realistic path
+3. Privilege edge meaning
+4. Data collection scope
+5. Validating graph findings
+6. Removing stale exposures
 
 ## Chapter 5: Credential Exposure and Kerberos Risks
 
 1. Kerberos tickets and service principals
-2. password storage risks
-3. service account lifecycle
-4. offline cracking cost factors
+2. Password storage risks
+3. Service account lifecycle
+4. Offline cracking cost factors
 5. gMSA and managed identities
-6. detection opportunities
+6. Detection opportunities
 
 ## Chapter 6: AS-REP and Service Ticket Risk Models
 
-1. pre-authentication purpose
-2. service-ticket exposure conditions
-3. synthetic lab-only demonstrations
-4. password strength and rotation
-5. event signals — configuration fixes
+1. Pre-authentication purpose
+2. Service-ticket exposure conditions
+3. Synthetic lab-only demonstrations
+4. Password strength and rotation
+5. Event signals and configuration fixes
 
 ## Chapter 7: NTLM Relay Conditions and Defenses
 
-1. challenge-response flow
-2. signing and channel binding
-3. name-resolution poisoning risk
-4. relay prerequisites
+1. Challenge-response flow
+2. Signing and channel binding
+3. Name-resolution poisoning risk
+4. Relay prerequisites
 5. SMB and LDAP protections
-6. disablement planning
+6. Disablement planning
 
 ## Chapter 8: Credential Reuse: Hashes, Tickets, and Detection
 
-1. hashes versus passwords
-2. ticket types and lifetimes
-3. credential reuse conditions
-4. credential guard and protected users
-5. logon telemetry
-6. reset and containment
+1. Hashes against passwords
+2. Ticket types and lifetimes
+3. Credential reuse conditions
+4. Credential Guard and Protected Users
+5. Logon telemetry
+6. Reset and containment
 
 ## Chapter 9: Delegation and Service Account Boundaries
 
-1. unconstrained, constrained, and resource-based delegation
-2. delegation trust
-3. service account privileges
-4. exposure review
-5. safer configuration — monitoring
+1. Unconstrained, constrained, and resource-based delegation
+2. Delegation trust
+3. Service account privileges
+4. Safer configuration
+5. Exposure review and monitoring
 
 ## Chapter 10: Certificate Services Misconfiguration Risks
 
 1. CA and template roles
-2. enrollment permissions
+2. Enrolment permissions
 3. EKUs and issuance policy
-4. template review
-5. certificate lifecycle
-6. defensive auditing and remediation
+4. Template review
+5. Certificate lifecycle
+6. Auditing with Locksmith and PSPKIAudit
+7. Remediation
 
 ## Chapter 11: Replication Rights and Domain-Wide Impact
 
-1. directory replication model
-2. replication permissions
-3. sensitive privilege assignments
-4. synthetic impact demonstration — event monitoring
-5. recovery and credential rotation
+1. Directory replication model
+2. Replication permissions and sensitive privileges
+3. Synthetic impact demonstration
+4. Event monitoring
+5. Recovery and credential rotation
 
 ## Chapter 12: Hybrid Identity and Entra ID Boundaries
 
-1. sync architecture
-2. cloud and on-prem identity paths
-3. privileged role separation
-4. token and device trust — conditional access
-5. hybrid incident containment
+1. Sync architecture
+2. Cloud and on-prem identity paths
+3. Privileged role separation
+4. Token and device trust
+5. Conditional access
+6. Hybrid incident containment
 
 ## Chapter 13: Detecting Domain Abuse
 
 1. Windows event sources
-2. authentication patterns
-3. directory changes
-4. identity sensors
-5. baselining and false positives
-6. detection-to-response workflow
+2. Authentication patterns
+3. Directory changes
+4. Identity sensors
+5. Honeytokens and decoy accounts
+6. Baselining and false positives
+7. Detection-to-response workflow
 
 ## Chapter 14: Tiered Administration and Recovery
 
-1. administrative tier model
-2. PAW and privileged access
-3. domain controller hardening
-4. backup and recovery
-5. break-glass accounts
-6. continuous review
+1. Administrative tier model
+2. PAWs and privileged access
+3. Domain controller hardening
+4. Backup and forest recovery
+5. krbtgt rotation
+6. Break-glass accounts
+7. Continuous review
 
 ## Chapter 15: Practical Project: Assess and Defend the Lab Domain
 
-1. scope and rules
-2. domain inventory
-3. prioritized attack paths
-4. validate detections
-5. apply hardening
-6. retest and report
+1. Scope and rules
+2. Domain inventory
+3. Prioritised attack paths
+4. Validating detections
+5. Applying hardening
+6. Retest and report
