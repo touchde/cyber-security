@@ -33,8 +33,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                                              |
 | -------- | ------------------------------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 15 lessons became 15 chapters with 60 topics (2026-12-10, for the author's review)                      |
-| Lessons  | 3 lessons (20, 20, 20 topics); book only                                                                            |
+| Outline  | The draft's 0 lessons became 15 chapters with 97 topics (2026-12-10, for the author's review)                       |
+| Lessons  | 3 lessons (30, 36, 31 topics); book only                                                                            |
 | Lab      | Three Ubuntu 26.04 VMs, Kali, CoreDNS, Mailpit, WireGuard                                                           |
 | Look     | New: theme `networking`, IBM Plex Sans and Mono, the Wireshark logo, a Mekong at Kratie cover (see the book design) |
 

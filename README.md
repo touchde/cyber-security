@@ -14,7 +14,7 @@ Every topic folder follows the same layout. A topic grows into it as work progre
 01-security-fundamentals/
 ├── README.md             ← what the topic covers, status, and lesson links
 ├── planning/             ← outline, section-plan, production-plan, tasks,
-│                           lesson-brief, storyline, slide-design, sources
+│                           lesson-brief, slide-design, sources
 └── sections/             ← one folder per lesson
     └── 01-what-cybersecurity-is/
         ├── examples/     ← runnable code and lab files (private to the teacher)
@@ -52,15 +52,15 @@ The developer side of mobile security is in the mobile-development repository (c
 | [10. OSINT: Open-Source Intelligence](10-osint/)                                  | Offensive              |       3 | 📝 expanded |      ⬜       |
 | [11. Web Application Security](11-web-application-security/)                      | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |       3 | 📝 expanded |      ⬜       |
-| [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |      13 |     ⬜      |      ⬜       |
-| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |      14 |     ⬜      |      ⬜       |
-| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |      13 |     ⬜      |      ⬜       |
-| [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |      13 |     ⬜      |      ⬜       |
-| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |      14 |     ⬜      |      ⬜       |
-| [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |      14 |     ⬜      |      ⬜       |
-| [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |      12 |     ⬜      |      ⬜       |
-| [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |      13 |     ⬜      |      ⬜       |
-| [21. Red Teaming and Adversary Emulation](21-red-teaming/)                        | Offensive              |      13 |     ⬜      |      ⬜       |
+| [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |       4 | 📝 expanded |      ⬜       |
+| [21. Red Teaming and Adversary Emulation](21-red-teaming/)                        | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [22. Network Defense and Security Architecture](22-network-defense/)              | Defensive              |       3 | 📝 expanded |      ⬜       |
 | [23. Endpoint and System Hardening](23-endpoint-hardening/)                       | Defensive              |       3 | 📝 expanded |      ⬜       |
 | [24. Vulnerability Management](24-vulnerability-management/)                      | Defensive              |       2 | 📝 expanded |      ⬜       |
@@ -83,7 +83,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [41. Governance, Risk, and Compliance](41-governance-risk-compliance/)            | Specialized and Career |       3 | 📝 expanded |      ⬜       |
 | [42. Security Careers and Certifications](42-career-certifications/)              | Specialized and Career |       2 | 📝 expanded |      ⬜       |
 | [43. Capstone and CTF Practice](43-capstone-ctf/)                                 | Specialized and Career |       2 | 📝 expanded |      ⬜       |
-| **Total: 43 courses**                                                             |                        | **246** |             |               |
+| **Total: 43 courses**                                                             |                        | **163** |             |               |
 
 ## Current Work
 
@@ -91,3 +91,5 @@ The developer side of mobile security is in the mobile-development repository (c
 - **Done on 2026-11-12:** **course 02 (How Computers Work) fully planned, all 12 lessons written in English, and built to PDF** (lesson books + slides + a 102-page full book, in `output/02-computer-fundamentals/`), with its own "circuit" theme and runnable C/shell examples
 - **Done on 2026-11-27:** **course 03 (Linux for Security) fully planned, all 13 lessons written in English, and built to PDF** (lesson books + slides + a 114-page full book, in `output/03-linux/`), with diagrams, the official Tux logo, and mobile-style photo covers for courses 01–03
 - **Next:** your review of courses 01–03's English lessons; the diagram retrofit for courses 01–02; then the Khmer versions; then course 04 (Networking)
+
+- **Planning update (2026-12-10):** courses 13–21 now have draft outlines, lesson plans, production plans, lesson briefs, book designs, sources, and task breakdowns. These are ready for author review; no lessons have started.

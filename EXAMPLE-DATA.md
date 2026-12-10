@@ -47,6 +47,15 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 10 OSINT               | 59100–59104 fictional company site, SpiderFoot | `cs-osint-*`                                                |
 | 11 Web Security        | 59110–59116 lab web apps                       | `cs-web-*`                                                  |
 | 12 Mobile Testing      | 59120 MobSF                                    | `cs-mob-mobsf`; Android emulator                            |
+| 13 Network Pentest     | 59130–59139 isolated targets and reports       | `cs-netpent-*`; lab-only Kali/target VMs                    |
+| 14 Active Directory    | 59140–59149 dashboards and telemetry           | `cs-ad-*`; isolated domain VMs (x86 Server prerequisite)    |
+| 15 Wireless            | 59150–59159 local broker and captures          | `cs-wifi-*`; owned AP and author-supplied radio hardware    |
+| 16 Social Engineering  | 59160–59169 Mailpit and synthetic pages        | `cs-social-*`; closed simulation only                       |
+| 17 Reverse Engineering | 59170–59179 local analysis artifacts           | `cs-re-*`; synthetic binaries, offline                      |
+| 18 Binary Exploitation | 59180–59189 local challenge services           | `cs-pwn-*`; offline purpose-built challenges                |
+| 19 Advanced Research   | 59190–59199 local fuzzing/report tools         | `cs-vuln-*`; emulator and training targets                  |
+| 20 IoT and Hardware    | 59200–59209 local MQTT/CoAP services           | `cs-iot-*`; owned devices only                              |
+| 21 Red Team            | 59210–59219 dashboards and simulators          | `cs-red-*`; isolated emulation only                         |
 | 22 Network Defense     | 59220–59224 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
 | 23 Hardening           | 59230–59232 Wazuh and reports                  | fleet VMs; `cs-hard-*`                                      |
 | 24 Vulnerability Mgmt  | 59240–59243 OpenVAS, DefectDojo                | `cs-vm-*`                                                   |

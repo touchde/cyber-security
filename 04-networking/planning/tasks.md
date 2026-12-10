@@ -6,7 +6,7 @@ Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for
 
 | ID  | Status | Task                                                                                                                                                     |
 | --- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 0.1 | ✅     | Outline (15 chapters, 60 topics), 3 lessons; planning files (2026-12-10)                                                                                 |
+| 0.1 | ✅     | Outline (15 chapters, 97 topics), 3 lessons; planning files (2026-12-10)                                                                                 |
 | 0.2 | ⬜     | **The author's review of the outline and plans. Stop**                                                                                                   |
 | 0.3 | ✅     | The VMs `net-1`, `net-2`, `net-gw` and ports 59040–59049 in `EXAMPLE-DATA.md`                                                                            |
 | 0.4 | ⬜     | The look: theme `networking` in `tools/course_themes.py`, IBM Plex Sans and IBM Plex Mono, the Wireshark logo and credit, the cover                      |
