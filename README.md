@@ -54,7 +54,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [12. Mobile App Penetration Testing](12-mobile-app-pentesting/)                   | Offensive              |       5 | 📝 expanded |      ⬜       |
 | [13. Network Penetration Testing](13-network-penetration-testing/)                | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [14. Active Directory Attack and Defense](14-active-directory-security/)          | Offensive              |       4 | 📝 expanded |      ⬜       |
-| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |       5 | 📝 expanded |      ⬜       |
+| [15. Wireless and Radio Security](15-wireless-security/)                          | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [16. Social Engineering and Physical Security](16-social-engineering/)            | Offensive              |       4 | 📝 expanded |      ⬜       |
 | [17. Reverse Engineering](17-reverse-engineering/)                                | Offensive              |       5 | 📝 expanded |      ⬜       |
 | [18. Binary Exploitation](18-binary-exploitation/)                                | Offensive              |       4 | 📝 expanded |      ⬜       |

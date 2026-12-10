@@ -5,7 +5,7 @@ How Wi-Fi, Bluetooth, RFID, and NFC work, where they are weak, and how to defend
 **Path:** Offensive
 **Before this course:** Network Penetration Testing.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 73 topics, merged into 5 lessons; the reader's own access point and devices only, WPA2 and WPA3, handshakes and WPS explained and fixed, rogue access point defences, 802.1X, BLE, cards, receive-only SDR, and monitoring. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 73 topics, merged into 4 lessons; the reader's own access point and devices only, WPA2 and WPA3, handshakes and WPS explained and fixed, rogue access point defences, 802.1X, BLE, cards, receive-only SDR, and monitoring. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,10 +19,9 @@ How Wi-Fi, Bluetooth, RFID, and NFC work, where they are weak, and how to defend
 
 ## Lessons
 
-| #   | Lesson                                   | Outline chapters | Topics | Status  |
-| --- | ---------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Radio, Frames, and Wi-Fi Security        | 1, 2, 3          | 16     | Planned |
-| 2   | A Lab, Captures, Handshakes, and WPS     | 4, 5, 6, 7       | 19     | Planned |
-| 3   | Rogue Access Points and Enterprise Wi-Fi | 8, 9             | 11     | Planned |
-| 4   | Bluetooth, Cards, and SDR                | 10, 11, 12       | 17     | Planned |
-| 5   | Monitoring and a Project                 | 13, 14           | 10     | Planned |
+| #   | Lesson                                               | Outline chapters | Topics | Status  |
+| --- | ---------------------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Radio, Frames, and Wi-Fi Security                    | 1, 2, 3          | 16     | Planned |
+| 2   | A Lab, Captures, Handshakes, and WPS                 | 4, 5, 6, 7       | 19     | Planned |
+| 3   | Rogue Access Points, Enterprise Wi-Fi, and Bluetooth | 8, 9, 10         | 18     | Planned |
+| 4   | Cards, SDR, Monitoring, and a Project                | 11, 12, 13, 14   | 20     | Planned |

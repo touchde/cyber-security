@@ -1,6 +1,6 @@
 # Wireless and Radio Security — Lesson Plan
 
-How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 73 topics, merged into 5 lessons.
+How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 73 topics, merged into 4 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -25,13 +25,12 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                   | Outline chapters | Topics |
-| --- | ---------------------------------------- | ---------------- | ------ |
-| 1   | Radio, Frames, and Wi-Fi Security        | 1, 2, 3          | 16     |
-| 2   | A Lab, Captures, Handshakes, and WPS     | 4, 5, 6, 7       | 19     |
-| 3   | Rogue Access Points and Enterprise Wi-Fi | 8, 9             | 11     |
-| 4   | Bluetooth, Cards, and SDR                | 10, 11, 12       | 17     |
-| 5   | Monitoring and a Project                 | 13, 14           | 10     |
+| #   | Lesson                                               | Outline chapters | Topics |
+| --- | ---------------------------------------------------- | ---------------- | ------ |
+| 1   | Radio, Frames, and Wi-Fi Security                    | 1, 2, 3          | 16     |
+| 2   | A Lab, Captures, Handshakes, and WPS                 | 4, 5, 6, 7       | 19     |
+| 3   | Rogue Access Points, Enterprise Wi-Fi, and Bluetooth | 8, 9, 10         | 18     |
+| 4   | Cards, SDR, Monitoring, and a Project                | 11, 12, 13, 14   | 20     |
 
 ### Lesson 1 — Radio, Frames, and Wi-Fi Security (chapters 1, 2, 3)
 
@@ -45,23 +44,17 @@ Book sections: 1 An owned access point on an isolated SSID; 2 A monitor-mode ada
 
 Steps: the lab AP on an isolated SSID, the adapter in monitor mode, a test client, and a channel plan; frames captured and filtered to the lab BSSID; what encryption hides; the lab handshake captured and checked against a deliberately weak made-up passphrase to show why length matters, then fixed with a long passphrase and WPA3; WPS checked on the lab router and turned off.
 
-### Lesson 3 — Rogue Access Points and Enterprise Wi-Fi (chapters 8, 9)
+### Lesson 3 — Rogue Access Points, Enterprise Wi-Fi, and Bluetooth (chapters 8, 9, 10)
 
-Book sections: 1 Evil twins; 2 Captive-portal deception; 3 Client auto-join behaviour; 4 Certificate validation for enterprise Wi-Fi; 5 Wireless intrusion detection; 6 Supplicant, authenticator, and server; 7 EAP methods: EAP-TLS, PEAP, EAP-TTLS; 8 FreeRADIUS in the lab; 9 Server certificate checks on clients; 10 Guest isolation; 11 Common deployment failures.
+Book sections: 1 Evil twins; 2 Captive-portal deception; 3 Client auto-join behaviour; 4 Certificate validation for enterprise Wi-Fi; 5 Wireless intrusion detection; 6 Supplicant, authenticator, and server; 7 EAP methods: EAP-TLS, PEAP, EAP-TTLS; 8 FreeRADIUS in the lab; 9 Server certificate checks on clients; 10 Guest isolation; 11 Common deployment failures; 12 Bluetooth Classic and BLE; 13 Pairing and bonding; 14 Advertising and GATT; 15 Privacy addresses; 16 LE Secure Connections; 17 Inspecting your own devices with nRF Connect; 18 Updates as a defence.
 
-Steps: evil twins and captive portals explained with how clients auto-join; certificate validation; wireless intrusion detection; 802.1X with hostapd and FreeRADIUS using EAP-TLS and PEAP; client certificate checks; guest isolation; common failures.
+Steps: evil twins and captive portals explained with how clients auto-join; certificate validation; wireless intrusion detection; 802.1X with hostapd and FreeRADIUS using EAP-TLS and PEAP; client certificate checks; guest isolation; common failures. Then: Bluetooth Classic and BLE; pairing modes; the reader's own devices inspected in nRF Connect; privacy addresses and LE Secure Connections.
 
-### Lesson 4 — Bluetooth, Cards, and SDR (chapters 10, 11, 12)
+### Lesson 4 — Cards, SDR, Monitoring, and a Project (chapters 11, 12, 13, 14)
 
-Book sections: 1 Bluetooth Classic and BLE; 2 Pairing and bonding; 3 Advertising and GATT; 4 Privacy addresses; 5 LE Secure Connections; 6 Inspecting your own devices with nRF Connect; 7 Updates as a defence; 8 LF, HF, and NFC; 9 Tags and readers; 10 Identifiers against secrets; 11 Why some cards can be copied; 12 Choosing secure card technologies; 13 I/Q samples; 14 Sampling rate and bandwidth; 15 RTL-SDR and GQRX; 16 Receiving ADS-B and weather sensors; 17 Why this course never transmits.
+Book sections: 1 LF, HF, and NFC; 2 Tags and readers; 3 Identifiers against secrets; 4 Why some cards can be copied; 5 Choosing secure card technologies; 6 I/Q samples; 7 Sampling rate and bandwidth; 8 RTL-SDR and GQRX; 9 Receiving ADS-B and weather sensors; 10 Why this course never transmits; 11 Sensor placement; 12 Rogue-device indicators; 13 Detecting deauthentication floods; 14 BLE inventory; 15 Containment and evidence; 16 Scope and topology; 17 Baseline configuration; 18 Observations; 19 Secure settings applied; 20 Retest and report.
 
-Steps: Bluetooth Classic and BLE; pairing modes; the reader's own devices inspected in nRF Connect; privacy addresses and LE Secure Connections; LF, HF, and NFC; identifiers against secrets; choosing secure card technologies; an RTL-SDR receiving ADS-B and a weather sensor in GQRX.
-
-### Lesson 5 — Monitoring and a Project (chapters 13, 14)
-
-Book sections: 1 Sensor placement; 2 Rogue-device indicators; 3 Detecting deauthentication floods; 4 BLE inventory; 5 Containment and evidence; 6 Scope and topology; 7 Baseline configuration; 8 Observations; 9 Secure settings applied; 10 Retest and report.
-
-Steps: sensor placement; rogue-device and deauthentication detection in captures; a BLE inventory; containment and evidence; the project: the lab Wi-Fi audited, hardened, retested, and reported.
+Steps: LF, HF, and NFC; identifiers against secrets; choosing secure card technologies; an RTL-SDR receiving ADS-B and a weather sensor in GQRX; sensor placement; rogue-device and deauthentication detection in captures; a BLE inventory; containment and evidence; the project: the lab Wi-Fi audited, hardened, retested, and reported.
 
 ## Promises Between Lessons
 

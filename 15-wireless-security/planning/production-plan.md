@@ -23,7 +23,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                        |
 | --------- | ------- | -------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 15 (configs) |
-| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
+| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                   |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                  |
 | 3         | —       | The author's review                                                                          |
 
@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                        |
 | -------- | --------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 14 chapters with 73 topics (2026-12-10, for the author's review) |
-| Lessons  | 5 lessons (16, 19, 11, 17, 10 topics); book only                                              |
+| Lessons  | 4 lessons (16, 19, 18, 20 topics); book only                                                  |
 | Hardware | An access point, a monitor-mode adapter, an RTL-SDR                                           |
 | Look     | New: theme `wireless-security`, Urbanist and Intel One Mono, a Phnom Krom cover               |
 
