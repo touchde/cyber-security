@@ -23,7 +23,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                             |
 | --------- | ------- | ------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 36 (apps and OPA) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                        |
+| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                        |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                       |
 | 3         | —       | The author's review                                                                               |
 
@@ -32,7 +32,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                        |
 | -------- | --------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 10 chapters with 56 topics (2026-12-10, for the author's review) |
-| Lessons  | 4 lessons (18, 12, 15, 11 topics); book only                                                  |
+| Lessons  | 3 lessons (18, 17, 21 topics); book only                                                      |
 | Tools    | Keycloak 26.8, OPA, WebAuthn                                                                  |
 | Look     | New: theme `identity-access-management`, Be Vietnam Pro and B612 Mono, a Banteay Samre cover  |
 

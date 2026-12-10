@@ -5,7 +5,7 @@ Who gets in and what they may do: identity as the perimeter, authentication fact
 **Path:** Engineering
 **Before this course:** Secure Development and DevSecOps.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 56 topics, merged into 4 lessons; Keycloak as the identity provider, passkeys, SAML and OIDC SSO, policy engines, PAM, and identity attacks each paired with detection. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 56 topics, merged into 3 lessons; Keycloak as the identity provider, passkeys, SAML and OIDC SSO, policy engines, PAM, and identity attacks each paired with detection. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,9 +19,8 @@ Who gets in and what they may do: identity as the perimeter, authentication fact
 
 ## Lessons
 
-| #   | Lesson                             | Outline chapters | Topics | Status  |
-| --- | ---------------------------------- | ---------------- | ------ | ------- |
-| 1   | Identity, MFA, and Passkeys        | 1, 2, 3          | 18     | Planned |
-| 2   | SAML and OpenID Connect            | 4, 5             | 12     | Planned |
-| 3   | Authorisation, PAM, and Zero Trust | 6, 7, 8          | 15     | Planned |
-| 4   | Identity Attacks and a Project     | 9, 10            | 11     | Planned |
+| #   | Lesson                                           | Outline chapters | Topics | Status  |
+| --- | ------------------------------------------------ | ---------------- | ------ | ------- |
+| 1   | Identity, MFA, and Passkeys                      | 1, 2, 3          | 18     | Planned |
+| 2   | SAML, OpenID Connect, and Authorisation          | 4, 5, 6          | 17     | Planned |
+| 3   | PAM, Zero Trust, Identity Attacks, and a Project | 7, 8, 9, 10      | 21     | Planned |
