@@ -76,7 +76,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [34. Cloud Security](34-cloud-security/)                                          | Engineering            |       4 | 📝 expanded |      ⬜       |
 | [35. Container and Kubernetes Security](35-container-security/)                   | Engineering            |       3 | 📝 expanded |      ⬜       |
 | [36. Identity and Access Management](36-identity-access-management/)              | Engineering            |       3 | 📝 expanded |      ⬜       |
-| [37. OT and Industrial Control System Security](37-ot-ics-security/)              | Specialized and Career |       3 | 📝 expanded |      ⬜       |
+| [37. OT and Industrial Control System Security](37-ot-ics-security/)              | Specialized and Career |       4 | 📝 expanded |      ⬜       |
 | [38. Fraud and Banking Security](38-fraud-banking-security/)                      | Specialized and Career |       3 | 📝 expanded |      ⬜       |
 | [39. Blockchain and Smart Contract Security](39-blockchain-security/)             | Specialized and Career |       3 | 📝 expanded |      ⬜       |
 | [40. AI Security](40-ai-security/)                                                | Specialized and Career |       3 | 📝 expanded |      ⬜       |

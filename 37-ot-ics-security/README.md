@@ -5,7 +5,7 @@ Security for factories, power, and water systems: what OT and ICS are, PLCs, SCA
 **Path:** Specialized and Career
 **Before this course:** Network Defense, and Network Penetration Testing.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 11 lessons became 11 chapters with 44 topics, merged into 3 lessons; a simulated water plant with OpenPLC and an HMI, passive monitoring, lessons from public incidents, and IEC 62443. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 11 chapters with 58 topics, merged into 4 lessons; a simulated water plant with OpenPLC and an HMI, passive monitoring, lessons from public incidents, and IEC 62443. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -21,6 +21,7 @@ Security for factories, power, and water systems: what OT and ICS are, PLCs, SCA
 
 | #   | Lesson                                          | Outline chapters | Topics | Status  |
 | --- | ----------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | OT, Controllers, Protocols, and Purdue          | 1, 2, 3, 4       | 16     | Planned |
-| 2   | Incidents, Threats, Monitoring, and Securing OT | 5, 6, 7, 8       | 16     | Planned |
-| 3   | IEC 62443, a Simulated Plant, and an Assessment | 9, 10, 11        | 12     | Planned |
+| 1   | OT, Controllers, and Protocols                  | 1, 2, 3          | 17     | Planned |
+| 2   | Purdue, Incidents, and Risk                     | 4, 5, 6          | 15     | Planned |
+| 3   | Monitoring and Securing OT                      | 7, 8             | 11     | Planned |
+| 4   | IEC 62443, a Simulated Plant, and an Assessment | 9, 10, 11        | 15     | Planned |
