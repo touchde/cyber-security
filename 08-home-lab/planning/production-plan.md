@@ -25,7 +25,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                  |
 | --------- | ------- | ------------------------------------------------------------------------------------------------------ |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 08 (Compose and shell) |
-| 1         | 1–4     | **English book, all lessons**, each checked (0 errors) and overlap-checked                             |
+| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                             |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                            |
 | 3         | —       | The author's review                                                                                    |
 
@@ -34,7 +34,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Decision | Answer                                                                                          |
 | -------- | ----------------------------------------------------------------------------------------------- |
 | Outline  | The draft's 0 lessons became 10 chapters with 52 topics (2026-12-10, for the author's review)   |
-| Lessons  | 4 lessons (12, 10, 11, 19 topics); book only                                                    |
+| Lessons  | 3 lessons (12, 21, 19 topics); book only                                                        |
 | Lab      | UTM, Multipass, Docker, Kali 2026.3, Wazuh 4.14; Windows Server on x86 is the author's decision |
 | Look     | New: theme `home-lab`, Nunito Sans and Hack, the Kali logo, a Bokor cover (see the book design) |
 

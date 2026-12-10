@@ -5,7 +5,7 @@ A safe place to practise: the rules of testing, virtual machines and isolated ne
 **Path:** Foundations
 **Before this course:** Python for Security.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 52 topics, merged into 4 lessons; the shared lab for every later course (UTM, Multipass, Docker, Kali, Wazuh) with Apple Silicon limits named and a Windows Server question for the author. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 52 topics, merged into 3 lessons; the shared lab for every later course (UTM, Multipass, Docker, Kali, Wazuh) with Apple Silicon limits named and a Windows Server question for the author. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -22,6 +22,5 @@ A safe place to practise: the rules of testing, virtual machines and isolated ne
 | #   | Lesson                                   | Outline chapters | Topics | Status  |
 | --- | ---------------------------------------- | ---------------- | ------ | ------- |
 | 1   | Rules and Virtual Machines               | 1, 2             | 12     | Planned |
-| 2   | Lab Networks and Kali                    | 3, 4             | 10     | Planned |
-| 3   | Targets and a Windows Domain             | 5, 6             | 11     | Planned |
-| 4   | A SIEM, Resets, Containers, and Practice | 7, 8, 9, 10      | 19     | Planned |
+| 2   | Networks, Kali, Targets, and a Domain    | 3, 4, 5, 6       | 21     | Planned |
+| 3   | A SIEM, Resets, Containers, and Practice | 7, 8, 9, 10      | 19     | Planned |

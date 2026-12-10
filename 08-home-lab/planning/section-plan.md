@@ -1,6 +1,6 @@
 # Building a Home Lab — Lesson Plan
 
-How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 52 topics, merged into 4 lessons.
+How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 52 topics, merged into 3 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -29,9 +29,8 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 | #   | Lesson                                   | Outline chapters | Topics |
 | --- | ---------------------------------------- | ---------------- | ------ |
 | 1   | Rules and Virtual Machines               | 1, 2             | 12     |
-| 2   | Lab Networks and Kali                    | 3, 4             | 10     |
-| 3   | Targets and a Windows Domain             | 5, 6             | 11     |
-| 4   | A SIEM, Resets, Containers, and Practice | 7, 8, 9, 10      | 19     |
+| 2   | Networks, Kali, Targets, and a Domain    | 3, 4, 5, 6       | 21     |
+| 3   | A SIEM, Resets, Containers, and Practice | 7, 8, 9, 10      | 19     |
 
 ### Lesson 1 — Rules and Virtual Machines (chapters 1, 2)
 
@@ -39,19 +38,13 @@ Book sections: 1 Why practise in a lab; 2 Computer crime laws and Cambodia's rul
 
 Steps: why a lab; a dated summary of computer crime laws and Cambodia's rules; written permission and scope; a rules-of-engagement template filled in for the lab; type 1 and type 2 hypervisors; virtualisation against emulation; UTM installed and a VM sized (screenshots); VirtualBox and VMware Fusion compared; Multipass and Lima; a resource table.
 
-### Lesson 2 — Lab Networks and Kali (chapters 3, 4)
+### Lesson 2 — Networks, Kali, Targets, and a Domain (chapters 3, 4, 5, 6)
 
-Book sections: 1 Host-only, NAT, and bridged networks; 2 The lab network plan; 3 Addresses and names; 4 A small DNS for the lab; 5 When the lab may reach the internet; 6 What Kali is; 7 Installing Kali in UTM; 8 First steps: users, updates, and keyboard; 9 The tools Kali brings, by category; 10 Keeping Kali safe: no shared folders, its own firewall.
+Book sections: 1 Host-only, NAT, and bridged networks; 2 The lab network plan; 3 Addresses and names; 4 A small DNS for the lab; 5 When the lab may reach the internet; 6 What Kali is; 7 Installing Kali in UTM; 8 First steps: users, updates, and keyboard; 9 The tools Kali brings, by category; 10 Keeping Kali safe: no shared folders, its own firewall; 11 What makes a good target; 12 Web targets in Docker; 13 A Compose file for targets; 14 Vulnerable VMs and ARM limits; 15 Vulhub and other target collections; 16 Never exposing targets; 17 What a domain lab needs; 18 Samba and Windows 11 ARM; 19 Windows Server labs on x86 or in the cloud; 20 Lab users with weak and strong settings; 21 Documenting the domain.
 
-Steps: host-only, NAT, and bridged networks drawn; the lab network `10.66.0.0/24` created in UTM and Multipass; addresses and names; a small DNS; when the lab may reach the internet; Kali installed in UTM (screenshots), users and updates, tools listed by category, no shared folders and its own firewall.
+Steps: host-only, NAT, and bridged networks drawn; the lab network `10.66.0.0/24` created in UTM and Multipass; addresses and names; a small DNS; when the lab may reach the internet; Kali installed in UTM (screenshots), users and updates, tools listed by category, no shared folders and its own firewall. Then: Juice Shop, DVWA, WebGoat, and crAPI in `~/lab/targets/compose.yaml` on the lab network; Metasploitable under emulation and its speed measured; a Vulhub target for arm64; targets never exposed; the course 05 Samba domain and `win-1` reused; Windows Server options on x86 or in the cloud; weak lab accounts documented.
 
-### Lesson 3 — Targets and a Windows Domain (chapters 5, 6)
-
-Book sections: 1 What makes a good target; 2 Web targets in Docker; 3 A Compose file for targets; 4 Vulnerable VMs and ARM limits; 5 Vulhub and other target collections; 6 Never exposing targets; 7 What a domain lab needs; 8 Samba and Windows 11 ARM; 9 Windows Server labs on x86 or in the cloud; 10 Lab users with weak and strong settings; 11 Documenting the domain.
-
-Steps: Juice Shop, DVWA, WebGoat, and crAPI in `~/lab/targets/compose.yaml` on the lab network; Metasploitable under emulation and its speed measured; a Vulhub target for arm64; targets never exposed; the course 05 Samba domain and `win-1` reused; Windows Server options on x86 or in the cloud; weak lab accounts documented.
-
-### Lesson 4 — A SIEM, Resets, Containers, and Practice (chapters 7, 8, 9, 10)
+### Lesson 3 — A SIEM, Resets, Containers, and Practice (chapters 7, 8, 9, 10)
 
 Book sections: 1 Why log the lab; 2 Wazuh as a SIEM; 3 Installing Wazuh in Docker; 4 Agents on Linux and Windows; 5 Seeing an attack in the SIEM; 6 Security Onion for x86 labs; 7 Snapshots before every exercise; 8 Golden images; 9 Backing up the lab; 10 Resetting a broken target; 11 Docker for targets; 12 Compose files for a lab; 13 Isolated container networks; 14 Resource limits; 15 Cleaning up; 16 Online practice platforms; 17 Capture the flag events; 18 Taking notes and writing up; 19 Staying legal and ethical online.
 
@@ -62,5 +55,5 @@ Steps: Wazuh single-node in Docker; agents on an Ubuntu target and `win-1`; a br
 | Made in | Promise                        | Kept in                        |
 | ------- | ------------------------------ | ------------------------------ |
 | 01–07   | Labs described per course      | 1–2                            |
-| 4       | Wazuh in the lab               | Security Operations (SOC) (25) |
-| 4       | The lab for every later course | Courses 09–43                  |
+| 3       | Wazuh in the lab               | Security Operations (SOC) (25) |
+| 3       | The lab for every later course | Courses 09–43                  |
