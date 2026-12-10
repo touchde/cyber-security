@@ -46,3 +46,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 09 Cryptography   | 59090–59094 challenge services                 | `cs-crypto-*`                                               |
 | 10 OSINT          | 59100–59104 fictional company site, SpiderFoot | `cs-osint-*`                                                |
 | 11 Web Security   | 59110–59116 lab web apps                       | `cs-web-*`                                                  |
+| 12 Mobile Testing | 59120 MobSF                                    | `cs-mob-mobsf`; Android emulator                            |
