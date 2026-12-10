@@ -1,4 +1,4 @@
-# OSINT and Reconnaissance — Book Design
+# OSINT: Open-Source Intelligence — Book Design
 
 Book only: the theme in `tools/course_themes.py` (`osint`, registered when lesson 1 starts) styles the book; its slide colours are kept for completeness but not used.
 

@@ -1,4 +1,4 @@
-# OSINT and Reconnaissance — Task Breakdown
+# OSINT: Open-Source Intelligence — Task Breakdown
 
 Status: ⬜ not started · 🔄 in progress · ✅ done. **Stop** means wait for the author's review before going on.
 

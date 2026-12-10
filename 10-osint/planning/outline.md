@@ -1,4 +1,4 @@
-# OSINT AND RECONNAISSANCE — TABLE OF CONTENTS
+# OSINT: OPEN-SOURCE INTELLIGENCE — TABLE OF CONTENTS
 
 Finding information from public sources about domains, companies, and online identities, within the law and the rules, writing it up, and protecting your own footprint.
 

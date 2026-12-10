@@ -1,4 +1,4 @@
-# Sources (OSINT and Reconnaissance)
+# Sources (OSINT: Open-Source Intelligence)
 
 Versions checked on 2026-12-10 (the projects' releases; stable releases only). Recheck when a lesson starts.
 

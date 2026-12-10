@@ -1,4 +1,4 @@
-# OSINT and Reconnaissance — Lesson Plan
+# OSINT: Open-Source Intelligence — Lesson Plan
 
 How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons.
 

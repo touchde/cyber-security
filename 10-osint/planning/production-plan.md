@@ -1,4 +1,4 @@
-# OSINT and Reconnaissance — Production Plan
+# OSINT: Open-Source Intelligence — Production Plan
 
 How we make this course: an English book chapter for each lesson, plus one full book. No slides, video scripts, or Khmer (the author's rule for this repository). The lessons are in the [lesson plan](section-plan.md).
 

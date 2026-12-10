@@ -1,4 +1,4 @@
-# Lesson Brief (OSINT and Reconnaissance)
+# Lesson Brief (OSINT: Open-Source Intelligence)
 
 The standard instructions for writing a lesson of this course.
 
