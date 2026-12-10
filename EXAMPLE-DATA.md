@@ -60,3 +60,4 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 | 32 Secure Development  | 59320–59323 the notes app                      | `cs-dev-*`                                                  |
 | 33 Data Security       | 59330–59333 PostgreSQL, MinIO, Vault           | `cs-data-*`                                                 |
 | 34 Cloud Security      | 59340 LocalStack                               | `cs-cloud-localstack`                                       |
+| 35 Containers          | 59350–59353 cluster services                   | `cs-k8s-*`                                                  |

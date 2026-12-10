@@ -1,30 +1,26 @@
 # Container and Kubernetes Security
 
-Securing Docker images and Kubernetes clusters, from image scanning to RBAC, network policies, and runtime detection.
+Securing Docker images and Kubernetes clusters: how containers isolate, Docker security, secure images and scanning, why escapes happen and how to prevent them, Kubernetes architecture and its threats, RBAC, network policies, Pod Security, secrets, and runtime detection with Falco.
 
 **Path:** Engineering
 **Before this course:** Cloud Security.
 
-**Status:** draft lesson list only. Next: your review, then the outline and planning files.
+**Status:** planned (2026-12-10), for the author's review: the draft's 13 lessons became 13 chapters with 52 topics, merged into 3 lessons; kind clusters on the Mac, secure images, escapes and cluster threats each paired with prevention and detection, RBAC, network policies, Pod Security, and Falco. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
-Not started. Planned files, as in the other courses: `outline.md`, `section-plan.md`, `production-plan.md`, `tasks.md`, `lesson-brief.md`, `storyline.md`, `slide-design.md`, and `sources.md`.
+- [Outline](planning/outline.md): the chapters and their topics
+- [Lesson plan](planning/section-plan.md): chapters → lessons, what each lesson runs, topics other courses teach in full
+- [Production plan](planning/production-plan.md): the learner, teaching style, decisions, risks
+- [Lesson brief](planning/lesson-brief.md): the instructions for writing a lesson
+- [Book design](planning/slide-design.md): palette, fonts, logo, diagrams
+- [Sources](planning/sources.md): versions and official docs
+- [Tasks](planning/tasks.md): next steps
 
-## Lessons (draft)
+## Lessons
 
-| # | Lesson | Status |
-|---:|---|---|
-| 1 | How Containers Isolate | Planned |
-| 2 | Docker Security Basics | Planned |
-| 3 | Building Secure Images | Planned |
-| 4 | Image Scanning | Planned |
-| 5 | Container Escapes | Planned |
-| 6 | Kubernetes Architecture | Planned |
-| 7 | Attacking Kubernetes | Planned |
-| 8 | RBAC and Service Accounts | Planned |
-| 9 | Network Policies | Planned |
-| 10 | Pod Security | Planned |
-| 11 | Secrets in Kubernetes | Planned |
-| 12 | Runtime Security With Falco | Planned |
-| 13 | Practical Project: Harden a Cluster | Planned |
+| #   | Lesson                                                        | Outline chapters  | Topics | Status  |
+| --- | ------------------------------------------------------------- | ----------------- | ------ | ------- |
+| 1   | Isolation, Docker, Images, and Scanning                       | 1, 2, 3, 4        | 16     | Planned |
+| 2   | Escapes, Kubernetes, Threats, and RBAC                        | 5, 6, 7, 8        | 16     | Planned |
+| 3   | Network Policies, Pod Security, Secrets, Falco, and a Project | 9, 10, 11, 12, 13 | 20     | Planned |
