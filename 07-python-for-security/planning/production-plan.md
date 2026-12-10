@@ -25,7 +25,7 @@ How we make this course: an English book chapter for each lesson, plus one full 
 | Milestone | Lessons | Notes                                                                                                |
 | --------- | ------- | ---------------------------------------------------------------------------------------------------- |
 | 0         | —       | **Get ready:** this plan, the look (theme, logo, cover), the checker for course 07 (a Python runner) |
-| 1         | 1–3     | **English book, all lessons**, each checked (0 errors) and overlap-checked                           |
+| 1         | 1–5     | **English book, all lessons**, each checked (0 errors) and overlap-checked                           |
 | 2         | —       | The full English book (`--book`), with `book/` front matter                                          |
 | 3         | —       | The author's review                                                                                  |
 
@@ -33,8 +33,8 @@ How we make this course: an English book chapter for each lesson, plus one full 
 
 | Decision | Answer                                                                                                                          |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Outline  | The draft's 14 lessons became 14 chapters with 56 topics (2026-12-10, for the author's review)                                  |
-| Lessons  | 3 lessons (20, 20, 16 topics); book only                                                                                        |
+| Outline  | The draft's 0 lessons became 14 chapters with 80 topics (2026-12-10, for the author's review)                                   |
+| Lessons  | 5 lessons (19, 12, 17, 16, 16 topics); book only                                                                                |
 | Tools    | Python 3.14, uv, ruff, pytest, requests                                                                                         |
 | Look     | New: theme `python-for-security`, Source Sans 3 and Source Code Pro, the Python logo, a Phnom Kulen cover (see the book design) |
 

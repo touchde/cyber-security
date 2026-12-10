@@ -5,7 +5,7 @@ Python as a security tool: the language from first programs to modules, then par
 **Path:** Foundations
 **Before this course:** Scripting With Bash and PowerShell.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons; Python 3.14 with uv for security tasks, ending with a scanner, a log analyzer, and a tested toolkit used only on lab services. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 14 chapters with 80 topics, merged into 5 lessons; Python 3.14 with uv for security tasks, ending with a scanner, a log analyzer, and a tested toolkit used only on lab services. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,8 +19,10 @@ Python as a security tool: the language from first programs to modules, then par
 
 ## Lessons
 
-| #   | Lesson                                      | Outline chapters | Topics | Status  |
-| --- | ------------------------------------------- | ---------------- | ------ | ------- |
-| 1   | Python Basics for Security Work             | 1, 2, 3, 4, 5    | 20     | Planned |
-| 2   | Tools, Networks, HTTP, Logs, and Hashes     | 6, 7, 8, 9, 10   | 20     | Planned |
-| 3   | APIs, a Scanner, an Analyzer, and a Toolkit | 11, 12, 13, 14   | 16     | Planned |
+| #   | Lesson                                | Outline chapters | Topics | Status  |
+| --- | ------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Python Basics for Security Work       | 1, 2, 3          | 19     | Planned |
+| 2   | Files and Regular Expressions         | 4, 5             | 12     | Planned |
+| 3   | Command-Line Tools, Sockets, and HTTP | 6, 7, 8          | 17     | Planned |
+| 4   | Logs, Hashes, and APIs                | 9, 10, 11        | 16     | Planned |
+| 5   | A Scanner, an Analyzer, and a Toolkit | 12, 13, 14       | 16     | Planned |

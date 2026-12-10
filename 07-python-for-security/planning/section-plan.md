@@ -1,6 +1,6 @@
 # Python for Security — Lesson Plan
 
-How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 14 lessons became 14 chapters with 56 topics, merged into 3 lessons.
+How the 14 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 14 chapters with 80 topics, merged into 5 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -22,40 +22,54 @@ How the 14 outline chapters become lessons, so every topic has a place. Planned 
 | Network scanning in depth (Nmap) | Network Penetration Testing (13)        |
 | Cryptography beyond hashes       | Applied Cryptography (09)               |
 | Exploit writing with pwntools    | Binary Exploitation (18)                |
-| Log analysis at scale            | Security Operations (SOC) (25)          |
+| Log analysis at scale            | Security Operations (25)                |
 | Secure coding                    | Secure Development and DevSecOps (32)   |
 
 ## Lessons
 
-| #   | Lesson                                      | Outline chapters | Topics |
-| --- | ------------------------------------------- | ---------------- | ------ |
-| 1   | Python Basics for Security Work             | 1, 2, 3, 4, 5    | 20     |
-| 2   | Tools, Networks, HTTP, Logs, and Hashes     | 6, 7, 8, 9, 10   | 20     |
-| 3   | APIs, a Scanner, an Analyzer, and a Toolkit | 11, 12, 13, 14   | 16     |
+| #   | Lesson                                | Outline chapters | Topics |
+| --- | ------------------------------------- | ---------------- | ------ |
+| 1   | Python Basics for Security Work       | 1, 2, 3          | 19     |
+| 2   | Files and Regular Expressions         | 4, 5             | 12     |
+| 3   | Command-Line Tools, Sockets, and HTTP | 6, 7, 8          | 17     |
+| 4   | Logs, Hashes, and APIs                | 9, 10, 11        | 16     |
+| 5   | A Scanner, an Analyzer, and a Toolkit | 12, 13, 14       | 16     |
 
-### Lesson 1 — Python Basics for Security Work (chapters 1, 2, 3, 4, 5)
+### Lesson 1 — Python Basics for Security Work (chapters 1, 2, 3)
 
-Book sections: 1 Installing Python with uv; 2 Running scripts and the REPL; 3 Projects and virtual environments; 4 Reading other people's Python safely; 5 Numbers, strings, and bytes; 6 Lists, dictionaries, and sets; 7 Conditions and loops; 8 Comprehensions; 9 Functions and parameters; 10 Modules and packages; 11 The standard library; 12 Installing packages and supply-chain risk; 13 Reading and writing files; 14 Paths with pathlib; 15 CSV and JSON; 16 Large files without running out of memory; 17 Patterns and groups; 18 Matching IP addresses and emails; 19 Named groups and verbose patterns; 20 Catastrophic backtracking.
+Book sections: 1 Installing Python with uv; 2 The REPL and running scripts; 3 Projects, pyproject.toml, and virtual environments; 4 Editors and ruff; 5 Reading other people's Python safely; 6 Numbers and arithmetic; 7 Strings and f-strings; 8 Bytes and encodings; 9 Lists and tuples; 10 Dictionaries and sets; 11 if, for, and while; 12 Comprehensions; 13 Exceptions; 14 Functions and parameters; 15 Return values and type hints; 16 Modules and packages; 17 The standard library tour; 18 Installing packages with uv; 19 Supply-chain risk: typosquatting and lock files.
 
-Steps (Mac terminal in `~/lab/pytools`): `uv` installs Python 3.14 and creates the project; the REPL and a first script; a suspicious script read line by line; strings against bytes with a packet header; lists, dictionaries, and sets of IP addresses; loops and comprehensions filtering events; functions and a module `ioc.py`; the standard library tour; `uv add`, the lock file, and a typosquatted package explained; files, `pathlib`, CSV and JSON of alerts; a 2 GB log read line by line; regular expressions for IPs and emails, named groups, and a pattern that hangs on crafted input, then fixed.
+Steps (Mac terminal in `~/lab/pytools`): `uv` installs Python 3.14 and creates the project; the REPL; ruff; a suspicious script read line by line; numbers, strings, f-strings, and bytes with a packet header; lists, dictionaries, and sets of IP addresses; loops, comprehensions, and exceptions; functions with type hints; a module `ioc.py`; the standard library tour; `uv add`, the lock file, and a typosquatted package explained.
 
-### Lesson 2 — Tools, Networks, HTTP, Logs, and Hashes (chapters 6, 7, 8, 9, 10)
+### Lesson 2 — Files and Regular Expressions (chapters 4, 5)
 
-Book sections: 1 argparse; 2 Running commands with subprocess; 3 Avoiding shell injection; 4 Exit codes and logging; 5 TCP clients and servers; 6 UDP; 7 Timeouts and errors; 8 Banner grabbing in the lab; 9 GET and POST; 10 Headers, cookies, and sessions; 11 TLS verification; 12 Rate limits and polite clients; 13 Log formats; 14 Parsing web server logs; 15 Parsing auth logs; 16 Finding patterns over time; 17 hashlib; 18 Base64, hex, and URL encoding; 19 HMAC; 20 Hashing files for integrity.
+Book sections: 1 Reading and writing files; 2 Paths with pathlib; 3 CSV; 4 JSON; 5 Large files line by line; 6 Compressed files; 7 Patterns, classes, and quantifiers; 8 Groups and named groups; 9 Matching IP addresses, emails, and URLs; 10 findall, finditer, and sub; 11 Verbose patterns; 12 Catastrophic backtracking.
 
-Steps: `argparse` for `hashcheck`; `subprocess.run` with a list, not a shell string, and the injection it prevents; logging and exit codes; a TCP echo server and client, a UDP client, timeouts; a banner grabber against the lab services; `requests` with sessions, cookies, and TLS verification (and the danger of `verify=False`); a polite client with rate limits; parsing an nginx access log and `auth.log`; failed logins per hour; `hashlib` for SHA-256 of files, Base64 and hex, HMAC for a webhook signature.
+Steps: files and `pathlib`; CSV and JSON of alerts; a 2 GB log read line by line; gzip logs; regular expressions for IPs, emails, and URLs; named groups; `finditer` and `sub`; a verbose pattern; a pattern that hangs on crafted input, then fixed.
 
-### Lesson 3 — APIs, a Scanner, an Analyzer, and a Toolkit (chapters 11, 12, 13, 14)
+### Lesson 3 — Command-Line Tools, Sockets, and HTTP (chapters 6, 7, 8)
 
-Book sections: 1 REST APIs and JSON; 2 API keys from the environment; 3 Checking hashes against VirusTotal; 4 Pagination and retries; 5 How a connect scan works; 6 A simple scanner; 7 Concurrency with threads and asyncio; 8 Being careful: scope and speed; 9 Requirements; 10 Parsing and counting; 11 Alerting on thresholds; 12 Tests with pytest; 13 Planning the toolkit; 14 Packaging commands; 15 Tests and linting; 16 Documentation and a release.
+Book sections: 1 argparse: arguments, options, subcommands; 2 Running commands with subprocess; 3 Avoiding shell injection; 4 Logging; 5 Exit codes; 6 TCP clients; 7 TCP servers; 8 UDP; 9 Timeouts and errors; 10 Banner grabbing in the lab; 11 TLS sockets; 12 GET and POST; 13 Headers, cookies, and sessions; 14 JSON responses; 15 TLS verification and verify=False; 16 Timeouts, retries, and rate limits; 17 Proxies for testing.
 
-Steps: a REST client for a lab API; the VirusTotal API with the reader's key from `VT_API_KEY`, checking a hash of the EICAR test file; pagination and retries with backoff; a connect scanner built step by step against `cs-py-*`, then concurrent with threads and `asyncio`, with timing; scope and speed rules; a log analyzer with requirements, counting, thresholds, and pytest tests; the toolkit packaged with `uv` as `secutils` with subcommands, ruff and pytest passing, a README, and a tagged release.
+Steps: `argparse` with subcommands for `hashcheck`; `subprocess.run` with a list and the injection it prevents; logging and exit codes; TCP client and server, UDP, timeouts; a banner grabber against `cs-py-*`; a TLS socket; `requests` sessions, cookies, JSON, TLS verification, retries, and a proxy.
+
+### Lesson 4 — Logs, Hashes, and APIs (chapters 9, 10, 11)
+
+Book sections: 1 Log formats; 2 Parsing web server logs; 3 Parsing auth logs; 4 Timestamps and time zones; 5 Counting with Counter; 6 Finding patterns over time; 7 hashlib; 8 Hashing files in chunks; 9 Base64, hex, and URL encoding; 10 HMAC; 11 Secure random values with secrets; 12 REST APIs and JSON; 13 API keys from the environment; 14 Checking hashes with VirusTotal; 15 Pagination; 16 Retries and backoff.
+
+Steps: an nginx log and `auth.log` parsed; time zones; `Counter`; failed logins per hour; `hashlib` on files in chunks; Base64 and hex; HMAC for a webhook; `secrets`; a REST client; the VirusTotal API with `VT_API_KEY` checking the EICAR hash; pagination and backoff.
+
+### Lesson 5 — A Scanner, an Analyzer, and a Toolkit (chapters 12, 13, 14)
+
+Book sections: 1 How a connect scan works; 2 A simple scanner; 3 Threads; 4 asyncio; 5 Output formats; 6 Scope and speed rules; 7 Requirements; 8 Parsing and normalising; 9 Counting and thresholds; 10 Alerts; 11 Tests with pytest; 12 Planning the toolkit; 13 Packaging with subcommands; 14 Tests and linting; 15 Documentation; 16 A tagged release.
+
+Steps: a connect scanner against `cs-py-*`, then with threads and `asyncio`, timed; JSON and CSV output; scope rules; a log analyzer with requirements, thresholds, alerts, and pytest; the toolkit packaged as `secutils` with subcommands, ruff and pytest passing, a README, and a tagged release.
 
 ## Promises Between Lessons
 
-| Made in | Promise           | Kept in                                |
-| ------- | ----------------- | -------------------------------------- |
-| 06      | Scripts in shells | 1–3                                    |
-| 3       | A connect scanner | Network Penetration Testing (13), Nmap |
-| 2       | Hashes and HMAC   | Applied Cryptography (09)              |
-| 3       | pytest            | Secure Development and DevSecOps (32)  |
+| Made in | Promise           | Kept in                               |
+| ------- | ----------------- | ------------------------------------- |
+| 06      | Scripts in shells | 1–5                                   |
+| 5       | A connect scanner | Network Penetration Testing (13)      |
+| 4       | Hashes and HMAC   | Applied Cryptography (09)             |
+| 5       | pytest            | Secure Development and DevSecOps (32) |
