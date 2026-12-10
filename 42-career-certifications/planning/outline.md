@@ -6,24 +6,29 @@ Turning the courses into a job: security roles and the skills each needs, a cert
 
 ## Chapter 1: Security Jobs and What They Do
 
-1. Defensive roles
-2. Offensive roles
-3. Engineering and architecture roles
-4. GRC and management roles
+1. SOC analyst and incident responder
+2. Penetration tester and red teamer
+3. Security engineer and architect
+4. Cloud and application security roles
+5. GRC, audit, and risk roles
+6. Management and leadership roles
 
 ## Chapter 2: Skills Each Role Needs
 
 1. The NICE Framework
 2. Technical skills by role
 3. Communication and writing
-4. A skills self-assessment
+4. Business understanding
+5. A skills self-assessment
 
 ## Chapter 3: Certifications Map: Security+, CEH, OSCP, and More
 
-1. Entry certifications
-2. Defensive and cloud certifications
-3. Offensive certifications
-4. Costs, value, and order
+1. Entry certifications: Security+, ISC2 CC
+2. Defensive certifications: CySA+, GIAC
+3. Offensive certifications: OSCP, PNPT, CEH
+4. Cloud certifications
+5. Management certifications: CISSP, CISM
+6. Costs, value, and order
 
 ## Chapter 4: Building a Portfolio
 
@@ -49,9 +54,11 @@ Turning the courses into a job: security roles and the skills each needs, a cert
 ## Chapter 7: Resumes and Interviews
 
 1. A security resume
-2. Technical interviews
-3. Scenario and behavioural questions
-4. Negotiating offers
+2. Cover letters
+3. Technical interviews
+4. Scenario and behavioural questions
+5. Take-home tasks
+6. Negotiating offers
 
 ## Chapter 8: Working in Cambodia and Remotely
 
@@ -62,7 +69,7 @@ Turning the courses into a job: security roles and the skills each needs, a cert
 
 ## Chapter 9: Keeping Up: News, Communities, and Conferences
 
-1. News sources
+1. News sources and podcasts
 2. Communities and meetups
 3. Conferences and CTFs
 4. Avoiding burnout

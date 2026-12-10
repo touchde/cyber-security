@@ -5,7 +5,7 @@ Turning the courses into a job: security roles and the skills each needs, a cert
 **Path:** Specialized and Career
 **Before this course:** Any path.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons; roles, skills, a dated certification map, a portfolio from the programme's projects, safe public work, bug bounty rules, jobs, and a career plan. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 10 chapters with 47 topics, merged into 3 lessons; roles, skills, a dated certification map, a portfolio from the programme's projects, safe public work, bug bounty rules, jobs, and a career plan. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,7 +19,8 @@ Turning the courses into a job: security roles and the skills each needs, a cert
 
 ## Lessons
 
-| #   | Lesson                                                 | Outline chapters     | Topics | Status  |
-| --- | ------------------------------------------------------ | -------------------- | ------ | ------- |
-| 1   | Roles, Skills, and Certifications                      | 1, 2, 3              | 12     | Planned |
-| 2   | Portfolio, Public Work, Bug Bounties, Jobs, and a Plan | 4, 5, 6, 7, 8, 9, 10 | 28     | Planned |
+| #   | Lesson                                   | Outline chapters | Topics | Status  |
+| --- | ---------------------------------------- | ---------------- | ------ | ------- |
+| 1   | Roles, Skills, and Certifications        | 1, 2, 3          | 17     | Planned |
+| 2   | Portfolio, Public Work, and Bug Bounties | 4, 5, 6          | 12     | Planned |
+| 3   | Jobs, Keeping Up, and a Plan             | 7, 8, 9, 10      | 18     | Planned |

@@ -1,6 +1,6 @@
 # Security Careers and Certifications — Lesson Plan
 
-How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 10 lessons became 10 chapters with 40 topics, merged into 2 lessons.
+How the 10 outline chapters become lessons, so every topic has a place. Planned on 2026-12-10 for the author's review: the draft's 0 lessons became 10 chapters with 47 topics, merged into 3 lessons.
 
 **Book only:** each lesson is an English `en/book.md` with its `examples/`; no slides, video scripts, or Khmer (the author's rule).
 
@@ -22,22 +22,29 @@ How the 10 outline chapters become lessons, so every topic has a place. Planned 
 
 ## Lessons
 
-| #   | Lesson                                                 | Outline chapters     | Topics |
-| --- | ------------------------------------------------------ | -------------------- | ------ |
-| 1   | Roles, Skills, and Certifications                      | 1, 2, 3              | 12     |
-| 2   | Portfolio, Public Work, Bug Bounties, Jobs, and a Plan | 4, 5, 6, 7, 8, 9, 10 | 28     |
+| #   | Lesson                                   | Outline chapters | Topics |
+| --- | ---------------------------------------- | ---------------- | ------ |
+| 1   | Roles, Skills, and Certifications        | 1, 2, 3          | 17     |
+| 2   | Portfolio, Public Work, and Bug Bounties | 4, 5, 6          | 12     |
+| 3   | Jobs, Keeping Up, and a Plan             | 7, 8, 9, 10      | 18     |
 
 ### Lesson 1 — Roles, Skills, and Certifications (chapters 1, 2, 3)
 
-Book sections: 1 Defensive roles; 2 Offensive roles; 3 Engineering and architecture roles; 4 GRC and management roles; 5 The NICE Framework; 6 Technical skills by role; 7 Communication and writing; 8 A skills self-assessment; 9 Entry certifications; 10 Defensive and cloud certifications; 11 Offensive certifications; 12 Costs, value, and order.
+Book sections: 1 SOC analyst and incident responder; 2 Penetration tester and red teamer; 3 Security engineer and architect; 4 Cloud and application security roles; 5 GRC, audit, and risk roles; 6 Management and leadership roles; 7 The NICE Framework; 8 Technical skills by role; 9 Communication and writing; 10 Business understanding; 11 A skills self-assessment; 12 Entry certifications: Security+, ISC2 CC; 13 Defensive certifications: CySA+, GIAC; 14 Offensive certifications: OSCP, PNPT, CEH; 15 Cloud certifications; 16 Management certifications: CISSP, CISM; 17 Costs, value, and order.
 
-Steps: roles compared in a table; NICE work roles mapped; a skills self-assessment; certifications mapped by path with dated costs.
+Steps: roles compared in a table with day-to-day work; NICE work roles mapped; technical, writing, and business skills; a self-assessment; certifications mapped by path with dated costs and a suggested order.
 
-### Lesson 2 — Portfolio, Public Work, Bug Bounties, Jobs, and a Plan (chapters 4, 5, 6, 7, 8, 9, 10)
+### Lesson 2 — Portfolio, Public Work, and Bug Bounties (chapters 4, 5, 6)
 
-Book sections: 1 What employers look for; 2 Lab projects from this programme; 3 Home lab write-ups; 4 Presenting a portfolio; 5 Writing a good write-up; 6 Blogging; 7 A GitHub profile; 8 What not to publish; 9 How programmes work; 10 Scope and safe harbour; 11 Responsible disclosure; 12 Realistic expectations; 13 A security resume; 14 Technical interviews; 15 Scenario and behavioural questions; 16 Negotiating offers; 17 The local market; 18 Remote and regional work; 19 Freelancing and consulting; 20 Contracts and taxes in short; 21 News sources; 22 Communities and meetups; 23 Conferences and CTFs; 24 Avoiding burnout; 25 Goals; 26 A learning plan; 27 Milestones; 28 Reviewing the plan.
+Book sections: 1 What employers look for; 2 Lab projects from this programme; 3 Home lab write-ups; 4 Presenting a portfolio; 5 Writing a good write-up; 6 Blogging; 7 A GitHub profile; 8 What not to publish; 9 How programmes work; 10 Scope and safe harbour; 11 Responsible disclosure; 12 Realistic expectations.
 
-Steps: a portfolio page from lab projects; a write-up template and what not to publish; bug bounty scope and disclosure policies read; a resume and interview practice; the local market and remote work; news and communities; the reader's career plan.
+Steps: a portfolio page built from lab projects; a write-up template; a blog and GitHub profile; what not to publish; bug bounty scope, safe harbour, and disclosure policies read; realistic expectations.
+
+### Lesson 3 — Jobs, Keeping Up, and a Plan (chapters 7, 8, 9, 10)
+
+Book sections: 1 A security resume; 2 Cover letters; 3 Technical interviews; 4 Scenario and behavioural questions; 5 Take-home tasks; 6 Negotiating offers; 7 The local market; 8 Remote and regional work; 9 Freelancing and consulting; 10 Contracts and taxes in short; 11 News sources and podcasts; 12 Communities and meetups; 13 Conferences and CTFs; 14 Avoiding burnout; 15 Goals; 16 A learning plan; 17 Milestones; 18 Reviewing the plan.
+
+Steps: a resume and cover letter; interview practice with technical, scenario, and behavioural questions; take-home tasks; offers; the local market, remote and regional work, freelancing, and contracts; news, communities, conferences, and burnout; the reader's career plan.
 
 ## Promises Between Lessons
 
