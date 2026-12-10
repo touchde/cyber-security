@@ -5,7 +5,7 @@ Watching and defending an organisation: what a SOC does, logs and log sources, a
 **Path:** Defensive
 **Before this course:** Network Defense.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 65 topics, merged into 5 lessons; a SOC on the laptop with Wazuh, Suricata, Zeek, Sysmon, cases, and SOAR, alerts from safe test activity and public datasets. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 13 chapters with 65 topics, merged into 4 lessons; a SOC on the laptop with Wazuh, Suricata, Zeek, Sysmon, cases, and SOAR, alerts from safe test activity and public datasets. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
 
 ## Planning
 
@@ -19,10 +19,9 @@ Watching and defending an organisation: what a SOC does, logs and log sources, a
 
 ## Lessons
 
-| #   | Lesson                             | Outline chapters | Topics | Status  |
-| --- | ---------------------------------- | ---------------- | ------ | ------- |
-| 1   | The SOC and Logs                   | 1, 2             | 12     | Planned |
-| 2   | The SIEM and Searching             | 3, 4             | 11     | Planned |
-| 3   | Network, Endpoint, and EDR         | 5, 6, 7          | 15     | Planned |
-| 4   | ATT&CK, Triage, and Cases          | 8, 9, 10         | 14     | Planned |
-| 5   | Automation, Metrics, and a Project | 11, 12, 13       | 13     | Planned |
+| #   | Lesson                                 | Outline chapters | Topics | Status  |
+| --- | -------------------------------------- | ---------------- | ------ | ------- |
+| 1   | The SOC, Logs, the SIEM, and Searching | 1, 2, 3, 4       | 23     | Planned |
+| 2   | Network, Endpoint, and EDR             | 5, 6, 7          | 15     | Planned |
+| 3   | ATT&CK, Triage, and Cases              | 8, 9, 10         | 14     | Planned |
+| 4   | Automation, Metrics, and a Project     | 11, 12, 13       | 13     | Planned |
