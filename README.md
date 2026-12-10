@@ -61,7 +61,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [19. Advanced Exploitation and Vulnerability Research](19-advanced-exploitation/) | Offensive              |              12 |     ⬜      |      ⬜       |
 | [20. IoT and Hardware Hacking](20-iot-hardware-security/)                         | Offensive              |              13 |     ⬜      |      ⬜       |
 | [21. Red Teaming and Adversary Emulation](21-red-teaming/)                        | Offensive              |              13 |     ⬜      |      ⬜       |
-| [22. Network Defense and Security Architecture](22-network-defense/)              | Defensive              |              13 |     ⬜      |      ⬜       |
+| [22. Network Defense and Security Architecture](22-network-defense/)              | Defensive              |               3 | 📝 expanded |      ⬜       |
 | [23. Endpoint and System Hardening](23-endpoint-hardening/)                       | Defensive              |              12 |     ⬜      |      ⬜       |
 | [24. Vulnerability Management](24-vulnerability-management/)                      | Defensive              |              11 |     ⬜      |      ⬜       |
 | [25. Security Operations (SOC)](25-security-operations/)                          | Defensive              |              13 |     ⬜      |      ⬜       |

@@ -37,13 +37,14 @@ The lab and the made-up names every course shares, so courses agree with each ot
 
 Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and containers named `cs-<short>-*`. Never touch the reader's own containers or VMs: only `cs-*` containers and the VMs a course creates.
 
-| Course            | Ports                                          | Containers and VMs                                          |
-| ----------------- | ---------------------------------------------- | ----------------------------------------------------------- |
-| 04 Networking     | 59040 CoreDNS, 59041 Mailpit                   | VMs `net-1`, `net-2`, `net-gw`; `cs-net-dns`, `cs-net-mail` |
-| 05 Windows and AD | none (VMs only)                                | VMs `win-1` (UTM), `dc-1` (Multipass)                       |
-| 07 Python         | 59070–59079 lab services                       | `cs-py-*`                                                   |
-| 08 Home Lab       | 59080–59082 Wazuh, 59083–59089 web targets     | `kali`, `win-1`, `dc-1`, targets; `cs-lab-*`                |
-| 09 Cryptography   | 59090–59094 challenge services                 | `cs-crypto-*`                                               |
-| 10 OSINT          | 59100–59104 fictional company site, SpiderFoot | `cs-osint-*`                                                |
-| 11 Web Security   | 59110–59116 lab web apps                       | `cs-web-*`                                                  |
-| 12 Mobile Testing | 59120 MobSF                                    | `cs-mob-mobsf`; Android emulator                            |
+| Course             | Ports                                          | Containers and VMs                                          |
+| ------------------ | ---------------------------------------------- | ----------------------------------------------------------- |
+| 04 Networking      | 59040 CoreDNS, 59041 Mailpit                   | VMs `net-1`, `net-2`, `net-gw`; `cs-net-dns`, `cs-net-mail` |
+| 05 Windows and AD  | none (VMs only)                                | VMs `win-1` (UTM), `dc-1` (Multipass)                       |
+| 07 Python          | 59070–59079 lab services                       | `cs-py-*`                                                   |
+| 08 Home Lab        | 59080–59082 Wazuh, 59083–59089 web targets     | `kali`, `win-1`, `dc-1`, targets; `cs-lab-*`                |
+| 09 Cryptography    | 59090–59094 challenge services                 | `cs-crypto-*`                                               |
+| 10 OSINT           | 59100–59104 fictional company site, SpiderFoot | `cs-osint-*`                                                |
+| 11 Web Security    | 59110–59116 lab web apps                       | `cs-web-*`                                                  |
+| 12 Mobile Testing  | 59120 MobSF                                    | `cs-mob-mobsf`; Android emulator                            |
+| 22 Network Defense | 59220–59224 dashboards and test services       | OPNsense, zone VMs, sensor; `cs-netdef-*`                   |
