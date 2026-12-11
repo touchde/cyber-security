@@ -1,0 +1,11 @@
+# A certificate the lab's own authority signs, the TLS handshake, and what certificate checking catches.
+copy net-1 make-certs.sh
+copy net-1 httpsd.py
+@net-1 bash make-certs.sh
+net-1$ openssl x509 -in /tmp/srv.crt -noout -subject -issuer -dates
+&net-1 python3 httpsd.py
+@net-1 sleep 1
+net-1$ echo | openssl s_client -connect 10.66.0.21:8443 -servername acme.example -CAfile /tmp/ca.crt 2>/dev/null | grep -E "Protocol|Cipher|Verify return"
+net-1$ curl --cacert /tmp/ca.crt --resolve acme.example:8443:10.66.0.21 -s https://acme.example:8443/
+net-1$ curl --resolve acme.example:8443:10.66.0.21 -sS https://acme.example:8443/ 2>&1 | head -2
+@net-1 sudo pkill -f httpsd.py

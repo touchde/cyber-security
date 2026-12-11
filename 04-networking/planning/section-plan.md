@@ -8,7 +8,7 @@ How the 15 outline chapters become lessons, so every topic has a place. Planned 
 
 **Decisions (2026-12-10):**
 
-- **A real network on the laptop:** three Ubuntu 26.04 VMs in Multipass (`net-1`, `net-2`, `net-gw`) on the lab network `10.66.0.0/24`, with `net-gw` routing and doing NAT; the Kali VM captures; Docker networks for small services.
+- **A real network on the laptop:** one Docker Compose project `cs-net` — containers `cs-net-1`, `cs-net-2`, `cs-net-gw` (routing and NAT), `cs-net-kali` (captures), `cs-net-dns`, `cs-net-mail` — on a LAN (`10.66.0.0/24`) and a DMZ (`10.66.1.0/24`). (Replaces the plan's original Multipass VMs.)
 - **Every attack is a lab demo with its defence:** ARP spoofing between two lab VMs with `arpspoof` and the switch-side and host-side defences; a rogue DHCP server and DHCP snooping explained; DNS tunnelling detected in a capture; a cleartext FTP password found in Wireshark and replaced with SFTP.
 - **Tools:** tcpdump, Wireshark 4.x (and `tshark`), `ip`, `ss`, `dig`, `curl`, `nmap` 7.99 (light use; full scanning is in Network Penetration Testing, 13), `ipcalc`, nftables and ufw, WireGuard, CoreDNS 1.15 in `cs-net-dns`, and an SMTP server in `cs-net-mail` (Mailpit) for email authentication.
 - **Wi-Fi without hardware:** concepts, frames in a saved capture, and the WPA handshake explained; attacking Wi-Fi with a real adapter is in Wireless and Radio Security (15).

@@ -1,0 +1,11 @@
+# Zones on net-gw: the LAN may open HTTPS to the DMZ, but nothing else crosses.
+copy net-gw zones.sh
+net-gw$ sudo nft -f zones.sh
+net-gw$ sudo nft list ruleset
+&net-2 python3 -m http.server 443
+&net-2 python3 -m http.server 8080
+@net-2 sleep 1
+net-1$ curl -s -m 3 -o /dev/null -w "net-1 -> net-2:443 (allowed) = %{http_code}\n" http://10.66.1.22:443/
+net-1$ curl -s -m 3 -o /dev/null -w "net-1 -> net-2:8080 (blocked) = %{http_code}\n" http://10.66.1.22:8080/
+@net-gw sudo nft flush ruleset || true
+@net-2 sudo pkill -f '[h]ttp.server' || true

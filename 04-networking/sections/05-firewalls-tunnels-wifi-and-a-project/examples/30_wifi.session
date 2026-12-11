@@ -1,0 +1,4 @@
+# Read a saved Wi-Fi capture: the beacon that advertises a network, and the WPA2 four-way handshake.
+copy net-1 wifi-wpa2.pcap
+net-1$ tshark -r wifi-wpa2.pcap -c 1 -Y "wlan.fc.type_subtype==0x08" 2>/dev/null
+net-1$ tshark -r wifi-wpa2.pcap -Y eapol 2>/dev/null

@@ -1,0 +1,16 @@
+# The lab's DNS server answers for acme.example: its record types, the authoritative flag, and a tunnel.
+net-1$ dig +noall +answer @10.66.0.53 acme.example A
+net-1$ dig +noall +answer @10.66.0.53 www.acme.example CNAME
+net-1$ dig +noall +answer @10.66.0.53 net-1.acme.example AAAA
+net-1$ dig +noall +answer @10.66.0.53 acme.example MX
+net-1$ dig +noall +answer @10.66.0.53 acme.example NS
+net-1$ dig +noall +answer @10.66.0.53 acme.example TXT
+net-1$ dig +noall +answer @10.66.0.53 _dmarc.acme.example TXT
+net-1$ dig @10.66.0.53 acme.example | grep -E "flags:|SERVER:"
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/tun.pcap udp port 53
+@net-1 sleep 1
+@net-1 dig +short @10.66.0.53 mfrgg2ltmvzxiidsmvzxiicunbss43ddoqxq.tunnel.acme.example
+@net-1 dig +short @10.66.0.53 mjqxgzjtgi2dsmrsha4tombv.tunnel.acme.example
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/tun.pcap 2>/dev/null | grep -o "A? .*tunnel.acme.example" | head -2

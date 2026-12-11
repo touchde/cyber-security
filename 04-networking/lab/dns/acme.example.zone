@@ -1,0 +1,15 @@
+$ORIGIN acme.example.
+$TTL 300
+@       IN SOA  ns1.acme.example. hostmaster.acme.example. 2026121002 3600 600 86400 300
+@       IN NS   ns1.acme.example.
+ns1     IN A    10.66.0.53
+@       IN A    10.66.0.21
+www     IN CNAME acme.example.
+mail    IN A    10.66.0.25
+@       IN MX   10 mail.acme.example.
+@       IN TXT  "v=spf1 ip4:10.66.0.25 -all"
+_dmarc  IN TXT  "v=DMARC1; p=reject; rua=mailto:dmarc@acme.example"
+mail._domainkey IN TXT "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDT5Lm0Qk3p9r2h8sVxQe7n4K1bWcvpLZ0aXfR6t"
+gw      IN A    10.66.0.20
+net-1   IN A    10.66.0.21
+net-1   IN AAAA fd66::21

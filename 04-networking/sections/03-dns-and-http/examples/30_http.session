@@ -1,0 +1,8 @@
+# HTTP is a plain-text request and response; status codes; headers and cookies.
+copy net-1 httpd.py
+&net-1 python3 httpd.py
+@net-1 sleep 1
+kali$ curl -sv http://10.66.0.21:8080/ 2>&1
+kali$ curl -s -o /dev/null -w "%{http_code}\n" http://10.66.0.21:8080/secret
+net-1$ curl -sD - -o /dev/null http://10.66.0.21:8080/ | grep -iE "HTTP/|Set-Cookie|X-Frame|Content-Security|Strict-Transport"
+@net-1 sudo pkill -f httpd.py

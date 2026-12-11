@@ -1,0 +1,16 @@
+# A tunnel carries one connection inside another. WireGuard keys, then an SSH tunnel used to pivot.
+@mac docker exec -u dara cs-net-kali sh -c 'rm -f ~/.ssh/known_hosts ~/.ssh/id_ed25519*; ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519 -q'
+@mac docker exec -u dara cs-net-kali cat /home/dara/.ssh/id_ed25519.pub | docker exec -i -u dara cs-net-1 sh -c 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys'
+@mac docker exec cs-net-1 sh -c 'mkdir -p /run/sshd && /usr/sbin/sshd 2>/dev/null; true'
+@kali ssh -o StrictHostKeyChecking=accept-new -o BatchMode=yes dara@10.66.0.21 true
+&net-2 python3 -m http.server 8080
+@net-2 sleep 1
+net-1$ wg genkey | (umask 077; tee wg-private.key) | wg pubkey
+kali$ ip -4 -br addr show eth0
+kali$ ssh -f -N -L 9080:10.66.1.22:8080 dara@10.66.0.21
+kali$ curl -s -o /dev/null -w "127.0.0.1:9080 (through net-1) -> net-2:8080 = %{http_code}\n" http://127.0.0.1:9080/
+@kali pkill -f '[s]sh -f -N' || true
+kali$ ssh -f -N -D 1080 dara@10.66.0.21
+kali$ curl -s --socks5-hostname 127.0.0.1:1080 -o /dev/null -w "SOCKS through net-1 -> net-2:8080 = %{http_code}\n" http://10.66.1.22:8080/
+@kali pkill -f '[s]sh -f -N' || true
+@net-2 sudo pkill -f '[h]ttp.server' || true

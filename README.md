@@ -43,7 +43,7 @@ The developer side of mobile security is in the mobile-development repository (c
 | [01. Security Fundamentals](01-security-fundamentals/)                            | Foundations            |      12 |     ✅      | ✅ All 12, en |
 | [02. How Computers Work](02-computer-fundamentals/)                               | Foundations            |      12 |     ✅      | ✅ All 12, en |
 | [03. Linux for Security](03-linux/)                                               | Foundations            |      13 |     ✅      | ✅ All 13, en |
-| [04. Networking for Security](04-networking/)                                     | Foundations            |       5 | 📝 expanded |      ⬜       |
+| [04. Networking for Security](04-networking/)                                     | Foundations            |       5 |     ✅      | ✅ All 5, en |
 | [05. Windows and Active Directory Fundamentals](05-windows-active-directory/)     | Foundations            |       5 | 📝 expanded |      ⬜       |
 | [06. Scripting With Bash and PowerShell](06-scripting-bash-powershell/)           | Foundations            |       4 | 📝 expanded |      ⬜       |
 | [07. Python for Security](07-python-for-security/)                                | Foundations            |       5 | 📝 expanded |      ⬜       |
@@ -91,7 +91,7 @@ The developer side of mobile security is in the mobile-development repository (c
 - **Done on 2026-11-11:** the full course list and a draft lesson list for every course; the shared `STYLE-GUIDE.md` (adapted, no-storyline) and a seed `GLOSSARY.md`; the `tools/` and `assets/` build system brought over from mobile-development; **course 01 (Security Fundamentals) fully planned, all 12 lessons written in English, and built to PDF** (lesson books + slides + a 104-page full book, in `output/01-security-fundamentals/`)
 - **Done on 2026-11-12:** **course 02 (How Computers Work) fully planned, all 12 lessons written in English, and built to PDF** (lesson books + slides + a 102-page full book, in `output/02-computer-fundamentals/`), with its own "circuit" theme and runnable C/shell examples
 - **Done on 2026-11-27:** **course 03 (Linux for Security) fully planned, all 13 lessons written in English, and built to PDF** (lesson books + slides + a 114-page full book, in `output/03-linux/`), with diagrams, the official Tux logo, and mobile-style photo covers for courses 01–03
-- **Next:** your review of courses 01–03's English lessons; the diagram retrofit for courses 01–02; then the Khmer versions; then course 04 (Networking)
+- **Next:** your review of courses 01–04's English lessons; the diagram retrofit for courses 01–02; then the Khmer versions; then course 05 (Windows and Active Directory)
 
 - **Planning update (2026-12-10):** courses 13–22 now have draft outlines, lesson plans, production plans, lesson briefs, book designs, sources, and task breakdowns. These are ready for author review; the offensive course plans are positioned before the Defensive path. No lessons have started.
 

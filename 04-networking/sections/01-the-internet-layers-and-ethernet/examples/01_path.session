@@ -1,0 +1,12 @@
+# The machine's address, its path off the LAN, and one web request seen as layers.
+net-1$ ip -brief address show eth0
+net-1$ ip route
+net-2$ traceroute -n -q 1 10.66.0.21
+net-1$ ping -c 1 -M do -s 2000 10.66.0.10
+&net-1 python3 -m http.server 8080
+&net-1 sudo tcpdump -i eth0 -s 0 -w /tmp/http.pcap tcp port 8080
+@net-1 sleep 1
+@kali curl -s -o /dev/null http://10.66.0.21:8080/
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tshark -r /tmp/http.pcap -Y http.request -V 2>/dev/null | grep -E "Ethernet II, Src|Internet Protocol Version 4, Src|Transmission Control Protocol, Src|Hypertext Transfer Protocol"

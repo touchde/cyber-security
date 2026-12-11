@@ -5,7 +5,7 @@ How networks carry data, from Ethernet and IP to DNS and HTTPS, and how to captu
 **Path:** Foundations
 **Before this course:** Linux for Security.
 
-**Status:** planned (2026-12-10), for the author's review: the draft's 0 lessons became 15 chapters with 97 topics, merged into 5 lessons; real captures on three lab VMs and Kali, each layer's attack shown with its defence. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: the author's review of the outline and plans, then lesson 1.
+**Status:** all 5 lessons written (en) + built (2026-12-10), 75-page full book. 15 chapters with 97 topics, merged into 5 lessons; every command captured from a real Docker lab (LAN + DMZ + gateway, DNS, mail, Kali), each layer's attack shown with its defence. Book only: English `en/book.md` and `examples/`, no slides, scripts, or Khmer. Next: Khmer translation (later, with the rest of the program).
 
 ## Planning
 
@@ -21,8 +21,8 @@ How networks carry data, from Ethernet and IP to DNS and HTTPS, and how to captu
 
 | #   | Lesson                                   | Outline chapters | Topics | Status  |
 | --- | ---------------------------------------- | ---------------- | ------ | ------- |
-| 1   | The Internet, Layers, and Ethernet       | 1, 2, 3          | 18     | Planned |
-| 2   | IPv4, IPv6, and Transport                | 4, 5, 6          | 19     | Planned |
-| 3   | DNS and HTTP                             | 7, 8             | 16     | Planned |
-| 4   | Routing, Services, and Capture           | 9, 10, 11        | 21     | Planned |
-| 5   | Firewalls, Tunnels, Wi-Fi, and a Project | 12, 13, 14, 15   | 23     | Planned |
+| 1   | The Internet, Layers, and Ethernet       | 1, 2, 3          | 18     | ✅ Built (15 pp) |
+| 2   | IPv4, IPv6, and Transport                | 4, 5, 6          | 19     | ✅ Built (13 pp) |
+| 3   | DNS and HTTP                             | 7, 8             | 16     | ✅ Built (12 pp) |
+| 4   | Routing, Services, and Capture           | 9, 10, 11        | 21     | ✅ Built (12 pp) |
+| 5   | Firewalls, Tunnels, Wi-Fi, and a Project | 12, 13, 14, 15   | 23     | ✅ Built (15 pp) |

@@ -1303,6 +1303,44 @@ pre.output { border-left-color: #4ADE80; }
                        "Harden server ពិតប្រាកដ ជាមូលដ្ឋានសម្រាប់ security tool"],
                       badge_en="A Practical Guide", second=""),
     },
+    "networking": {
+        "folder": "04-networking", "code": "bash", "name": "Networking for Security", "slug": "networking-for-security",
+        "logo_dark": "assets/logos/wireshark/wireshark.svg", "logo_light": "assets/logos/wireshark/wireshark.svg",
+        "icon": "assets/logos/wireshark/wireshark.svg",
+        "credit": ("Wireshark logo (GPL) via Wikimedia Commons. Wireshark is a registered trademark of the Wireshark Foundation; "
+                   "used here only to refer to the software."),
+        "cover": {},
+        # "River": river blue and packet cyan on sand. See 04-networking/planning/slide-design.md. Book only.
+        "theme": theme(
+            primary="#1F5F8B", surface="#F7F3EA", border="#E3DACA", text="#13283A", muted="#556677",
+            dark=("#0D1C29", "#13283A", "#1F5F8B", "#EFE8DA", "#A9BCCB", "#27B6C9"),
+            code={"background": "#112333", "border": "#1F3A52", "highlight-line": "#18304A", "text": "#E8EEF3",
+                  "comment": "#7F93A6", "keyword": "#5ED3E3", "string": "#EFE8DA", "number": "#F2C98A",
+                  "type": "#A8E6B8", "function": "#9CC8EE", "punctuation": "#C9D4DE", "output": "#CFEFF4"},
+            note_tint="#EAF4F8", note_text="#13283A"),
+        "fonts": ("IBM Plex Sans", "IBM Plex Mono"),
+        "font_faces": [
+            ("IBM Plex Sans", "assets/fonts/ibm-plex-sans/web/IBMPlexSans-Regular.woff2", "400", "woff2", "font-style:normal;"),
+            ("IBM Plex Sans", "assets/fonts/ibm-plex-sans/web/IBMPlexSans-Italic.woff2", "400", "woff2", "font-style:italic;"),
+            ("IBM Plex Sans", "assets/fonts/ibm-plex-sans/web/IBMPlexSans-SemiBold.woff2", "600", "woff2", "font-style:normal;"),
+            ("IBM Plex Sans", "assets/fonts/ibm-plex-sans/web/IBMPlexSans-Bold.woff2", "700 900", "woff2", "font-style:normal;"),
+            ("IBM Plex Sans", "assets/fonts/ibm-plex-sans/web/IBMPlexSans-BoldItalic.woff2", "700 900", "woff2", "font-style:italic;"),
+            ("IBM Plex Mono", "assets/fonts/ibm-plex-mono/web/IBMPlexMono-Regular.woff2", "400", "woff2", "font-style:normal;"),
+            ("IBM Plex Mono", "assets/fonts/ibm-plex-mono/web/IBMPlexMono-Italic.woff2", "400", "woff2", "font-style:italic;"),
+            ("IBM Plex Mono", "assets/fonts/ibm-plex-mono/web/IBMPlexMono-Bold.woff2", "700", "woff2", "font-style:normal;"),
+        ],
+        "slide_css": "",
+        "book_css": """
+pre.output { border-left-color: #27B6C9; }
+@page { @top-left { border-bottom-color: #1F5F8B; } @top-right { border-bottom-color: #1F5F8B; } }
+""",
+        "text": texts("Networking for Security", "បណ្ដាញសម្រាប់សុវត្ថិភាព",
+                      ["See how data really travels, layer by layer", "Capture and read real traffic in a lab of your own",
+                       "Know the attack each layer allows, and its defence"],
+                      ["មើលពីរបៀបដែលទិន្នន័យធ្វើដំណើរ តាម layer នីមួយៗ", "ចាប់ និងអាន traffic ពិតក្នុង lab ផ្ទាល់ខ្លួន",
+                       "ដឹងពីការវាយប្រហារលើ layer នីមួយៗ និងការការពារ"],
+                      badge_en="A Practical Guide", second=""),
+    },
     "java": {
         "folder": "23-java", "code": "java", "name": "Java", "slug": "java-programming",
         "logo_dark": "assets/logos/java/java-logo-dark-bg.svg", "logo_light": "assets/logos/java/java-logo-light-bg.svg",
@@ -1444,6 +1482,9 @@ PHOTO_COVERS = {
     "computer-fundamentals": ("bayon-commons.jpg",
                               "Cover photo: “Bayon” by lumoplank, CC0, via Wikimedia Commons. Cropped and toned.",
                               heritage("Bayon, Angkor Thom", "ប្រាសាទបាយ័ន អង្គរធំ", ANGKOR), "50% 40%"),
+    "networking": ("mekong-kratie-commons.jpg",
+                   "Cover photo: “Mekong River Scene - Kratie - Cambodia” by Adam Jones, CC BY-SA 2.0, via Wikimedia Commons. Cropped and toned.",
+                   place("The Mekong River", "ទន្លេមេគង្គ", "Kratie", "ខេត្តក្រចេះ"), "50% 55%"),
     "linux": ("ta-prohm-commons.jpg",
               "Cover photo: “Ta Prohm, Angkor 22” by LBM1948, CC BY-SA 4.0, via Wikimedia Commons. Cropped and toned.",
               heritage("Ta Prohm, Angkor", "ប្រាសាទតាព្រហ្ម អង្គរ", ANGKOR), "50% 40%"),

@@ -1,0 +1,6 @@
+# DHCP hands out addresses with no authentication: a Discover gets an Offer (and a rogue server can answer too).
+copy net-gw dhcp-on.sh
+@net-gw bash dhcp-on.sh
+@net-gw sleep 1
+kali$ sudo nmap --script broadcast-dhcp-discover -e eth0 2>&1 | grep -E "Response|IP Offered|Server Id|Lease|Subnet|Router|Domain Name"
+@net-gw sudo pkill dnsmasq

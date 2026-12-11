@@ -1,0 +1,9 @@
+# The assessment, inside scope: discover hosts, identify their services, capture a little traffic.
+kali$ sudo nmap -sn 10.66.0.0/24
+kali$ sudo nmap -sV -Pn -p 53,1025,8025 10.66.0.53 10.66.0.25
+&kali sudo tcpdump -i eth0 -n -U -w /tmp/dns.pcap udp port 53
+@kali sleep 1
+@kali dig +short @10.66.0.53 www.acme.example
+@kali sleep 1
+@kali sudo pkill tcpdump || true
+kali$ tshark -r /tmp/dns.pcap -Y dns -T fields -e ip.src -e dns.flags.response -e dns.qry.name -e dns.a 2>/dev/null

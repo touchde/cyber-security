@@ -39,7 +39,7 @@ Each course uses ports **59NN0–59NN9** (NN = course number) on the Mac, and co
 
 | Course                 | Ports                                          | Containers and VMs                                          |
 | ---------------------- | ---------------------------------------------- | ----------------------------------------------------------- |
-| 04 Networking          | 59040 CoreDNS, 59041 Mailpit                   | VMs `net-1`, `net-2`, `net-gw`; `cs-net-dns`, `cs-net-mail` |
+| 04 Networking          | internal lab (CoreDNS :53, Mailpit :1025/:8025) | Docker lab `cs-net` on `cs-net-lan` (10.66.0.0/24) + `cs-net-dmz` (10.66.1.0/24): `cs-net-1`, `cs-net-2`, `cs-net-gw`, `cs-net-kali`, `cs-net-dns`, `cs-net-mail` |
 | 05 Windows and AD      | none (VMs only)                                | VMs `win-1` (UTM), `dc-1` (Multipass)                       |
 | 07 Python              | 59070–59079 lab services                       | `cs-py-*`                                                   |
 | 08 Home Lab            | 59080–59082 Wazuh, 59083–59089 web targets     | `kali`, `win-1`, `dc-1`, targets; `cs-lab-*`                |

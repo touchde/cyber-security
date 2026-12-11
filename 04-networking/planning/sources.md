@@ -10,7 +10,7 @@ Versions checked on 2026-12-10 (the projects' releases; stable releases only). R
 | Nmap            | 7.99                             |
 | CoreDNS         | 1.15.0                           |
 | WireGuard tools | the version in Ubuntu 26.04      |
-| Multipass       | 1.17.2                           |
+| Docker Compose  | the lab `cs-net` (all machines)  |
 
 - **RFC 1918, private addresses**: https://www.rfc-editor.org/rfc/rfc1918
 - **RFC 5737, documentation addresses**: https://www.rfc-editor.org/rfc/rfc5737

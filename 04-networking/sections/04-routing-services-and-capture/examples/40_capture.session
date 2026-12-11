@@ -1,0 +1,11 @@
+# A plain-text login is readable by anyone who can capture; capture filters, display filters, following a stream.
+&net-1 python3 -m http.server 8080
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/login.pcap "tcp port 8080"
+@net-1 sleep 1
+@kali curl -s -o /dev/null -d "user=dara&password=Spring-2026-Clinic!" http://10.66.0.21:8080/login
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/login.pcap 2>/dev/null | grep "POST /login"
+net-1$ tshark -r /tmp/login.pcap -Y http.request -T fields -e ip.src -e http.request.method -e http.request.uri 2>/dev/null
+net-1$ tshark -q -r /tmp/login.pcap -z follow,tcp,ascii,0 2>/dev/null | awk '/POST \/login/{p=1} p{print} /501 Unsupported/{exit}' 
+@net-1 sudo pkill -f http.server

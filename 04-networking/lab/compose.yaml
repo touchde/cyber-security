@@ -1,0 +1,92 @@
+# Networking for Security: the lab. Two networks with no route to the internet (each machine's
+# Docker default route is removed at start; net-gw routes between them):
+# lan (10.66.0.0/24) with kali, net-gw, net-1, DNS, and mail; dmz (10.66.1.0/24) behind net-gw, with net-2.
+# MAC addresses are fixed (02:66:..., locally administered), so ARP and IPv6 output repeats.
+# The Mac reaches only the Mailpit web page (59041); DNS is queried from inside the lab.
+name: cs-net
+
+x-ubuntu: &ubuntu
+  build: ubuntu
+  image: cs-net-ubuntu:26.04
+  cap_add: [NET_ADMIN, NET_RAW]
+
+services:
+  net-gw:
+    <<: *ubuntu
+    container_name: cs-net-gw
+    hostname: net-gw
+    sysctls:
+      net.ipv4.ip_forward: 1
+    networks:
+      lan: {ipv4_address: 10.66.0.20, ipv6_address: "fd66::20", mac_address: "02:66:00:00:00:20"}
+      dmz: {ipv4_address: 10.66.1.20, mac_address: "02:66:00:01:00:20"}
+  net-1:
+    <<: *ubuntu
+    container_name: cs-net-1
+    hostname: net-1
+    environment:
+      LAB_GATEWAY: 10.66.0.20
+    networks:
+      lan: {ipv4_address: 10.66.0.21, ipv6_address: "fd66::21", mac_address: "02:66:00:00:00:21"}
+  net-2:
+    <<: *ubuntu
+    container_name: cs-net-2
+    hostname: net-2
+    environment:
+      LAB_GATEWAY: 10.66.1.20
+    networks:
+      dmz: {ipv4_address: 10.66.1.22, mac_address: "02:66:00:01:00:22"}
+  kali:
+    build: kali
+    image: cs-net-kali:rolling
+    container_name: cs-net-kali
+    hostname: kali
+    cap_add: [NET_ADMIN, NET_RAW]
+    sysctls:
+      net.ipv4.ip_forward: 1
+    command: ["sh", "-c", "ip route del default; exec sleep infinity"]
+    networks:
+      lan: {ipv4_address: 10.66.0.10, ipv6_address: "fd66::10", mac_address: "02:66:00:00:00:10"}
+  dns:
+    build: dns
+    image: cs-net-dns:1.15.0
+    container_name: cs-net-dns
+    command: ["-conf", "/etc/coredns/Corefile"]
+    networks:
+      lan: {ipv4_address: 10.66.0.53, mac_address: "02:66:00:00:00:53"}
+  mail:
+    image: axllent/mailpit:latest
+    container_name: cs-net-mail
+    hostname: mail
+    ports: ["127.0.0.1:59041:8025"]
+    networks:
+      lan: {ipv4_address: 10.66.0.25, mac_address: "02:66:00:00:00:25"}
+
+  switch:
+    # Not a machine: `docker compose run --rm switch` prints the MAC table of the lab's switch
+    # (the lan bridge inside Docker's virtual machine).
+    image: cs-net-ubuntu:26.04
+    profiles: [tools]
+    privileged: true
+    pid: host
+    network_mode: none
+    entrypoint: ["nsenter", "-t", "1", "-n", "sh", "-c"]
+    command: ["bridge fdb show br br-cs-lan | grep -v permanent | awk '{print $1}' | sort -u | awk '{printf \"port %d  %s\\n\", NR, $1}'"]
+
+networks:
+  lan:
+    name: cs-net-lan
+    driver_opts:
+      com.docker.network.bridge.name: br-cs-lan
+    enable_ipv6: true
+    ipam:
+      config:
+        - subnet: 10.66.0.0/24
+        - subnet: "fd66::/64"
+  dmz:
+    name: cs-net-dmz
+    driver_opts:
+      com.docker.network.bridge.name: br-cs-dmz
+    ipam:
+      config:
+        - subnet: 10.66.1.0/24

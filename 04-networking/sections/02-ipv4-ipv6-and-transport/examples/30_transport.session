@@ -1,0 +1,25 @@
+# Ports and sockets, the three-way handshake, connection states, UDP, and a SYN scan on the wire.
+&net-1 python3 -m http.server 8080
+@net-1 sleep 1
+net-1$ ss -tln | grep -E "State|:8080"
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/tcp.pcap tcp port 8080
+@net-1 sleep 1
+@kali curl -s -o /dev/null http://10.66.0.21:8080/
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/tcp.pcap 2>/dev/null | head -3
+net-1$ ss -tan | grep :8080
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/udp.pcap udp port 53
+@net-1 sleep 1
+@net-1 dig +noall +answer +tries=1 +retry=0 @10.66.0.53 www.acme.example
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/udp.pcap 2>/dev/null | head -2
+kali$ sudo nmap -sS -p 22,80,443,8080 10.66.0.21 | sed -n '/PORT/,/MAC Address/p'
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/scan.pcap "tcp and host 10.66.0.10"
+@net-1 sleep 1
+@kali sudo nmap -sS -r -p 22,8080 10.66.0.21
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/scan.pcap 2>/dev/null | grep -E "Flags \[S\]|Flags \[S\.\]|Flags \[R" | head -4
+@net-1 sudo pkill -f http.server

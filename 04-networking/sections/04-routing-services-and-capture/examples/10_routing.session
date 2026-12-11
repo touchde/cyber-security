@@ -1,0 +1,8 @@
+# net-gw forwards between two networks; your own routing table; a missing default gateway.
+net-gw$ ip route
+net-1$ ip route
+net-1$ ip route get 10.66.1.22
+net-1$ sudo ip route del default
+net-1$ ping -c 1 -W 1 10.66.1.22
+net-1$ sudo ip route add default via 10.66.0.20
+net-1$ ping -c 1 -W 1 10.66.1.22

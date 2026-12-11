@@ -1,0 +1,20 @@
+# net-gw gives the whole LAN one address on the DMZ (NAT), and forwards a port back in.
+copy net-gw nat-on.sh
+&net-2 python3 -m http.server 8080
+&net-1 python3 -m http.server 8080
+@net-1 sleep 1
+&net-2 sudo tcpdump -i eth0 -n -U -c 1 -w /tmp/src.pcap "tcp and dst port 8080 and tcp[tcpflags] & tcp-syn != 0"
+@net-2 sleep 1
+@net-1 curl -s -o /dev/null http://10.66.1.22:8080/
+@net-2 sleep 1
+net-2$ tcpdump -n -r /tmp/src.pcap 2>/dev/null
+@net-gw bash nat-on.sh
+&net-2 sudo tcpdump -i eth0 -n -U -c 1 -w /tmp/src2.pcap "tcp and dst port 8080 and tcp[tcpflags] & tcp-syn != 0"
+@net-2 sleep 1
+@net-1 curl -s -o /dev/null http://10.66.1.22:8080/
+@net-2 sleep 1
+net-2$ tcpdump -n -r /tmp/src2.pcap 2>/dev/null
+net-2$ curl -s -m 5 -o /dev/null -w "net-2 -> gw 10.66.1.20:8080 = %{http_code}\n" http://10.66.1.20:8080/
+@net-gw sudo nft flush ruleset
+@net-1 sudo pkill -f http.server
+@net-2 sudo pkill -f http.server

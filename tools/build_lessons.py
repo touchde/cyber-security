@@ -610,10 +610,16 @@ document.fonts.ready.then(() => {
 
 def lesson_names(lesson, lang):
     """From the slides title: ('Dart Programming · Section 4', 'Functions')."""
-    title = re.search(r'^title: "(.*)"$', (lesson / lang / "slides.md").read_text(), re.M).group(1)
-    course, _, rest = title.partition(" — ")
-    section, name = re.split(r"(?:: |៖ ?)", rest, maxsplit=1)
-    return f"{course} · {section}", name
+    sl = lesson / lang / "slides.md"
+    if sl.exists():
+        title = re.search(r'^title: "(.*)"$', sl.read_text(), re.M).group(1)
+        course, _, rest = title.partition(" — ")
+        section, name = re.split(r"(?:: |៖ ?)", rest, maxsplit=1)
+        return f"{course} · {section}", name
+    # Book-only courses have no slides: derive from the book's "# Section N: Title" heading.
+    head = re.search(r"^# (.*)$", (lesson / lang / "book.md").read_text(), re.M).group(1)
+    section, name = re.split(r"(?:: |៖ ?)", head, maxsplit=1)
+    return f"{COURSE['name']} · {section}", name
 
 
 def build_slides(lesson, lang):
@@ -1098,7 +1104,7 @@ def cover_art():
 def build_full_book(lang, pages=None):
     """All lessons in one book: one cover, one contents page, and each lesson as a chapter."""
     lessons = [d for d in sorted(sections().iterdir())
-               if d.is_dir() and (d / lang / "book.md").exists() and (d / lang / "slides.md").exists()]
+               if d.is_dir() and (d / lang / "book.md").exists()]
     words = COURSE["text"][lang]
     count = 0
 
@@ -1315,7 +1321,8 @@ def main():
                 full_book_pdf(lang)
         return
     wanted = args
-    lessons = [d for d in sorted(sections().iterdir()) if (d / "en/slides.md").exists() and (not wanted or d.name in wanted)]
+    # Book-only courses (04 on, the author's rule) have no slides.md; build from book.md.
+    lessons = [d for d in sorted(sections().iterdir()) if (d / "en/book.md").exists() and (not wanted or d.name in wanted)]
     if wanted and not lessons:
         sys.exit(f"No lesson named {', '.join(wanted)}. Name a course first, for example: dart or 01-dart.")
     problems = 0

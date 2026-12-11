@@ -1,0 +1,10 @@
+# IPv4 in binary, subnet masks and CIDR, splitting a network, special ranges, and ICMP.
+net-1$ ipcalc 10.66.0.21/24
+net-1$ python3 -c "import ipaddress as i; [print(n) for n in i.ip_network('10.66.0.0/24').subnets(new_prefix=26)]"
+net-1$ python3 -c "import ipaddress as i; [print(f'{a:15} private={i.ip_address(a).is_private}  loopback={i.ip_address(a).is_loopback}  link_local={i.ip_address(a).is_link_local}') for a in ['10.66.0.21','8.8.8.8','127.0.0.1','169.254.5.9']]"
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/icmp.pcap icmp
+@net-1 sleep 1
+net-1$ ping -c 1 10.66.1.22
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/icmp.pcap 2>/dev/null | head -2

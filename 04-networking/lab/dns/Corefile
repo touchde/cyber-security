@@ -1,0 +1,10 @@
+acme.example {
+    file /etc/coredns/acme.example.zone
+    log
+}
+. {
+    hosts {
+        fallthrough
+    }
+    log
+}

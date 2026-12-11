@@ -1,0 +1,10 @@
+# Ethernet frames, MAC addresses and vendors, the switch's MAC table, and the broadcast domain.
+net-1$ ip link show eth0
+net-1$ tshark -G manuf 2>/dev/null | grep -iE "^(08:00:27|3C:22:FB|00:1C:42)"
+@net-1 ping -c1 -W1 10.66.0.10
+@net-1 ping -c1 -W1 10.66.0.20
+@net-1 ping -c1 -W1 10.66.0.25
+@net-1 ping -c1 -W1 10.66.0.53
+@kali ping -c1 -W1 10.66.0.21
+mac$ docker compose --progress quiet run --rm switch
+net-1$ ping -b -c 2 10.66.0.255

@@ -1,0 +1,3 @@
+# These two need the real internet, so they run on the Mac, not in the offline lab.
+mac$ dig +trace +nodnssec example.com | grep "Received" | tail -n +2
+mac$ curl -s -H 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=example.com&type=A'

@@ -6,7 +6,7 @@ The standard instructions for writing a lesson of this course.
 
 1. [`STYLE-GUIDE.md`](../../STYLE-GUIDE.md).
 2. The teaching style in the [production plan](production-plan.md#teaching-style).
-3. [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md): the lab network `10.66.0.0/24`, the VMs `net-1`, `net-2`, `net-gw`, the Kali VM, the domain `acme.example`, and course 04's ports (59040–59049). No storyline and no characters; each lesson stands alone.
+3. [`EXAMPLE-DATA.md`](../../EXAMPLE-DATA.md): the Docker lab `cs-net` on the LAN `10.66.0.0/24` and DMZ `10.66.1.0/24` — `cs-net-1`, `cs-net-2`, `cs-net-gw`, `cs-net-kali`, `cs-net-dns`, `cs-net-mail` — and the domain `acme.example`. No storyline and no characters; each lesson stands alone.
 4. [`GLOSSARY.md`](../../GLOSSARY.md).
 5. The lesson's topics in the [lesson plan](section-plan.md) and [`outline.md`](outline.md).
 6. The `write-course-lesson` skill (book only for this course: skip its slides and script steps).

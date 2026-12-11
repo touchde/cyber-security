@@ -1,0 +1,20 @@
+# IPv6: shortening, address types on net-1, neighbour discovery, and a firewall that forgot IPv6.
+net-1$ python3 -c "import ipaddress as i; a=i.ip_address('fd66::21'); print('compressed:', a.compressed); print('exploded: ', a.exploded)"
+net-1$ ip -6 addr show eth0
+@net-1 sudo ip -6 neigh flush all
+&net-1 sudo tcpdump -i eth0 -n -U -w /tmp/nd.pcap icmp6
+@net-1 sleep 1
+@net-1 ping6 -c 1 fd66::20
+@net-1 sleep 1
+@net-1 sudo pkill tcpdump
+net-1$ tcpdump -n -r /tmp/nd.pcap 2>/dev/null | awk '/fd66::21 >.*solicitation, who has fd66::20/&&!a++; /fd66::20 > fd66::21.*advertisement/&&!b++'
+&net-1 python3 -m http.server 8080 --bind ::
+@net-1 sleep 1
+kali$ curl -s -o /dev/null -w "IPv4 %{http_code}\n" --connect-timeout 3 http://10.66.0.21:8080/; curl -s -o /dev/null -w "IPv6 %{http_code}\n" --connect-timeout 3 http://[fd66::21]:8080/
+@net-1 sudo nft -- add table ip filter
+@net-1 sudo nft -- add chain ip filter input '{ type filter hook input priority 0; }'
+@net-1 sudo nft -- add rule ip filter input tcp dport 8080 drop
+net-1$ sudo nft list table ip filter
+kali$ curl -s -o /dev/null -w "IPv4 %{http_code}\n" --connect-timeout 3 http://10.66.0.21:8080/; curl -s -o /dev/null -w "IPv6 %{http_code}\n" --connect-timeout 3 http://[fd66::21]:8080/
+@net-1 sudo nft flush ruleset
+@net-1 sudo pkill -f http.server

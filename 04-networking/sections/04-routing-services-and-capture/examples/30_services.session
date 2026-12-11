@@ -1,0 +1,11 @@
+# SSH host keys and trust on first use; SMTP to the lab mail server; and email-authentication records.
+@mac docker exec -u dara cs-net-1 sh -c 'rm -f ~/.ssh/known_hosts ~/.ssh/id_ed25519*; ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519 -q'
+@mac docker exec -u dara cs-net-1 cat /home/dara/.ssh/id_ed25519.pub | docker exec -i -u dara cs-net-2 sh -c 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys'
+@mac docker exec cs-net-2 sh -c 'mkdir -p /run/sshd && /usr/sbin/sshd 2>/dev/null; true'
+net-1$ ssh-keyscan -t ed25519 10.66.1.22 2>/dev/null | ssh-keygen -lf -
+net-1$ ssh -o StrictHostKeyChecking=accept-new -o HashKnownHosts=no dara@10.66.1.22 'hostname; whoami'
+net-1$ ssh-keygen -lf ~/.ssh/known_hosts
+net-1$ swaks --to alice@acme.example --from bob@acme.example --server 10.66.0.25 --port 1025 --h-Date "Mon, 01 Jan 2026 09:00:00 +0000" --header "Message-Id: <lab-0001@acme.example>" --header "Subject: Lab test" --body "hello" 2>&1 | grep -E "^ ->|^<- "
+net-1$ dig +short @10.66.0.53 acme.example TXT
+net-1$ dig +short @10.66.0.53 mail._domainkey.acme.example TXT
+net-1$ dig +short @10.66.0.53 _dmarc.acme.example TXT
